@@ -21,6 +21,7 @@ from app.services.spatial_engine import METERS_PER_NM, PATROL_SPEED_KNOTS, build
 BASE_DIR = Path(__file__).resolve().parent.parent
 DATA_DIR = BASE_DIR / "data"
 PROCESSED_DIR = DATA_DIR / "processed"
+SAMPLES_DIR = DATA_DIR / "samples"
 RAW_DIR = DATA_DIR / "raw"
 STATIC_DIR = Path(__file__).resolve().parent / "static"
 FRONTEND_DIST_DIR = BASE_DIR / "frontend" / "dist"
@@ -97,13 +98,23 @@ def serve_zee_preview() -> FileResponse:
     raise HTTPException(status_code=404, detail="ZEE preview not found")
 
 
+def _get_sample_tif() -> Path:
+    for candidate in (
+        SAMPLES_DIR / "sample_sentinel1_batam.tif",
+        RAW_DIR / "sample_sentinel1_batam.tif",
+    ):
+        if candidate.exists():
+            return candidate
+    return SAMPLES_DIR / "sample_sentinel1_batam.tif"
+
+
 @app.get("/api/health")
 def health_check() -> dict:
     files_ok = {k: p.exists() for k, p in LAYER_FILES.items()}
     files_ok["alerts"] = (PROCESSED_DIR / "alerts_dark_vessels.geojson").exists()
     files_ok["summary"] = (PROCESSED_DIR / "analytics_summary.json").exists()
     files_ok["cv_benchmark"] = (PROCESSED_DIR / "cv_evaluation_report.json").exists()
-    files_ok["sample_tif"] = (RAW_DIR / "sample_sentinel1_batam.tif").exists()
+    files_ok["sample_tif"] = _get_sample_tif().exists()
     files_ok["frontend_dist"] = (FRONTEND_DIST_DIR / "index.html").exists()
     return {"status": "ok", "datasets": files_ok}
 
@@ -237,7 +248,7 @@ def scan_sample_geotiff(
     ship_snr_db: float = Form(default=13.0),
     oil_drop_db: float = Form(default=5.5),
 ) -> JSONResponse:
-    sample_tif = RAW_DIR / "sample_sentinel1_batam.tif"
+    sample_tif = _get_sample_tif()
     if not sample_tif.exists():
         raise HTTPException(status_code=404, detail="Sampel GeoTIFF tidak ditemukan.")
     result = analyze_sar_geotiff(

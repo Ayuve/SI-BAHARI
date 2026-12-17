@@ -44,3 +44,22 @@ Platform pemantauan maritim berbasis **Hybrid GeoAI, Analisis Spasial, dan Compu
    .\.venv\Scripts\uvicorn.exe app.main:app --host 127.0.0.1 --port 8000
    ```
    Buka `http://127.0.0.1:8000` di browser. *(Untuk mode pengembangan frontend terpisah dengan hot-reload, jalankan juga `npm --prefix frontend run dev` pada port `5173`.)*
+
+## Cara Menjalankan Cepat (Windows)
+Klik 2x file `run.bat` di folder project untuk langsung menyalakan server lokal dan membuka `http://127.0.0.1:8000`.
+
+## Cara Deploy (Docker — Cloud Run / Render / HF Spaces)
+Proyek ini sudah dilengkapi `Dockerfile` multi-stage (otomatis build `frontend/dist` dan menjalankan FastAPI pada `$PORT`).
+
+### Opsi A — Google Cloud Run (`gcloud`)
+```bash
+gcloud run deploy si-bahari --source . --region asia-southeast2 --memory 2Gi --allow-unauthenticated
+```
+
+### Opsi B — Render (GitHub Auto-Deploy)
+1. Buat **New Web Service** di Render → hubungkan ke repo `Ayuve/SI-BAHARI`.
+2. Pilih **Language / Runtime: Docker**.
+3. Tambahkan Environment Variables (opsional, hanya jika ingin tarik data API baru): `GFW_API_TOKEN`, `CDSE_CLIENT_ID`, `CDSE_CLIENT_SECRET`.
+
+### Opsi C — Hugging Face Spaces (Docker, Gratis 16 GB RAM)
+Buat Space baru bertipe **Docker** (blank) dan set port `7860` (`PORT=7860` di Variables).
