@@ -1,39 +1,46 @@
 # SI-BAHARI — Maritime Domain Awareness & Dark Vessel Monitoring Platform
 
-Platform pemantauan maritim berbasis **GeoAI, Analisis Spasial, dan Computer Vision SAR** untuk mendeteksi kapal tanpa sinyal AIS (*Dark Vessels*), intrusi kawasan konservasi laut, dan indikasi tumpahan minyak (*Oil Spill*) di wilayah **ZEE Indonesia**.
+Platform pemantauan maritim berbasis **Hybrid GeoAI, Analisis Spasial, dan Computer Vision SAR** untuk mendeteksi kapal tanpa sinyal AIS (*Dark Vessels*), intrusi kawasan konservasi laut, dan indikasi tumpahan minyak (*Oil Spill*) di wilayah **ZEE Indonesia**.
 
-## Fitur Utama
-- **Command Map & Alert Queue (`Leaflet.js`):** Peta interaktif multi-layer (ZEE Indonesia, Batas Maritim Terluar, 11 WPP-NRI, 439 Kawasan Konservasi Laut/MPA, 42 segmen ALKI, 8 Pangkalan Patroli Bakamla/PSDKP, Events Loitering & Encounters, serta titik Dark Vessel).
-- **Explainable Spatial Risk Scoring (`0–100`):** Penilaian risiko otomatis menggunakan proyeksi metrik Indonesia (`aeqd`) & jarak geodesik `WGS84` dengan faktor: deteksi SAR tanpa AIS, intrusi MPA, posisi di luar koridor ALKI (`> 25 NM` sesuai PP No. 37/2002), zona perbatasan terluar ZEE (`< 60 NM`), dan pengelompokan target/event.
-- **Patrol Dispatch Estimator & Workflow:** Menghitung jarak (`NM`) dan estimasi waktu tempuh (`ETA`, asumsi 22 knot) dari 3 pangkalan terdekat serta pengelolaan status investigasi alert.
-- **Analitik WPP & Tren (`Chart.js`):** Perbandingan *Dark Vessel vs AIS-Matched* per WPP-NRI dan distribusi bendera kapal pada *Events*.
-- **Lab Computer Vision Citra SAR (`Rasterio` + `OpenCV`):** Deteksi adaptif berbasis desibel (*CFAR-inspired*) pada citra **Sentinel-1 GRD GeoTIFF** dengan masking daratan berbasis backscatter lokal untuk mendeteksi kandidat kapal dan anomali gelap (*oil spill*).
+## Arsitektur & Tech Stack
+- **Backend:** Python 3.13 + **FastAPI** + `GeoPandas`, `Shapely`, `PyProj`, `scikit-learn` (`DBSCAN`, `IsolationForest`), `Rasterio`, `OpenCV`.
+- **Frontend:** **Vite + React + TypeScript** + `Leaflet.js` + `Chart.js` + `Lucide Icons`. Hasil build (`frontend/dist`) disajikan langsung oleh FastAPI sehingga cukup menjalankan satu server lokal.
 
-## Sumber Data
-- **Global Fishing Watch (GFW) API v3:** Deteksi kapal Sentinel-1 SAR (`matched='false'` & `matched='true'`) dan Events (*Loitering* & *Encounters*).
-- **Marine Regions (`World EEZ v12`):** Poligon ZEE Indonesia (`MRGID: 8492`) & 49 segmen batas maritim terluar.
-- **Copernicus Data Space Ecosystem (CDSE):** Citra Sentinel-1 GRD via Sentinel Hub Process API.
-- **Badan Informasi Geospasial (BIG):** Jalur resmi Alur Laut Kepulauan Indonesia (ALKI).
-- **UNEP-WCMC WDPCA (via HDX):** Poligon Kawasan Konservasi Laut (MPA) Indonesia.
-- **WPP-NRI (571–718):** Digitasi batas WPP berdasarkan Permen-KP No. 18/2014 (`jalesveva/jayamahe`).
+## Fitur Utama & Metodologi Model
+1. **Command Map & Priority Alert Queue (`Leaflet.js`):**
+   - Multi-layer spasial: ZEE Indonesia, 49 segmen Batas Maritim Terluar, 11 WPP-NRI, 439 Kawasan Konservasi Laut (MPA), 42 segmen ALKI, 8 Pangkalan Patroli Bakamla/PSDKP, Events (*Loitering* & *Encounters*), serta titik *Dark Vessel*.
+   - Filter operasional termasuk **Sembunyikan Pesisir (`≤ 12 NM`)**, **Hanya Kawasan MPA**, dan **Hanya Hotspot DBSCAN**.
+2. **Hybrid GeoAI Risk & Anomaly Scoring (`0–100`):**
+   - Menggabungkan **Rule-Based Maritime Policy Scoring (70%)** (jarak garis pantai dari 6.150+ kontur pulau, batas ZEE, MPA, koridor ALKI `25 NM` PP 37/2002) dengan **Unsupervised ML `Isolation Forest` (30%)** atas 7 fitur spasial-perilaku dan **Spatial Hotspot Clustering `DBSCAN`** lepas pantai (`eps = 10 NM`).
+3. **Patrol Dispatch Estimator & Workflow:**
+   - Menghitung jarak geodesik `WGS84` (`NM`) dan estimasi waktu tempuh (`ETA`, asumsi 22 knot) dari 3 pangkalan terdekat serta pengelolaan status investigasi alert.
+4. **Lab Computer Vision Citra SAR (`Rasterio` + `OpenCV`):**
+   - Detektor adaptif skala desibel (*CFAR-inspired*) + **Vector Land Masking** (Natural Earth 1:10m + buffer 250 m) untuk kandidat kapal & anomali *oil spill*.
+   - Tervalidasi silang pada 2 lintasan Sentinel-1 (`2026-11-27` & `2026-12-08`) melawan referensi Deep Learning GFW (**F1-Score `0.817` & `0.798`**).
 
 ## Cara Menjalankan Secara Lokal
 
-1. **Salin konfigurasi environment:**
+1. **Salin & isi konfigurasi environment:**
    ```powershell
    copy .env.example .env
    ```
-   Isi `GFW_API_TOKEN`, `CDSE_CLIENT_ID`, dan `CDSE_CLIENT_SECRET` di file `.env`.
+   Isi `GFW_API_TOKEN`, `CDSE_CLIENT_ID`, dan `CDSE_CLIENT_SECRET` di `.env`.
 
-2. **Buat virtual environment & install dependensi:**
+2. **Install dependensi Python:**
    ```powershell
    python -m venv .venv
    .\.venv\Scripts\Activate.ps1
    pip install -r requirements.txt
    ```
 
-3. **Jalankan server web:**
+3. **Build Frontend React + TypeScript:**
+   ```powershell
+   npm --prefix frontend install
+   npm --prefix frontend run build
+   ```
+
+4. **Jalankan server terpadu (FastAPI + Frontend Build):**
    ```powershell
    .\.venv\Scripts\uvicorn.exe app.main:app --host 127.0.0.1 --port 8000
    ```
-   Buka `http://127.0.0.1:8000` di browser.
+   Buka `http://127.0.0.1:8000` di browser. *(Untuk mode pengembangan frontend terpisah dengan hot-reload, jalankan juga `npm --prefix frontend run dev` pada port `5173`.)*

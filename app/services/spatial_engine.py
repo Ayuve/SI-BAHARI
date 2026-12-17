@@ -1,4 +1,4 @@
-"""Competition-grade Spatial Analysis and Risk Scoring Engine for SI-BAHARI."""
+"""Competition-grade Spatial Analysis, DBSCAN Hotspot & Isolation Forest Risk Engine for SI-BAHARI."""
 
 from __future__ import annotations
 
@@ -10,7 +10,10 @@ import geopandas as gpd
 import numpy as np
 import pandas as pd
 from pyproj import Geod
-from shapely.geometry import Point
+from shapely.geometry import LineString, Point
+from sklearn.cluster import DBSCAN
+from sklearn.ensemble import IsolationForest
+from sklearn.preprocessing import StandardScaler
 
 BASE_DIR = Path(__file__).resolve().parent.parent.parent
 PROCESSED_DIR = BASE_DIR / "data" / "processed"
@@ -102,17 +105,45 @@ def _nearest_patrol_base(
 
 
 def _risk_level(score: int) -> str:
-    if score >= 80:
+    if score >= 75:
         return "KRITIS"
-    if score >= 60:
+    if score >= 55:
         return "Tinggi"
-    if score >= 40:
+    if score >= 35:
         return "Sedang"
     return "Rendah"
 
 
+def _compute_local_dark_ratio(
+    dark_xy: np.ndarray, matched_xy: np.ndarray, radius_m: float = 25000.0
+) -> np.ndarray:
+    """Compute fraction of unmatched SAR points within 25 km radius vs total SAR traffic."""
+    r2 = radius_m**2
+    ratios = np.ones(len(dark_xy), dtype=float)
+    has_matched = len(matched_xy) > 0
+    for i in range(len(dark_xy)):
+        d_dark = int(np.sum(np.sum((dark_xy - dark_xy[i]) ** 2, axis=1) <= r2))
+        d_match = (
+            int(np.sum(np.sum((matched_xy - dark_xy[i]) ** 2, axis=1) <= r2))
+            if has_matched
+            else 0
+        )
+        ratios[i] = d_dark / max(d_dark + d_match, 1)
+    return ratios
+
+
+def _compute_nearest_event_km(dark_xy: np.ndarray, event_xy: np.ndarray) -> np.ndarray:
+    if len(event_xy) == 0:
+        return np.full(len(dark_xy), 100.0)
+    dists = np.empty(len(dark_xy), dtype=float)
+    for i in range(len(dark_xy)):
+        d_km = np.sqrt(np.min(np.sum((event_xy - dark_xy[i]) ** 2, axis=1))) / 1000.0
+        dists[i] = min(float(d_km), 150.0)
+    return dists
+
+
 def build_spatial_analytics() -> dict[str, Any]:
-    """Run full spatial enrichment, WPP comparison, and risk scoring across all datasets."""
+    """Run spatial enrichment, coastline filtering, DBSCAN hotspots, and Isolation Forest scoring."""
     eez = gpd.read_file(PROCESSED_DIR / "indonesia_eez.geojson").to_crs(epsg=4326)
     outer_borders_path = PROCESSED_DIR / "indonesia_outer_borders.geojson"
     wpp = gpd.read_file(PROCESSED_DIR / "indonesia_wpp.geojson").to_crs(epsg=4326)
@@ -120,19 +151,28 @@ def build_spatial_analytics() -> dict[str, Any]:
     alki = gpd.read_file(PROCESSED_DIR / "indonesia_alki.geojson").to_crs(epsg=4326)
     bases = gpd.read_file(PROCESSED_DIR / "patrol_bases.geojson").to_crs(epsg=4326)
 
-    # Pre-project reference layers to metric CRS for fast, accurate distance queries
+    # Ekstrak 6.150+ kontur garis pantai pulau Indonesia dari interior rings EEZ untuk jarak pesisir
+    eez_poly = eez.geometry.iloc[0]
+    shore_lines = [LineString(ring) for ring in getattr(eez_poly, "interiors", [])]
+    shores_metric = (
+        gpd.GeoDataFrame(geometry=shore_lines, crs="EPSG:4326").to_crs(IDN_METRIC_CRS)
+        if shore_lines
+        else gpd.GeoDataFrame(geometry=[], crs=IDN_METRIC_CRS)
+    )
+
     if outer_borders_path.exists():
         outer_borders = gpd.read_file(outer_borders_path).to_crs(IDN_METRIC_CRS)
         eez_metric_boundary = outer_borders.geometry.union_all()
     else:
         eez_metric_boundary = eez.to_crs(IDN_METRIC_CRS).geometry.boundary.union_all()
+
     alki_metric_union = alki.to_crs(IDN_METRIC_CRS).geometry.union_all()
     wpp_clean = wpp[["wpp_code", "wpp_id", "region_name", "geometry"]].copy()
     mpa_clean = mpa[["name", "desig_eng", "no_take", "geometry"]].rename(
         columns={"name": "mpa_name"}
     )
 
-    # 1. Load SAR Dark (unmatched) and Matched (AIS)
+    # 1. Load SAR Dark (unmatched) & Matched (AIS)
     df_dark = _load_sar_records(PROCESSED_DIR / "sample_sar_indonesia.json", is_dark=True)
     df_matched = _load_sar_records(
         PROCESSED_DIR / "sample_sar_matched_indonesia.json", is_dark=False
@@ -154,13 +194,17 @@ def build_spatial_analytics() -> dict[str, Any]:
         else gpd.GeoDataFrame(columns=["geometry"], crs="EPSG:4326")
     )
 
-    # Tag WPP for matched SAR to compute WPP dark-vessel ratio
     matched_wpp_counts: dict[str, int] = {}
+    matched_xy = np.empty((0, 2), dtype=float)
     if not df_matched.empty:
         matched_gdf = gpd.GeoDataFrame(
             df_matched,
             geometry=gpd.points_from_xy(df_matched["lon"], df_matched["lat"]),
             crs="EPSG:4326",
+        )
+        matched_metric = matched_gdf.to_crs(IDN_METRIC_CRS)
+        matched_xy = np.column_stack(
+            [matched_metric.geometry.x.to_numpy(), matched_metric.geometry.y.to_numpy()]
         )
         matched_joined = gpd.sjoin(matched_gdf, wpp_clean, how="left", predicate="within")
         matched_joined = matched_joined[~matched_joined.index.duplicated(keep="first")]
@@ -168,89 +212,158 @@ def build_spatial_analytics() -> dict[str, Any]:
             matched_joined.groupby("wpp_code")["detections"].sum().astype(int).to_dict()
         )
 
-    # 3. Enrich Dark Vessels
+    # 3. Spatial Enrichment untuk Dark Vessels
     dark_gdf = gpd.GeoDataFrame(
         df_dark,
         geometry=gpd.points_from_xy(df_dark["lon"], df_dark["lat"]),
         crs="EPSG:4326",
-    )
+    ).reset_index(drop=True)
+
     dark_gdf = gpd.sjoin(dark_gdf, wpp_clean, how="left", predicate="within")
     dark_gdf = dark_gdf[~dark_gdf.index.duplicated(keep="first")].drop(
         columns=["index_right"], errors="ignore"
     )
-
     dark_gdf = gpd.sjoin(dark_gdf, mpa_clean, how="left", predicate="within")
     dark_gdf = dark_gdf[~dark_gdf.index.duplicated(keep="first")].drop(
         columns=["index_right"], errors="ignore"
     )
 
     dark_metric = dark_gdf.to_crs(IDN_METRIC_CRS)
-    dist_eez_nm = dark_metric.geometry.distance(eez_metric_boundary) / METERS_PER_NM
-    dist_alki_nm = dark_metric.geometry.distance(alki_metric_union) / METERS_PER_NM
+    dist_eez_nm = (dark_metric.geometry.distance(eez_metric_boundary) / METERS_PER_NM).to_numpy()
+    dist_alki_nm = (dark_metric.geometry.distance(alki_metric_union) / METERS_PER_NM).to_numpy()
 
-    # Check proximity to events (<= 15 km) and local dark-vessel clustering (<= 10 km)
-    near_event = np.zeros(len(dark_gdf), dtype=bool)
-    if not events_gdf.empty:
-        events_metric = events_gdf.to_crs(IDN_METRIC_CRS).geometry.buffer(15000).union_all()
-        near_event = dark_metric.geometry.within(events_metric).to_numpy()
+    # Jarak ke garis pantai / pulau terdekat (R-tree sjoin_nearest)
+    if not shores_metric.empty:
+        shore_join = gpd.sjoin_nearest(
+            dark_metric[["geometry"]], shores_metric, how="left", distance_col="shore_m"
+        )
+        shore_join = shore_join[~shore_join.index.duplicated(keep="first")]
+        dist_shore_nm = (shore_join["shore_m"].to_numpy()) / METERS_PER_NM
+    else:
+        dist_shore_nm = np.full(len(dark_gdf), 30.0)
 
-    coords_m = np.column_stack([dark_metric.geometry.x.to_numpy(), dark_metric.geometry.y.to_numpy()])
-    # Fast neighbor count within 10 km
-    cluster_counts = np.ones(len(coords_m), dtype=int)
-    for i in range(len(coords_m)):
-        d2 = np.sum((coords_m - coords_m[i]) ** 2, axis=1)
-        cluster_counts[i] = int(np.sum(d2 <= 10000.0**2))
+    dark_xy = np.column_stack(
+        [dark_metric.geometry.x.to_numpy(), dark_metric.geometry.y.to_numpy()]
+    )
+    event_xy = (
+        np.column_stack(
+            [
+                events_gdf.to_crs(IDN_METRIC_CRS).geometry.x.to_numpy(),
+                events_gdf.to_crs(IDN_METRIC_CRS).geometry.y.to_numpy(),
+            ]
+        )
+        if not events_gdf.empty
+        else np.empty((0, 2), dtype=float)
+    )
+
+    local_dark_ratio = _compute_local_dark_ratio(dark_xy, matched_xy, radius_m=25000.0)
+    nearest_event_km = _compute_nearest_event_km(dark_xy, event_xy)
+
+    # 4. DBSCAN Spatial Hotspot Clustering khusus perairan lepas pantai (> 12 NM)
+    offshore_mask = dist_shore_nm > 12.0
+    dbscan_labels = np.full(len(dark_gdf), -1, dtype=int)
+    if int(np.sum(offshore_mask)) >= 5:
+        offshore_labels = DBSCAN(eps=18520.0, min_samples=5).fit_predict(dark_xy[offshore_mask])
+        dbscan_labels[offshore_mask] = offshore_labels
+
+    # 5. Unsupervised ML Anomaly Detection (Isolation Forest)
+    in_mpa_arr = (
+        dark_gdf["mpa_name"].fillna("").str.len().to_numpy() > 0
+    ).astype(float)
+    det_arr = dark_gdf["detections"].fillna(1).to_numpy(dtype=float)
+
+    features_matrix = np.column_stack(
+        [
+            dist_shore_nm,
+            dist_eez_nm,
+            dist_alki_nm,
+            local_dark_ratio,
+            det_arr,
+            nearest_event_km,
+            in_mpa_arr,
+        ]
+    )
+    scaler = StandardScaler()
+    x_scaled = scaler.fit_transform(features_matrix)
+    iso = IsolationForest(n_estimators=200, contamination=0.12, random_state=42)
+    iso.fit(x_scaled)
+    # decision_function: nilai lebih kecil (negatif) = lebih anomali -> balik & normalisasi ke 0..100
+    raw_anom = -iso.decision_function(x_scaled)
+    p5, p99 = np.percentile(raw_anom, [2, 99])
+    ml_anomaly_scores = np.clip((raw_anom - p5) / max(p99 - p5, 1e-6) * 100.0, 0.0, 100.0)
 
     base_names, base_nms, base_etas = _nearest_patrol_base(
         dark_gdf["lon"].to_numpy(), dark_gdf["lat"].to_numpy(), bases
     )
 
-    # Calculate explainable Risk Score for every Dark Vessel detection
-    risk_scores: list[int] = []
+    # 6. Gabungkan Rule-Based Domain Score (70%) + ML Isolation Forest Score (30%)
+    rule_scores: list[int] = []
+    hybrid_scores: list[int] = []
     risk_levels: list[str] = []
     risk_reasons: list[str] = []
     outside_alki_flags: list[bool] = []
     in_mpa_flags: list[bool] = []
     frontier_flags: list[bool] = []
+    coastal_flags: list[bool] = []
+    hotspot_flags: list[bool] = []
 
     for idx, row in enumerate(dark_gdf.itertuples()):
-        score = 30  # Base: SAR target unmatched with AIS
-        reasons = ["Terdeteksi satelit SAR tanpa sinyal AIS (+30)"]
+        r_score = 25
+        reasons = ["Terdeteksi satelit SAR tanpa sinyal AIS (+25)"]
 
-        in_mpa = isinstance(row.mpa_name, str) and len(row.mpa_name) > 0
+        d_shore = float(dist_shore_nm[idx])
+        is_coastal = d_shore <= 12.0
+        coastal_flags.append(is_coastal)
+
+        in_mpa = bool(in_mpa_arr[idx] > 0)
         in_mpa_flags.append(in_mpa)
         if in_mpa:
             no_take = str(getattr(row, "no_take", "")).lower() in ("all", "part")
             pts = 30 if no_take else 25
-            score += pts
+            r_score += pts
             reasons.append(f"Masuk Kawasan Konservasi Laut: {row.mpa_name} (+{pts})")
 
-        d_alki = float(dist_alki_nm.iloc[idx])
-        outside_alki = d_alki > ALKI_HALF_WIDTH_NM
-        outside_alki_flags.append(outside_alki)
-        if outside_alki:
-            score += 15
-            reasons.append(f"Di luar koridor resmi ALKI ({d_alki:.1f} NM dari sumbu) (+15)")
+        if is_coastal and not in_mpa:
+            r_score -= 20
+            reasons.append(
+                f"Zona pesisir ({d_shore:.1f} NM dari pantai, indikasi kapal lokal non-AIS) (-20)"
+            )
+        elif d_shore > 24.0:
+            r_score += 15
+            reasons.append(f"Perairan lepas pantai ({d_shore:.1f} NM dari garis pantai) (+15)")
 
-        d_eez = float(dist_eez_nm.iloc[idx])
-        wpp_id = str(getattr(row, "wpp_id", "") or "")
-        # Frontier: dekat batas terluar ZEE (< 60 NM) di luar Laut Jawa (712)
-        is_frontier = d_eez <= 60.0 and wpp_id != "712"
+        d_eez = float(dist_eez_nm[idx])
+        is_frontier = d_eez <= 60.0 and not is_coastal
         frontier_flags.append(is_frontier)
         if is_frontier:
-            score += 15
-            reasons.append(f"Zona perbatasan terluar ZEE ({d_eez:.1f} NM dari batas) (+15)")
+            r_score += 25
+            reasons.append(f"Zona perbatasan terluar ZEE ({d_eez:.1f} NM dari batas) (+25)")
 
-        det_count = int(getattr(row, "detections", 1) or 1)
-        if near_event[idx] or cluster_counts[idx] >= 3 or det_count >= 2:
-            score += 15
-            reasons.append(
-                f"Terklaster / berdekatan dengan aktivitas mencurigakan ({cluster_counts[idx]} target dlm 10 km) (+15)"
-            )
+        d_alki = float(dist_alki_nm[idx])
+        outside_alki = d_alki > ALKI_HALF_WIDTH_NM
+        outside_alki_flags.append(outside_alki)
+        if outside_alki and not is_coastal:
+            r_score += 10
+            reasons.append(f"Di luar koridor resmi ALKI ({d_alki:.1f} NM dari sumbu) (+10)")
 
-        score = min(100, score)
-        risk_scores.append(score)
-        risk_levels.append(_risk_level(score))
+        is_hotspot = int(dbscan_labels[idx]) >= 0
+        hotspot_flags.append(is_hotspot)
+        near_ev = float(nearest_event_km[idx]) <= 15.0
+        if is_hotspot or near_ev:
+            r_score += 15
+            tag = "Hotspot DBSCAN lepas pantai" if is_hotspot else "Dekat Event Loitering/Encounter"
+            reasons.append(f"{tag} (rasio dark lokal {local_dark_ratio[idx]*100:.0f}%) (+15)")
+
+        r_score = max(0, min(100, r_score))
+        ml_s = float(ml_anomaly_scores[idx])
+        final_s = int(round(0.70 * r_score + 0.30 * ml_s))
+        final_s = max(0, min(100, final_s))
+
+        reasons.append(f"Skor Anomali Isolation Forest: {ml_s:.0f}/100 (bobot 30%)")
+
+        rule_scores.append(r_score)
+        hybrid_scores.append(final_s)
+        risk_levels.append(_risk_level(final_s))
         risk_reasons.append(" • ".join(reasons))
 
     dark_gdf["alert_id"] = [f"DV-{i+1:04d}" for i in range(len(dark_gdf))]
@@ -261,33 +374,41 @@ def build_spatial_analytics() -> dict[str, Any]:
     dark_gdf["in_mpa"] = in_mpa_flags
     dark_gdf["outside_alki"] = outside_alki_flags
     dark_gdf["is_frontier"] = frontier_flags
-    dark_gdf["dist_eez_nm"] = np.round(dist_eez_nm.to_numpy(), 1)
-    dark_gdf["dist_alki_nm"] = np.round(dist_alki_nm.to_numpy(), 1)
+    dark_gdf["is_coastal"] = coastal_flags
+    dark_gdf["is_hotspot"] = hotspot_flags
+    dark_gdf["dbscan_cluster"] = dbscan_labels.astype(int)
+    dark_gdf["dist_shore_nm"] = np.round(dist_shore_nm, 1)
+    dark_gdf["dist_eez_nm"] = np.round(dist_eez_nm, 1)
+    dark_gdf["dist_alki_nm"] = np.round(dist_alki_nm, 1)
+    dark_gdf["local_dark_ratio_pct"] = np.round(local_dark_ratio * 100.0, 1)
+    dark_gdf["nearest_event_km"] = np.round(nearest_event_km, 1)
     dark_gdf["nearest_base"] = base_names
     dark_gdf["nearest_base_nm"] = base_nms
     dark_gdf["patrol_eta_hours"] = base_etas
-    dark_gdf["cluster_10km"] = cluster_counts
-    dark_gdf["risk_score"] = risk_scores
+    dark_gdf["rule_score"] = rule_scores
+    dark_gdf["ml_anomaly_score"] = np.round(ml_anomaly_scores, 1)
+    dark_gdf["risk_score"] = hybrid_scores
     dark_gdf["risk_level"] = risk_levels
     dark_gdf["risk_reasons"] = risk_reasons
     dark_gdf["status"] = "Baru"
 
     dark_sorted = dark_gdf.sort_values(
-        by=["risk_score", "detections", "dist_eez_nm"], ascending=[False, False, True]
+        by=["risk_score", "ml_anomaly_score", "dist_eez_nm"], ascending=[False, False, True]
     ).copy()
 
-    # Save enriched dark vessels GeoJSON
     dark_out_cols = [
         "alert_id", "date", "detections", "lat", "lon", "wpp_code", "wpp_id", "region_name",
-        "in_mpa", "mpa_name", "outside_alki", "is_frontier", "dist_eez_nm", "dist_alki_nm",
-        "nearest_base", "nearest_base_nm", "patrol_eta_hours", "cluster_10km",
-        "risk_score", "risk_level", "risk_reasons", "status", "geometry",
+        "in_mpa", "mpa_name", "outside_alki", "is_frontier", "is_coastal", "is_hotspot",
+        "dbscan_cluster", "dist_shore_nm", "dist_eez_nm", "dist_alki_nm",
+        "local_dark_ratio_pct", "nearest_event_km", "nearest_base", "nearest_base_nm",
+        "patrol_eta_hours", "rule_score", "ml_anomaly_score", "risk_score",
+        "risk_level", "risk_reasons", "status", "geometry",
     ]
     dark_sorted[dark_out_cols].to_file(
         PROCESSED_DIR / "alerts_dark_vessels.geojson", driver="GeoJSON"
     )
 
-    # 4. Enrich Events (Loitering & Encounters)
+    # 7. Enrich Events (Loitering & Encounters)
     if not events_gdf.empty:
         ev_j = gpd.sjoin(events_gdf, wpp_clean, how="left", predicate="within")
         ev_j = ev_j[~ev_j.index.duplicated(keep="first")].drop(
@@ -307,9 +428,7 @@ def build_spatial_analytics() -> dict[str, Any]:
         for idx, row in enumerate(ev_j.itertuples()):
             is_foreign = row.flag not in ("IDN", "UNKNOWN", None)
             s = 35 if row.event_type == "encounter" else 25
-            rs = [
-                f"Event {row.event_type.upper()} ({row.duration_hours} jam) (+{s})"
-            ]
+            rs = [f"Event {row.event_type.upper()} ({row.duration_hours} jam) (+{s})"]
             if is_foreign:
                 s += 25
                 rs.append(f"Kapal berbendera asing: {row.flag} (+25)")
@@ -343,7 +462,7 @@ def build_spatial_analytics() -> dict[str, Any]:
     else:
         ev_j = gpd.GeoDataFrame()
 
-    # 5. Build Summary & WPP Analytics
+    # 8. Build Summary & Model Diagnostics
     wpp_stats = []
     for _, wrow in wpp_clean.iterrows():
         code = wrow["wpp_code"]
@@ -404,9 +523,15 @@ def build_spatial_analytics() -> dict[str, Any]:
         if (total_dark_det + total_matched_det) > 0
         else 0.0
     )
+    n_clusters = int(len(set(dbscan_labels) - {-1}))
 
     summary = {
         "period": "2026-12-01 s.d. 2026-12-05 (SAR) & 2026-11-01 s.d. 2026-12-05 (Events)",
+        "model_info": {
+            "scoring_formula": "0.70 * Rule-Based Domain Score + 0.30 * Isolation Forest Anomaly Score",
+            "dbscan_offshore_hotspots": n_clusters,
+            "coastal_points_exempted_lt12nm": int(dark_sorted["is_coastal"].sum()),
+        },
         "totals": {
             "dark_vessel_points": total_dark_pts,
             "dark_detections": total_dark_det,
@@ -414,18 +539,16 @@ def build_spatial_analytics() -> dict[str, Any]:
             "overall_dark_ratio_pct": overall_dark_ratio,
             "critical_alerts": int((dark_sorted["risk_level"] == "KRITIS").sum()),
             "high_alerts": int((dark_sorted["risk_level"] == "Tinggi").sum()),
+            "medium_alerts": int((dark_sorted["risk_level"] == "Sedang").sum()),
+            "low_alerts": int((dark_sorted["risk_level"] == "Rendah").sum()),
             "mpa_intrusions": int(dark_sorted["in_mpa"].sum()),
             "outside_alki": int(dark_sorted["outside_alki"].sum()),
             "frontier_alerts": int(dark_sorted["is_frontier"].sum()),
             "events_total": int(len(ev_j)) if not ev_j.empty else 0,
-            "encounters_count": int(
-                (ev_j["event_type"] == "encounter").sum()
-            )
+            "encounters_count": int((ev_j["event_type"] == "encounter").sum())
             if not ev_j.empty
             else 0,
-            "loitering_count": int(
-                (ev_j["event_type"] == "loitering").sum()
-            )
+            "loitering_count": int((ev_j["event_type"] == "loitering").sum())
             if not ev_j.empty
             else 0,
         },

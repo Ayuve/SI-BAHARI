@@ -12,11 +12,60 @@ import geopandas as gpd
 import numpy as np
 import rasterio
 from pyproj import Transformer
-from shapely.geometry import Polygon
+from rasterio.features import rasterize
+from shapely.geometry import Polygon, box
 
 BASE_DIR = Path(__file__).resolve().parent.parent.parent
 PREVIEW_DIR = BASE_DIR / "data" / "processed" / "cv_previews"
+LAND_MASK_PATH = BASE_DIR / "data" / "processed" / "regional_land_mask.geojson"
 IDN_METRIC_CRS = "+proj=aeqd +lat_0=-2.0 +lon_0=118.0 +datum=WGS84 +units=m +no_defs"
+
+_LAND_GDF_CACHE: gpd.GeoDataFrame | None = None
+
+
+def _get_land_gdf() -> gpd.GeoDataFrame | None:
+    global _LAND_GDF_CACHE
+    if _LAND_GDF_CACHE is None and LAND_MASK_PATH.exists():
+        _LAND_GDF_CACHE = gpd.read_file(LAND_MASK_PATH).to_crs("EPSG:4326")
+    return _LAND_GDF_CACHE
+
+
+def _build_vector_land_mask(
+    shape_hw: tuple[int, int], transform: rasterio.Affine, crs: Any, buffer_m: float = 250.0
+) -> np.ndarray:
+    """Rasterize buffered land polygons onto the SAR grid (True = land, False = sea)."""
+    land_gdf = _get_land_gdf()
+    if land_gdf is None or land_gdf.empty:
+        return np.zeros(shape_hw, dtype=bool)
+
+    # Compute WGS84 bounds of the raster
+    h, w = shape_hw
+    corners_x = [0, w, w, 0]
+    corners_y = [0, 0, h, h]
+    xs, ys = rasterio.transform.xy(transform, corners_y, corners_x)
+    if crs and str(crs).upper() != "EPSG:4326":
+        tf = Transformer.from_crs(crs, "EPSG:4326", always_xy=True)
+        xs, ys = tf.transform(xs, ys)
+    bbox_wgs = box(min(xs) - 0.05, min(ys) - 0.05, max(xs) + 0.05, max(ys) + 0.05)
+
+    local_land = land_gdf.clip(bbox_wgs)
+    if local_land.empty:
+        return np.zeros(shape_hw, dtype=bool)
+
+    # Buffer coastline slightly in metric CRS to exclude piers and shoreline clutter
+    local_land_m = local_land.to_crs(IDN_METRIC_CRS)
+    local_land_m["geometry"] = local_land_m.geometry.buffer(buffer_m)
+    target_crs = crs if crs else "EPSG:4326"
+    local_land_raster = local_land_m.to_crs(target_crs)
+
+    burned = rasterize(
+        [(geom, 1) for geom in local_land_raster.geometry if geom and not geom.is_empty],
+        out_shape=shape_hw,
+        transform=transform,
+        fill=0,
+        dtype=np.uint8,
+    )
+    return burned == 1
 
 
 def _pixel_size_meters(transform: rasterio.Affine, crs: Any, center_lat: float) -> float:
@@ -31,7 +80,7 @@ def _pixel_size_meters(transform: rasterio.Affine, crs: Any, center_lat: float) 
 
 def analyze_sar_geotiff(
     tif_path: Path,
-    ship_snr_db: float = 10.5,
+    ship_snr_db: float = 13.0,
     oil_drop_db: float = 5.5,
     max_ship_area_px: int = 120,
 ) -> dict[str, Any]:
@@ -67,16 +116,22 @@ def analyze_sar_geotiff(
     c_lon, c_lat = px_to_lonlat(band.shape[1] / 2.0, band.shape[0] / 2.0)
     px_m = _pixel_size_meters(transform, crs, c_lat)
 
+    # Vector land mask (Natural Earth 1:10m + 250m coastal buffer) + radiometric fallback
+    vector_land_mask = _build_vector_land_mask(band.shape, transform, crs, buffer_m=250.0)
+    sea_valid_mask = valid_mask & (~vector_land_mask)
+    if not np.any(sea_valid_mask):
+        sea_valid_mask = valid_mask
+
     # 1. Convert linear VV to decibels (dB)
     safe_band = np.where(valid_mask, np.clip(band, 1e-6, None), 1e-6)
     db = 10.0 * np.log10(safe_band)
-    sea_median_db = float(np.median(db[valid_mask]))
+    sea_median_db = float(np.median(db[sea_valid_mask]))
 
     # Local adaptive background (CFAR-style clutter estimation)
     db_filled = np.where(valid_mask, db, sea_median_db).astype(np.float32)
     local_bg = cv2.GaussianBlur(db_filled, (31, 31), sigmaX=9.0)
-    # Masking daratan/pelabuhan berbasis backscatter rata-rata lokal (daratan jauh lebih terang dari laut)
-    sea_only_mask = valid_mask & (local_bg <= sea_median_db + 5.5)
+    # Gabungkan Vector Land Mask + radiometric guard untuk membuang dermaga/daratan
+    sea_only_mask = sea_valid_mask & (local_bg <= sea_median_db + 5.5)
     diff_bright = db_filled - local_bg
     diff_dark = local_bg - db_filled
 

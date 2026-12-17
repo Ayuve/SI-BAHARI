@@ -1,6 +1,7 @@
 geopandas
 requests
 python-dotenv
+scikit-learn
 fastapi
 uvicorn[standard]
 python-multipart

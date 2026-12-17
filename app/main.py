@@ -3,13 +3,13 @@
 from __future__ import annotations
 
 import json
-import shutil
 import tempfile
 from pathlib import Path
 from typing import Literal
 
 import geopandas as gpd
 from fastapi import FastAPI, File, Form, HTTPException, Query, UploadFile
+from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse, JSONResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
@@ -23,10 +23,11 @@ DATA_DIR = BASE_DIR / "data"
 PROCESSED_DIR = DATA_DIR / "processed"
 RAW_DIR = DATA_DIR / "raw"
 STATIC_DIR = Path(__file__).resolve().parent / "static"
+FRONTEND_DIST_DIR = BASE_DIR / "frontend" / "dist"
 STATUS_STORE_PATH = PROCESSED_DIR / "alert_statuses.json"
 
 GEOD = Geod(ellps="WGS84")
-MAX_UPLOAD_BYTES = 25 * 1024 * 1024  # 25 MB limit for modest hardware
+MAX_UPLOAD_BYTES = 25 * 1024 * 1024  # 25 MB limit
 
 LAYER_FILES = {
     "eez": PROCESSED_DIR / "indonesia_eez.geojson",
@@ -41,8 +42,19 @@ LAYER_FILES = {
 app = FastAPI(
     title="SI-BAHARI Maritime Intelligence Platform",
     description="Platform pemantauan Dark Vessel, ZEE Indonesia, WPP-NRI, MPA, ALKI, dan Computer Vision Citra SAR.",
-    version="1.0.0",
+    version="1.1.0",
 )
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["http://localhost:5173", "http://127.0.0.1:5173"],
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
+
+if (FRONTEND_DIST_DIR / "assets").exists():
+    app.mount("/assets", StaticFiles(directory=str(FRONTEND_DIST_DIR / "assets")), name="assets")
 app.mount("/static", StaticFiles(directory=str(STATIC_DIR)), name="static")
 
 
@@ -63,6 +75,9 @@ def _save_status_overrides(overrides: dict[str, dict]) -> None:
 
 @app.get("/")
 def serve_index() -> FileResponse:
+    dist_index = FRONTEND_DIST_DIR / "index.html"
+    if dist_index.exists():
+        return FileResponse(dist_index)
     return FileResponse(STATIC_DIR / "index.html")
 
 
@@ -71,7 +86,9 @@ def health_check() -> dict:
     files_ok = {k: p.exists() for k, p in LAYER_FILES.items()}
     files_ok["alerts"] = (PROCESSED_DIR / "alerts_dark_vessels.geojson").exists()
     files_ok["summary"] = (PROCESSED_DIR / "analytics_summary.json").exists()
+    files_ok["cv_benchmark"] = (PROCESSED_DIR / "cv_evaluation_report.json").exists()
     files_ok["sample_tif"] = (RAW_DIR / "sample_sentinel1_batam.tif").exists()
+    files_ok["frontend_dist"] = (FRONTEND_DIST_DIR / "index.html").exists()
     return {"status": "ok", "datasets": files_ok}
 
 
@@ -98,6 +115,8 @@ def get_alerts(
     wpp_code: str | None = Query(default=None),
     status: str | None = Query(default=None),
     mpa_only: bool = Query(default=False),
+    hide_coastal: bool = Query(default=False),
+    hotspot_only: bool = Query(default=False),
     limit: int = Query(default=300, ge=1, le=3500),
 ) -> JSONResponse:
     path = PROCESSED_DIR / "alerts_dark_vessels.geojson"
@@ -122,6 +141,10 @@ def get_alerts(
         if status and status != "ALL" and props.get("status") != status:
             continue
         if mpa_only and not props.get("in_mpa"):
+            continue
+        if hide_coastal and props.get("is_coastal"):
+            continue
+        if hotspot_only and not props.get("is_hotspot"):
             continue
 
         filtered.append(feat)
@@ -185,9 +208,17 @@ def get_patrol_dispatch(alert_id: str) -> dict:
     }
 
 
+@app.get("/api/cv/benchmark")
+def get_cv_benchmark() -> JSONResponse:
+    path = PROCESSED_DIR / "cv_evaluation_report.json"
+    if not path.exists():
+        raise HTTPException(status_code=404, detail="Laporan benchmark CV belum tersedia.")
+    return JSONResponse(json.loads(path.read_text(encoding="utf-8")))
+
+
 @app.post("/api/cv/scan-sample")
 def scan_sample_geotiff(
-    ship_snr_db: float = Form(default=10.5),
+    ship_snr_db: float = Form(default=13.0),
     oil_drop_db: float = Form(default=5.5),
 ) -> JSONResponse:
     sample_tif = RAW_DIR / "sample_sentinel1_batam.tif"
@@ -202,7 +233,7 @@ def scan_sample_geotiff(
 @app.post("/api/cv/scan-upload")
 async def scan_uploaded_geotiff(
     file: UploadFile = File(...),
-    ship_snr_db: float = Form(default=10.5),
+    ship_snr_db: float = Form(default=13.0),
     oil_drop_db: float = Form(default=5.5),
 ) -> JSONResponse:
     fname = (file.filename or "").lower()

@@ -1,0 +1,108 @@
+{
+  "bbox": [
+    103.85,
+    1.12,
+    104.05,
+    1.28
+  ],
+  "dates": {
+    "2026-11-27": {
+      "gfw_ref_cells": 67,
+      "models": {
+        "1. Naive Global Threshold": {
+          "raw_ship_detections": 544,
+          "pred_001deg_cells": 161,
+          "gfw_ref_cells": 67,
+          "matched_cells_tp": 94,
+          "false_positive_cells": 67,
+          "missed_gfw_cells_fn": 4,
+          "precision": 0.584,
+          "recall": 0.94,
+          "f1_score": 0.72
+        },
+        "2. CFAR Lokal (tanpa Land Mask)": {
+          "raw_ship_detections": 616,
+          "pred_001deg_cells": 176,
+          "gfw_ref_cells": 67,
+          "matched_cells_tp": 81,
+          "false_positive_cells": 95,
+          "missed_gfw_cells_fn": 4,
+          "precision": 0.46,
+          "recall": 0.94,
+          "f1_score": 0.618
+        },
+        "3. SI-BAHARI (CFAR + Land Mask, SNR=10.5 dB)": {
+          "raw_ship_detections": 240,
+          "pred_001deg_cells": 116,
+          "gfw_ref_cells": 67,
+          "matched_cells_tp": 79,
+          "false_positive_cells": 37,
+          "missed_gfw_cells_fn": 6,
+          "precision": 0.681,
+          "recall": 0.91,
+          "f1_score": 0.779
+        },
+        "4. SI-BAHARI Tuned (CFAR + Land Mask, SNR=13.0 dB)": {
+          "raw_ship_detections": 200,
+          "pred_001deg_cells": 108,
+          "gfw_ref_cells": 67,
+          "matched_cells_tp": 79,
+          "false_positive_cells": 29,
+          "missed_gfw_cells_fn": 5,
+          "precision": 0.731,
+          "recall": 0.925,
+          "f1_score": 0.817
+        }
+      }
+    },
+    "2026-12-08": {
+      "gfw_ref_cells": 80,
+      "models": {
+        "1. Naive Global Threshold": {
+          "raw_ship_detections": 368,
+          "pred_001deg_cells": 177,
+          "gfw_ref_cells": 80,
+          "matched_cells_tp": 109,
+          "false_positive_cells": 68,
+          "missed_gfw_cells_fn": 5,
+          "precision": 0.616,
+          "recall": 0.938,
+          "f1_score": 0.743
+        },
+        "2. CFAR Lokal (tanpa Land Mask)": {
+          "raw_ship_detections": 674,
+          "pred_001deg_cells": 218,
+          "gfw_ref_cells": 80,
+          "matched_cells_tp": 110,
+          "false_positive_cells": 108,
+          "missed_gfw_cells_fn": 5,
+          "precision": 0.505,
+          "recall": 0.938,
+          "f1_score": 0.656
+        },
+        "3. SI-BAHARI (CFAR + Land Mask, SNR=10.5 dB)": {
+          "raw_ship_detections": 287,
+          "pred_001deg_cells": 150,
+          "gfw_ref_cells": 80,
+          "matched_cells_tp": 104,
+          "false_positive_cells": 46,
+          "missed_gfw_cells_fn": 9,
+          "precision": 0.693,
+          "recall": 0.887,
+          "f1_score": 0.778
+        },
+        "4. SI-BAHARI Tuned (CFAR + Land Mask, SNR=13.0 dB)": {
+          "raw_ship_detections": 249,
+          "pred_001deg_cells": 148,
+          "gfw_ref_cells": 80,
+          "matched_cells_tp": 106,
+          "false_positive_cells": 42,
+          "missed_gfw_cells_fn": 8,
+          "precision": 0.716,
+          "recall": 0.9,
+          "f1_score": 0.798
+        }
+      }
+    }
+  }
+}
