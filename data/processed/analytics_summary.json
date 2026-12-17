@@ -1,0 +1,226 @@
+{
+  "period": "2026-12-01 s.d. 2026-12-05 (SAR) & 2026-11-01 s.d. 2026-12-05 (Events)",
+  "totals": {
+    "dark_vessel_points": 3079,
+    "dark_detections": 3163,
+    "ais_matched_detections": 2144,
+    "overall_dark_ratio_pct": 59.6,
+    "critical_alerts": 209,
+    "high_alerts": 1894,
+    "mpa_intrusions": 265,
+    "outside_alki": 2740,
+    "frontier_alerts": 891,
+    "events_total": 200,
+    "encounters_count": 100,
+    "loitering_count": 100
+  },
+  "wpp_ranking": [
+    {
+      "wpp_code": "WPP-NRI 712",
+      "wpp_id": "712",
+      "region_name": "Laut Jawa",
+      "dark_vessels": 868,
+      "dark_detections": 890,
+      "ais_matched_detections": 508,
+      "dark_ratio_pct": 63.7,
+      "mpa_intrusions": 6,
+      "critical_or_high": 454,
+      "avg_risk_score": 52.4,
+      "events_count": 13
+    },
+    {
+      "wpp_code": "WPP-NRI 711",
+      "wpp_id": "711",
+      "region_name": "Selat Karimata, Laut Natuna, dan Laut China Selatan",
+      "dark_vessels": 431,
+      "dark_detections": 442,
+      "ais_matched_detections": 460,
+      "dark_ratio_pct": 49.0,
+      "mpa_intrusions": 54,
+      "critical_or_high": 340,
+      "avg_risk_score": 62.7,
+      "events_count": 61
+    },
+    {
+      "wpp_code": "WPP-NRI 718",
+      "wpp_id": "718",
+      "region_name": "Laut Aru, Laut Arafuru, dan Laut Timor bagian Timur",
+      "dark_vessels": 228,
+      "dark_detections": 233,
+      "ais_matched_detections": 35,
+      "dark_ratio_pct": 86.9,
+      "mpa_intrusions": 8,
+      "critical_or_high": 222,
+      "avg_risk_score": 70.2,
+      "events_count": 61
+    },
+    {
+      "wpp_code": "WPP-NRI 572",
+      "wpp_id": "572",
+      "region_name": "Samudera Hindia sebelah Barat Sumatera dan Selat Sunda",
+      "dark_vessels": 98,
+      "dark_detections": 101,
+      "ais_matched_detections": 28,
+      "dark_ratio_pct": 78.3,
+      "mpa_intrusions": 42,
+      "critical_or_high": 93,
+      "avg_risk_score": 71.2,
+      "events_count": 8
+    },
+    {
+      "wpp_code": "WPP-NRI 713",
+      "wpp_id": "713",
+      "region_name": "Selat Makassar, Teluk Bone, Laut Flores, dan Laut Bali",
+      "dark_vessels": 129,
+      "dark_detections": 130,
+      "ais_matched_detections": 31,
+      "dark_ratio_pct": 80.7,
+      "mpa_intrusions": 34,
+      "critical_or_high": 84,
+      "avg_risk_score": 59.9,
+      "events_count": 2
+    },
+    {
+      "wpp_code": "WPP-NRI 571",
+      "wpp_id": "571",
+      "region_name": "Selat Malaka dan Laut Andaman",
+      "dark_vessels": 64,
+      "dark_detections": 64,
+      "ais_matched_detections": 198,
+      "dark_ratio_pct": 24.4,
+      "mpa_intrusions": 2,
+      "critical_or_high": 64,
+      "avg_risk_score": 66.2,
+      "events_count": 34
+    },
+    {
+      "wpp_code": "WPP-NRI 715",
+      "wpp_id": "715",
+      "region_name": "Teluk Tomini, Laut Maluku, Laut Halmahera, Laut Seram, dan Teluk Berau",
+      "dark_vessels": 132,
+      "dark_detections": 133,
+      "ais_matched_detections": 65,
+      "dark_ratio_pct": 67.2,
+      "mpa_intrusions": 45,
+      "critical_or_high": 63,
+      "avg_risk_score": 57.9,
+      "events_count": 0
+    },
+    {
+      "wpp_code": "WPP-NRI 573",
+      "wpp_id": "573",
+      "region_name": "Samudera Hindia sebelah Selatan Jawa hingga Selatan Nusa Tenggara, Laut Sawu, dan Laut Timor bagian Barat",
+      "dark_vessels": 65,
+      "dark_detections": 66,
+      "ais_matched_detections": 91,
+      "dark_ratio_pct": 42.0,
+      "mpa_intrusions": 9,
+      "critical_or_high": 56,
+      "avg_risk_score": 63.3,
+      "events_count": 1
+    },
+    {
+      "wpp_code": "WPP-NRI 714",
+      "wpp_id": "714",
+      "region_name": "Teluk Tolo dan Laut Banda",
+      "dark_vessels": 117,
+      "dark_detections": 117,
+      "ais_matched_detections": 62,
+      "dark_ratio_pct": 65.4,
+      "mpa_intrusions": 13,
+      "critical_or_high": 28,
+      "avg_risk_score": 47.5,
+      "events_count": 0
+    },
+    {
+      "wpp_code": "WPP-NRI 717",
+      "wpp_id": "717",
+      "region_name": "Teluk Cenderawasih dan Samudera Pasifik",
+      "dark_vessels": 28,
+      "dark_detections": 28,
+      "ais_matched_detections": 1,
+      "dark_ratio_pct": 96.6,
+      "mpa_intrusions": 0,
+      "critical_or_high": 28,
+      "avg_risk_score": 61.6,
+      "events_count": 1
+    },
+    {
+      "wpp_code": "WPP-NRI 716",
+      "wpp_id": "716",
+      "region_name": "Laut Sulawesi dan sebelah Utara Pulau Halmahera",
+      "dark_vessels": 16,
+      "dark_detections": 16,
+      "ais_matched_detections": 14,
+      "dark_ratio_pct": 53.3,
+      "mpa_intrusions": 1,
+      "critical_or_high": 11,
+      "avg_risk_score": 56.2,
+      "events_count": 0
+    }
+  ],
+  "daily_trend": [
+    {
+      "date": "2026-12-01",
+      "points": 818,
+      "detections": 827
+    },
+    {
+      "date": "2026-12-02",
+      "points": 293,
+      "detections": 299
+    },
+    {
+      "date": "2026-12-03",
+      "points": 1280,
+      "detections": 1327
+    },
+    {
+      "date": "2026-12-04",
+      "points": 688,
+      "detections": 710
+    }
+  ],
+  "event_flags_top10": [
+    {
+      "flag": "IDN",
+      "count": 136
+    },
+    {
+      "flag": "UNKNOWN",
+      "count": 14
+    },
+    {
+      "flag": "MOZ",
+      "count": 7
+    },
+    {
+      "flag": "PAN",
+      "count": 6
+    },
+    {
+      "flag": "AND",
+      "count": 5
+    },
+    {
+      "flag": "CMR",
+      "count": 4
+    },
+    {
+      "flag": "LBR",
+      "count": 4
+    },
+    {
+      "flag": "COM",
+      "count": 3
+    },
+    {
+      "flag": "STP",
+      "count": 2
+    },
+    {
+      "flag": "VUT",
+      "count": 2
+    }
+  ]
+}

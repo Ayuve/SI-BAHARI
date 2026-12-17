@@ -1,0 +1,9 @@
+geopandas
+requests
+python-dotenv
+fastapi
+uvicorn[standard]
+python-multipart
+rasterio
+opencv-python-headless
+pillow

@@ -1,0 +1,959 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SI-BAHARI — Maritime Domain Awareness & Dark Vessel Platform</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+  <style>
+    :root {
+      --bg: #07111e;
+      --panel: #0d1b2e;
+      --panel-2: #12243d;
+      --border: #1e3554;
+      --text: #e6eef8;
+      --muted: #8ca3bf;
+      --accent: #38bdf8;
+      --kritis: #ef4444;
+      --tinggi: #f97316;
+      --sedang: #eab308;
+      --rendah: #22c55e;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Inter", "Segoe UI", system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    header {
+      height: 58px;
+      background: linear-gradient(90deg, #091526, #0f2542);
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 20px;
+      flex-shrink: 0;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .brand-badge {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      background: linear-gradient(135deg, #0284c7, #38bdf8);
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      color: #041322;
+      font-size: 14px;
+    }
+    .brand h1 { font-size: 16px; margin: 0; letter-spacing: 0.4px; }
+    .brand span { font-size: 11px; color: var(--muted); display: block; }
+    nav.tabs { display: flex; gap: 8px; }
+    .tab-btn {
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--muted);
+      padding: 7px 14px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 13px;
+      font-weight: 600;
+      transition: 0.15s;
+    }
+    .tab-btn.active {
+      background: var(--accent);
+      color: #041322;
+      border-color: var(--accent);
+    }
+    .period-pill {
+      font-size: 11px;
+      color: var(--accent);
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      padding: 5px 10px;
+      border-radius: 999px;
+    }
+
+    main {
+      flex: 1;
+      overflow: hidden;
+      position: relative;
+    }
+    .view { display: none; height: 100%; width: 100%; }
+    .view.active { display: flex; }
+
+    /* Command Map Layout */
+    .sidebar {
+      width: 370px;
+      background: var(--panel);
+      border-right: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      flex-shrink: 0;
+    }
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+      padding: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+    .kpi-card {
+      background: var(--panel-2);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 9px 11px;
+    }
+    .kpi-card .label { font-size: 11px; color: var(--muted); }
+    .kpi-card .val { font-size: 19px; font-weight: 700; margin-top: 2px; }
+    .filters {
+      padding: 10px 12px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+    select, input[type="number"] {
+      background: var(--bg);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 6px 8px;
+      font-size: 12px;
+      width: 100%;
+    }
+    .checkbox-row {
+      grid-column: span 2;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .queue-header {
+      padding: 8px 12px;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      border-bottom: 1px solid var(--border);
+    }
+    .alert-list {
+      flex: 1;
+      overflow-y: auto;
+      padding: 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+    .alert-item {
+      background: var(--panel-2);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: 8px;
+      padding: 9px 10px;
+      cursor: pointer;
+      transition: 0.15s;
+    }
+    .alert-item:hover, .alert-item.selected {
+      border-color: var(--accent);
+      background: #173052;
+    }
+    .alert-item.KRITIS { border-left-color: var(--kritis); }
+    .alert-item.Tinggi { border-left-color: var(--tinggi); }
+    .alert-item.Sedang { border-left-color: var(--sedang); }
+    .alert-item.Rendah { border-left-color: var(--rendah); }
+    .alert-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .badge {
+      font-size: 10px;
+      padding: 2px 7px;
+      border-radius: 999px;
+      font-weight: 700;
+    }
+    .badge.KRITIS { background: rgba(239,68,68,0.2); color: #fca5a5; }
+    .badge.Tinggi { background: rgba(249,115,22,0.2); color: #fdba74; }
+    .badge.Sedang { background: rgba(234,179,8,0.2); color: #fde047; }
+    .badge.Rendah { background: rgba(34,197,94,0.2); color: #86efac; }
+    .alert-meta { font-size: 11px; color: var(--muted); margin-top: 4px; }
+
+    .map-wrap {
+      flex: 1;
+      position: relative;
+      height: 100%;
+    }
+    #map { width: 100%; height: 100%; background: #040d17; }
+    .layer-box {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      z-index: 900;
+      background: rgba(13, 27, 46, 0.93);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 12px;
+      width: 220px;
+      backdrop-filter: blur(6px);
+    }
+    .layer-box h4 { margin: 0 0 8px 0; font-size: 12px; color: var(--accent); }
+    .layer-box label { display: flex; align-items: center; gap: 7px; margin: 5px 0; cursor: pointer; }
+
+    .detail-drawer {
+      position: absolute;
+      bottom: 14px;
+      left: 14px;
+      z-index: 900;
+      width: 440px;
+      max-width: calc(100% - 28px);
+      background: rgba(13, 27, 46, 0.96);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+      display: none;
+      box-shadow: 0 12px 32px rgba(0,0,0,0.5);
+    }
+    .detail-drawer.open { display: block; }
+    .detail-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+    }
+    .close-btn {
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--muted);
+      border-radius: 6px;
+      cursor: pointer;
+      padding: 2px 8px;
+    }
+    .reason-list {
+      font-size: 12px;
+      color: #cbd5e1;
+      margin: 8px 0;
+      padding-left: 16px;
+    }
+    .dispatch-box {
+      background: var(--panel-2);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px 10px;
+      font-size: 11.5px;
+      margin: 8px 0;
+    }
+    .status-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 8px;
+    }
+    .status-btn {
+      border: 1px solid var(--border);
+      background: var(--panel-2);
+      color: var(--text);
+      border-radius: 6px;
+      padding: 5px 9px;
+      font-size: 11px;
+      cursor: pointer;
+    }
+    .status-btn:hover { border-color: var(--accent); color: var(--accent); }
+    .status-btn.active { background: var(--accent); color: #041322; border-color: var(--accent); font-weight: 700; }
+
+    /* Analytics & CV Views */
+    .scroll-view {
+      flex-direction: column;
+      overflow-y: auto;
+      padding: 20px;
+      gap: 18px;
+    }
+    .analytics-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 12px;
+    }
+    .charts-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 16px;
+    }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+    }
+    .card h3 { margin: 0 0 12px 0; font-size: 14px; color: var(--accent); }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12.5px;
+    }
+    th, td {
+      text-align: left;
+      padding: 8px 10px;
+      border-bottom: 1px solid var(--border);
+    }
+    th { color: var(--muted); font-size: 11px; text-transform: uppercase; }
+
+    .cv-grid {
+      display: grid;
+      grid-template-columns: 340px 1fr 1fr;
+      gap: 16px;
+      min-height: 460px;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: #041322;
+      border: none;
+      border-radius: 8px;
+      padding: 9px 14px;
+      font-weight: 700;
+      cursor: pointer;
+      width: 100%;
+      margin-top: 8px;
+    }
+    .btn-secondary {
+      background: var(--panel-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 9px 14px;
+      font-weight: 600;
+      cursor: pointer;
+      width: 100%;
+      margin-top: 8px;
+    }
+    #cvMap { width: 100%; height: 380px; border-radius: 8px; background: #040d17; }
+    .cv-preview-img {
+      width: 100%;
+      height: 380px;
+      object-fit: contain;
+      background: #040d17;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+    }
+    @media (max-width: 1050px) {
+      .charts-grid, .cv-grid { grid-template-columns: 1fr; }
+      .sidebar { width: 300px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="brand-badge">SB</div>
+      <div>
+        <h1>SI-BAHARI</h1>
+        <span>Sistem Intelijen Maritim, Dark Vessel & ZEE Indonesia</span>
+      </div>
+    </div>
+    <nav class="tabs">
+      <button class="tab-btn active" onclick="switchTab('mapView', this)">Command Map & Alerts</button>
+      <button class="tab-btn" onclick="switchTab('analyticsView', this)">Analitik WPP & Tren</button>
+      <button class="tab-btn" onclick="switchTab('cvView', this)">Scan Citra SAR (CV)</button>
+    </nav>
+    <div class="period-pill" id="periodPill">Memuat data...</div>
+  </header>
+
+  <main>
+    <!-- VIEW 1: COMMAND MAP -->
+    <section id="mapView" class="view active">
+      <aside class="sidebar">
+        <div class="kpi-grid">
+          <div class="kpi-card">
+            <div class="label">Dark Vessel (SAR)</div>
+            <div class="val" id="kpiDark">-</div>
+          </div>
+          <div class="kpi-card">
+            <div class="label">Rasio Dark Nasional</div>
+            <div class="val" id="kpiRatio" style="color:var(--tinggi)">-</div>
+          </div>
+          <div class="kpi-card">
+            <div class="label">Alert Kritis / Tinggi</div>
+            <div class="val" id="kpiCrit" style="color:var(--kritis)">-</div>
+          </div>
+          <div class="kpi-card">
+            <div class="label">Intrusi MPA / Events</div>
+            <div class="val" id="kpiMpa">-</div>
+          </div>
+        </div>
+
+        <div class="filters">
+          <select id="filterRisk">
+            <option value="ALL">Semua Risiko</option>
+            <option value="KRITIS">KRITIS (80–100)</option>
+            <option value="Tinggi">Tinggi (60–79)</option>
+            <option value="Sedang">Sedang (40–59)</option>
+            <option value="Rendah">Rendah (&lt;40)</option>
+          </select>
+          <select id="filterWpp">
+            <option value="ALL">Semua WPP-NRI</option>
+          </select>
+          <select id="filterStatus">
+            <option value="ALL">Semua Status</option>
+            <option value="Baru">Baru</option>
+            <option value="Investigasi">Investigasi</option>
+            <option value="Patroli Dikirim">Patroli Dikirim</option>
+            <option value="Selesai">Selesai</option>
+            <option value="False Alarm">False Alarm</option>
+          </select>
+          <select id="filterLimit">
+            <option value="300">Tampilkan 300 teratas</option>
+            <option value="800">Tampilkan 800 teratas</option>
+            <option value="3500">Semua titik</option>
+          </select>
+          <div class="checkbox-row">
+            <label><input type="checkbox" id="filterMpaOnly" /> Hanya dalam Kawasan MPA</label>
+            <span id="shownCount">0 tampil</span>
+          </div>
+        </div>
+
+        <div class="queue-header">
+          <span>ANTREAN PERINGATAN PRIORITAS</span>
+          <span style="color:var(--accent)">Urut: Risk Score ↓</span>
+        </div>
+        <div class="alert-list" id="alertList"></div>
+      </aside>
+
+      <div class="map-wrap">
+        <div id="map"></div>
+        <div class="layer-box">
+          <h4>Peta Dasar (Basemap)</h4>
+          <select id="basemapSelect" onchange="switchBasemap(this.value)" style="margin-bottom:10px">
+            <option value="esri_dark">Dark Maritime (Esri)</option>
+            <option value="esri_sat">Citra Satelit (Esri)</option>
+            <option value="esri_ocean">Peta Laut (Esri Ocean)</option>
+            <option value="osm">OpenStreetMap</option>
+          </select>
+          <h4>Layer Spasial</h4>
+          <label><input type="checkbox" checked onchange="toggleLayer('eez', this.checked)" /> Batas ZEE Indonesia</label>
+          <label><input type="checkbox" checked onchange="toggleLayer('outer', this.checked)" /> Batas Maritim Terluar</label>
+          <label><input type="checkbox" onchange="toggleLayer('wpp', this.checked)" /> Wilayah WPP-NRI (11)</label>
+          <label><input type="checkbox" onchange="toggleLayer('mpa', this.checked)" /> Konservasi MPA (439)</label>
+          <label><input type="checkbox" checked onchange="toggleLayer('alki', this.checked)" /> Koridor Resmi ALKI</label>
+          <label><input type="checkbox" checked onchange="toggleLayer('bases', this.checked)" /> Pangkalan Patroli (8)</label>
+          <label><input type="checkbox" checked onchange="toggleLayer('events', this.checked)" /> Events Loitering/Encounters</label>
+        </div>
+
+        <div class="detail-drawer" id="detailDrawer">
+          <div class="detail-head">
+            <div>
+              <strong id="dTitle">Alert</strong>
+              <span class="badge" id="dBadge" style="margin-left:6px"></span>
+            </div>
+            <button class="close-btn" onclick="closeDrawer()">Tutup ✕</button>
+          </div>
+          <div style="font-size:12px; color:var(--muted)" id="dMeta"></div>
+          <ul class="reason-list" id="dReasons"></ul>
+          <div class="dispatch-box" id="dDispatch">Menghitung pangkalan patroli terdekat...</div>
+          <div style="font-size:11px; color:var(--muted)">Ubah Status Penanganan:</div>
+          <div class="status-actions" id="dActions"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 2: ANALYTICS -->
+    <section id="analyticsView" class="view scroll-view">
+      <div class="analytics-cards" id="analyticsCards"></div>
+      <div class="charts-grid">
+        <div class="card">
+          <h3>Perbandingan Dark Vessel vs Kapal Terpantau AIS per WPP-NRI</h3>
+          <canvas id="wppChart" height="120"></canvas>
+        </div>
+        <div class="card">
+          <h3>Top Bendera Kapal pada Events (Loitering & Encounters)</h3>
+          <canvas id="flagChart" height="200"></canvas>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Peringkat Kerawanan Wilayah Pengelolaan Perikanan (WPP-NRI)</h3>
+        <table>
+          <thead>
+            <tr>
+              <th>WPP</th>
+              <th>Wilayah</th>
+              <th>Dark Vessels</th>
+              <th>AIS Matched</th>
+              <th>Rasio Dark</th>
+              <th>Intrusi MPA</th>
+              <th>Kritis / Tinggi</th>
+              <th>Events</th>
+              <th>Rata2 Skor</th>
+            </tr>
+          </thead>
+          <tbody id="wppTableBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- VIEW 3: COMPUTER VISION SCAN -->
+    <section id="cvView" class="view scroll-view">
+      <div class="cv-grid">
+        <div class="card">
+          <h3>Lab Computer Vision Citra SAR</h3>
+          <p style="font-size:12px; color:var(--muted); line-height:1.5">
+            Detektor adaptif berbasis skala desibel (CFAR-inspired) untuk mendeteksi <strong>kandidat kapal</strong> (pantulan terang) & <strong>indikasi tumpahan minyak / oil spill</strong> (bercak gelap memanjang) pada GeoTIFF Sentinel-1.
+          </p>
+          <label style="font-size:12px; display:block; margin-top:10px">
+            Ambang Kapal (SNR dB di atas latar laut): <strong id="lblSnr">10.5</strong>
+            <input type="range" id="rngSnr" min="7" max="16" step="0.5" value="10.5" oninput="lblSnr.textContent=this.value" style="width:100%" />
+          </label>
+          <label style="font-size:12px; display:block; margin-top:10px">
+            Ambang Oil Spill (Penurunan dB): <strong id="lblOil">5.5</strong>
+            <input type="range" id="rngOil" min="3.5" max="9" step="0.5" value="5.5" oninput="lblOil.textContent=this.value" style="width:100%" />
+          </label>
+          <button class="btn-primary" onclick="scanSampleGeoTIFF()">Scan Sampel Sentinel-1 Batam (917 KB)</button>
+
+          <hr style="border-color:var(--border); margin:16px 0" />
+          <label style="font-size:12px; display:block; margin-bottom:6px">Atau Upload Potongan GeoTIFF (.tif) Sendiri (maks 25 MB):</label>
+          <input type="file" id="tifFileInput" accept=".tif,.tiff" style="font-size:12px; width:100%" />
+          <button class="btn-secondary" onclick="scanUploadedGeoTIFF()">Upload & Scan GeoTIFF</button>
+
+          <div id="cvStats" style="margin-top:14px; font-size:12px; color:var(--muted)"></div>
+        </div>
+
+        <div class="card">
+          <h3>Hasil Deteksi Visual SAR (Merah = Kapal, Oranye = Oil Spill)</h3>
+          <img id="cvPreviewImg" class="cv-preview-img" alt="Preview hasil scan SAR akan muncul di sini" />
+        </div>
+
+        <div class="card">
+          <h3>Proyeksi Spasial Deteksi CV ke Peta Koordinat</h3>
+          <div id="cvMap"></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Daftar Objek Terdeteksi dari Citra SAR</h3>
+        <table>
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Jenis</th>
+              <th>Koordinat / Luas</th>
+              <th>Detail (Panjang / SNR / Elongasi)</th>
+            </tr>
+          </thead>
+          <tbody id="cvTableBody">
+            <tr><td colspan="4" style="color:var(--muted)">Klik "Scan Sampel Sentinel-1 Batam" untuk melihat hasil deteksi.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const RISK_COLORS = {
+      KRITIS: "#ef4444",
+      Tinggi: "#f97316",
+      Sedang: "#eab308",
+      Rendah: "#22c55e",
+    };
+
+    const map = L.map("map", { preferCanvas: true }).setView([-2.2, 117.5], 5);
+
+    const BASEMAPS = {
+      esri_dark: L.layerGroup([
+        L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}", {
+          attribution: "Tiles &copy; Esri | GFW & Marine Regions & BIG",
+          maxZoom: 16,
+        }),
+        L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Reference/MapServer/tile/{z}/{y}/{x}", {
+          maxZoom: 16,
+        }),
+      ]),
+      esri_sat: L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}", {
+        attribution: "Imagery &copy; Esri | GFW & Marine Regions & BIG",
+        maxZoom: 18,
+      }),
+      esri_ocean: L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Ocean/World_Ocean_Base/MapServer/tile/{z}/{y}/{x}", {
+        attribution: "Ocean &copy; Esri | GFW & Marine Regions & BIG",
+        maxZoom: 16,
+      }),
+      osm: L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+        attribution: "&copy; OpenStreetMap | GFW & Marine Regions & BIG",
+        maxZoom: 18,
+      }),
+    };
+    let activeBasemap = BASEMAPS.esri_dark.addTo(map);
+
+    function switchBasemap(key) {
+      if (activeBasemap) map.removeLayer(activeBasemap);
+      activeBasemap = BASEMAPS[key] || BASEMAPS.esri_dark;
+      activeBasemap.addTo(map);
+    }
+
+    const layers = {
+      eez: L.layerGroup().addTo(map),
+      outer: L.layerGroup().addTo(map),
+      wpp: L.layerGroup(),
+      mpa: L.layerGroup(),
+      alki: L.layerGroup().addTo(map),
+      bases: L.layerGroup().addTo(map),
+      events: L.layerGroup().addTo(map),
+      alerts: L.layerGroup().addTo(map),
+      dispatchLine: L.layerGroup().addTo(map),
+    };
+
+    let currentAlerts = [];
+    let selectedAlertId = null;
+    let wppChartInstance = null;
+    let flagChartInstance = null;
+
+    const cvMap = L.map("cvMap", { preferCanvas: true }).setView([1.2, 103.95], 11);
+    L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}", {
+      attribution: "Imagery &copy; Esri",
+      maxZoom: 18,
+    }).addTo(cvMap);
+    const cvOverlayLayer = L.layerGroup().addTo(cvMap);
+
+    function switchTab(viewId, btn) {
+      document.querySelectorAll(".view").forEach(v => v.classList.remove("active"));
+      document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+      document.getElementById(viewId).classList.add("active");
+      btn.classList.add("active");
+      if (viewId === "mapView") setTimeout(() => map.invalidateSize(), 100);
+      if (viewId === "cvView") setTimeout(() => cvMap.invalidateSize(), 100);
+    }
+
+    function toggleLayer(name, checked) {
+      if (!layers[name]) return;
+      if (checked) map.addLayer(layers[name]);
+      else map.removeLayer(layers[name]);
+    }
+
+    async function loadBaseLayers() {
+      const [eez, outer, wpp, alki, bases, events, mpa] = await Promise.all([
+        fetch("/api/layers/eez").then(r => r.json()),
+        fetch("/api/layers/outer_borders").then(r => r.json()),
+        fetch("/api/layers/wpp").then(r => r.json()),
+        fetch("/api/layers/alki").then(r => r.json()),
+        fetch("/api/layers/patrol_bases").then(r => r.json()),
+        fetch("/api/layers/events").then(r => r.json()),
+        fetch("/api/layers/mpa").then(r => r.json()),
+      ]);
+
+      L.geoJSON(eez, { style: { color: "#0284c7", weight: 1.5, fillOpacity: 0.04 } }).addTo(layers.eez);
+      L.geoJSON(outer, { style: { color: "#f43f5e", weight: 2, dashArray: "6,4" } }).addTo(layers.outer);
+      L.geoJSON(wpp, {
+        style: { color: "#64748b", weight: 1, fillOpacity: 0.02 },
+        onEachFeature: (f, l) => l.bindTooltip(`${f.properties.wpp_code}: ${f.properties.region_name}`),
+      }).addTo(layers.wpp);
+      L.geoJSON(mpa, {
+        style: { color: "#10b981", weight: 1, fillColor: "#10b981", fillOpacity: 0.16 },
+        onEachFeature: (f, l) => l.bindTooltip(`MPA: ${f.properties.name || "Kawasan Konservasi"}`),
+      }).addTo(layers.mpa);
+      L.geoJSON(alki, { style: { color: "#38bdf8", weight: 2.5, opacity: 0.7 } }).addTo(layers.alki);
+
+      L.geoJSON(bases, {
+        pointToLayer: (f, latlng) => L.circleMarker(latlng, {
+          radius: 7, color: "#fff", weight: 1.5, fillColor: "#38bdf8", fillOpacity: 0.95
+        }),
+        onEachFeature: (f, l) => l.bindPopup(`<b>${f.properties.name}</b><br/>${f.properties.agency}`),
+      }).addTo(layers.bases);
+
+      L.geoJSON(events, {
+        pointToLayer: (f, latlng) => {
+          const isEnc = f.properties.event_type === "encounter";
+          return L.circleMarker(latlng, {
+            radius: 5,
+            color: isEnc ? "#c084fc" : "#facc15",
+            weight: 1.2,
+            fillColor: isEnc ? "#a855f7" : "#eab308",
+            fillOpacity: 0.75,
+          });
+        },
+        onEachFeature: (f, l) => {
+          const p = f.properties;
+          l.bindPopup(
+            `<b>Event ${p.event_type.toUpperCase()}</b><br/>` +
+            `Kapal: ${p.vessel_name} (${p.flag})<br/>` +
+            `Durasi: ${p.duration_hours} jam | WPP: ${p.wpp_code}<br/>` +
+            `Skor: ${p.risk_score} (${p.risk_level})`
+          );
+        },
+      }).addTo(layers.events);
+    }
+
+    async function loadSummary() {
+      const s = await fetch("/api/summary").then(r => r.json());
+      const t = s.totals;
+      document.getElementById("periodPill").textContent = s.period;
+      document.getElementById("kpiDark").textContent = t.dark_vessel_points.toLocaleString("id-ID");
+      document.getElementById("kpiRatio").textContent = `${t.overall_dark_ratio_pct}%`;
+      document.getElementById("kpiCrit").textContent = `${t.critical_alerts} / ${t.high_alerts}`;
+      document.getElementById("kpiMpa").textContent = `${t.mpa_intrusions} / ${t.events_total}`;
+
+      const wppSelect = document.getElementById("filterWpp");
+      s.wpp_ranking.forEach(w => {
+        const opt = document.createElement("option");
+        opt.value = w.wpp_code;
+        opt.textContent = `${w.wpp_code} (${w.dark_vessels})`;
+        wppSelect.appendChild(opt);
+      });
+
+      renderAnalyticsView(s);
+    }
+
+    function renderAnalyticsView(s) {
+      const t = s.totals;
+      document.getElementById("analyticsCards").innerHTML = `
+        <div class="kpi-card"><div class="label">Total Deteksi Dark (SAR)</div><div class="val">${t.dark_detections.toLocaleString("id-ID")}</div></div>
+        <div class="kpi-card"><div class="label">Deteksi Terpantau AIS</div><div class="val" style="color:var(--accent)">${t.ais_matched_detections.toLocaleString("id-ID")}</div></div>
+        <div class="kpi-card"><div class="label">Di Luar Koridor ALKI</div><div class="val" style="color:var(--sedang)">${t.outside_alki.toLocaleString("id-ID")}</div></div>
+        <div class="kpi-card"><div class="label">Zona Frontier (&lt;60 NM)</div><div class="val" style="color:var(--tinggi)">${t.frontier_alerts.toLocaleString("id-ID")}</div></div>
+        <div class="kpi-card"><div class="label">Loitering / Encounters</div><div class="val">${t.loitering_count} / ${t.encounters_count}</div></div>
+      `;
+
+      const tbody = document.getElementById("wppTableBody");
+      tbody.innerHTML = s.wpp_ranking.map(w => `
+        <tr>
+          <td><strong>${w.wpp_code}</strong></td>
+          <td>${w.region_name}</td>
+          <td>${w.dark_vessels}</td>
+          <td>${w.ais_matched_detections}</td>
+          <td><strong style="color:${w.dark_ratio_pct >= 70 ? '#ef4444' : '#38bdf8'}">${w.dark_ratio_pct}%</strong></td>
+          <td>${w.mpa_intrusions}</td>
+          <td>${w.critical_or_high}</td>
+          <td>${w.events_count}</td>
+          <td>${w.avg_risk_score}</td>
+        </tr>
+      `).join("");
+
+      if (wppChartInstance) wppChartInstance.destroy();
+      wppChartInstance = new Chart(document.getElementById("wppChart"), {
+        type: "bar",
+        data: {
+          labels: s.wpp_ranking.map(w => w.wpp_code.replace("WPP-NRI ", "WPP ")),
+          datasets: [
+            { label: "Dark Vessels (SAR Unmatched)", data: s.wpp_ranking.map(w => w.dark_detections), backgroundColor: "#ef4444" },
+            { label: "AIS Matched", data: s.wpp_ranking.map(w => w.ais_matched_detections), backgroundColor: "#38bdf8" },
+          ],
+        },
+        options: {
+          plugins: { legend: { labels: { color: "#e6eef8" } } },
+          scales: {
+            x: { ticks: { color: "#8ca3bf" }, grid: { color: "#1e3554" } },
+            y: { ticks: { color: "#8ca3bf" }, grid: { color: "#1e3554" } },
+          },
+        },
+      });
+
+      if (flagChartInstance) flagChartInstance.destroy();
+      flagChartInstance = new Chart(document.getElementById("flagChart"), {
+        type: "doughnut",
+        data: {
+          labels: s.event_flags_top10.map(f => f.flag),
+          datasets: [{
+            data: s.event_flags_top10.map(f => f.count),
+            backgroundColor: ["#38bdf8","#ef4444","#f97316","#eab308","#22c55e","#a855f7","#ec4899","#14b8a6","#64748b","#f43f5e"],
+          }],
+        },
+        options: {
+          plugins: { legend: { position: "bottom", labels: { color: "#e6eef8", font: { size: 11 } } } },
+        },
+      });
+    }
+
+    async function loadAlerts() {
+      const params = new URLSearchParams({
+        risk_level: document.getElementById("filterRisk").value,
+        wpp_code: document.getElementById("filterWpp").value,
+        status: document.getElementById("filterStatus").value,
+        mpa_only: document.getElementById("filterMpaOnly").checked,
+        limit: document.getElementById("filterLimit").value,
+      });
+      const res = await fetch(`/api/alerts?${params.toString()}`).then(r => r.json());
+      currentAlerts = res.features || [];
+      document.getElementById("shownCount").textContent = `${currentAlerts.length} tampil`;
+
+      layers.alerts.clearLayers();
+      L.geoJSON(res, {
+        pointToLayer: (f, latlng) => {
+          const p = f.properties;
+          return L.circleMarker(latlng, {
+            radius: p.risk_level === "KRITIS" ? 6.5 : 4.5,
+            color: "#041322",
+            weight: 1,
+            fillColor: RISK_COLORS[p.risk_level] || "#38bdf8",
+            fillOpacity: 0.9,
+          });
+        },
+        onEachFeature: (f, l) => {
+          l.on("click", () => selectAlert(f));
+        },
+      }).addTo(layers.alerts);
+
+      const listEl = document.getElementById("alertList");
+      listEl.innerHTML = currentAlerts.slice(0, 150).map(f => {
+        const p = f.properties;
+        const activeCls = p.alert_id === selectedAlertId ? "selected" : "";
+        return `
+          <div class="alert-item ${p.risk_level} ${activeCls}" onclick='selectAlertById("${p.alert_id}")'>
+            <div class="alert-top">
+              <span>${p.alert_id} • Skor ${p.risk_score}</span>
+              <span class="badge ${p.risk_level}">${p.risk_level}</span>
+            </div>
+            <div class="alert-meta">
+              ${p.wpp_code} • ${p.date} • Status: <strong>${p.status}</strong><br/>
+              Patroli: ${p.nearest_base} (${p.nearest_base_nm} NM)
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function selectAlertById(id) {
+      const feat = currentAlerts.find(f => f.properties.alert_id === id);
+      if (feat) selectAlert(feat);
+    }
+
+    async function selectAlert(feat) {
+      const p = feat.properties;
+      const [lon, lat] = feat.geometry.coordinates;
+      selectedAlertId = p.alert_id;
+      map.flyTo([lat, lon], 7, { duration: 0.7 });
+
+      document.getElementById("dTitle").textContent = `${p.alert_id} (Skor ${p.risk_score}/100)`;
+      const badge = document.getElementById("dBadge");
+      badge.textContent = p.risk_level;
+      badge.className = `badge ${p.risk_level}`;
+      document.getElementById("dMeta").textContent =
+        `${p.wpp_code} (${p.region_name}) • Tgl: ${p.date} • Posisi: ${lat.toFixed(3)}, ${lon.toFixed(3)}`;
+
+      const reasons = (p.risk_reasons || "").split(" • ").filter(Boolean);
+      document.getElementById("dReasons").innerHTML = reasons.map(r => `<li>${r}</li>`).join("");
+
+      const statuses = ["Baru", "Investigasi", "Patroli Dikirim", "Selesai", "False Alarm"];
+      document.getElementById("dActions").innerHTML = statuses.map(st => `
+        <button class="status-btn ${p.status === st ? 'active' : ''}" onclick='updateStatus("${p.alert_id}", "${st}")'>${st}</button>
+      `).join("");
+
+      document.getElementById("detailDrawer").classList.add("open");
+
+      const disp = await fetch(`/api/alerts/${p.alert_id}/dispatch`).then(r => r.json());
+      layers.dispatchLine.clearLayers();
+      const nearest = disp.nearest_bases[0];
+      if (nearest) {
+        L.polyline([[lat, lon], [nearest.base_lat, nearest.base_lon]], {
+          color: "#38bdf8", weight: 2, dashArray: "6,6"
+        }).addTo(layers.dispatchLine);
+      }
+      document.getElementById("dDispatch").innerHTML =
+        `<strong>Rekomendasi Patroli Terdekat (22 knot):</strong><br/>` +
+        disp.nearest_bases.map((b, i) =>
+          `${i+1}. ${b.base_name} — <strong>${b.distance_nm} NM</strong> (${b.distance_km} km) • ETA ~<strong>${b.eta_hours} jam</strong>`
+        ).join("<br/>");
+    }
+
+    async function updateStatus(alertId, status) {
+      await fetch(`/api/alerts/${alertId}/status`, {
+        method: "PATCH",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ status }),
+      });
+      await loadAlerts();
+      selectAlertById(alertId);
+    }
+
+    function closeDrawer() {
+      document.getElementById("detailDrawer").classList.remove("open");
+      layers.dispatchLine.clearLayers();
+    }
+
+    async function scanSampleGeoTIFF() {
+      const fd = new FormData();
+      fd.append("ship_snr_db", document.getElementById("rngSnr").value);
+      fd.append("oil_drop_db", document.getElementById("rngOil").value);
+      document.getElementById("cvStats").textContent = "Memproses citra SAR...";
+      const res = await fetch("/api/cv/scan-sample", { method: "POST", body: fd }).then(r => r.json());
+      renderCvResult(res);
+    }
+
+    async function scanUploadedGeoTIFF() {
+      const input = document.getElementById("tifFileInput");
+      if (!input.files.length) return alert("Pilih file .tif GeoTIFF dulu!");
+      const fd = new FormData();
+      fd.append("file", input.files[0]);
+      fd.append("ship_snr_db", document.getElementById("rngSnr").value);
+      fd.append("oil_drop_db", document.getElementById("rngOil").value);
+      document.getElementById("cvStats").textContent = "Mengunggah & memindai GeoTIFF...";
+      const res = await fetch("/api/cv/scan-upload", { method: "POST", body: fd }).then(r => r.json());
+      renderCvResult(res);
+    }
+
+    function renderCvResult(res) {
+      document.getElementById("cvPreviewImg").src = `${res.preview_url}?t=${Date.now()}`;
+      document.getElementById("cvStats").innerHTML =
+        `<strong>File:</strong> ${res.filename} (${res.shape[0]}×${res.shape[1]} px, ~${res.pixel_resolution_m} m/px)<br/>` +
+        `<strong>Median Laut:</strong> ${res.sea_median_db} dB<br/>` +
+        `<strong>Kandidat Kapal:</strong> ${res.counts.ship_candidates} | <strong>Kandidat Oil Spill:</strong> ${res.counts.oil_spill_candidates}<br/>` +
+        `<span style="font-size:11px">${res.note}</span>`;
+
+      cvOverlayLayer.clearLayers();
+      if (res.bounds_wgs84) {
+        L.rectangle(res.bounds_wgs84, { color: "#38bdf8", weight: 1.5, fillOpacity: 0.05 }).addTo(cvOverlayLayer);
+        cvMap.fitBounds(res.bounds_wgs84);
+      }
+      L.geoJSON(res.geojson, {
+        pointToLayer: (f, latlng) => L.circleMarker(latlng, {
+          radius: 5, color: "#ef4444", weight: 1.5, fillColor: "#ef4444", fillOpacity: 0.85
+        }),
+        style: f => f.properties.kind === "oil_spill_candidate"
+          ? { color: "#f97316", weight: 2, fillColor: "#f97316", fillOpacity: 0.35 }
+          : undefined,
+        onEachFeature: (f, l) => {
+          const p = f.properties;
+          l.bindPopup(p.kind === "ship_candidate"
+            ? `<b>${p.id}</b><br/>Est. Panjang: ${p.est_length_m} m<br/>SNR: ${p.snr_db} dB`
+            : `<b>${p.id}</b><br/>Luas: ${p.area_km2} km²<br/>Elongasi: ${p.elongation}x`
+          );
+        },
+      }).addTo(cvOverlayLayer);
+
+      const feats = (res.geojson?.features || []).slice(0, 60);
+      document.getElementById("cvTableBody").innerHTML = feats.map(f => {
+        const p = f.properties;
+        const isShip = p.kind === "ship_candidate";
+        return `
+          <tr>
+            <td><strong>${p.id}</strong></td>
+            <td>${isShip ? "Kandidat Kapal" : "Kandidat Oil Spill"}</td>
+            <td>${isShip ? `${p.lat}, ${p.lon}` : `${p.area_km2} km²`}</td>
+            <td>${isShip ? `Panjang ~${p.est_length_m} m | SNR ${p.snr_db} dB` : `Elongasi ${p.elongation}x (${p.area_px} px)`}</td>
+          </tr>
+        `;
+      }).join("");
+    }
+
+    ["filterRisk", "filterWpp", "filterStatus", "filterLimit", "filterMpaOnly"].forEach(id => {
+      document.getElementById(id).addEventListener("change", loadAlerts);
+    });
+
+    (async function init() {
+      await loadSummary();
+      await loadBaseLayers();
+      await loadAlerts();
+    })();
+  </script>
+</body>
+</html>

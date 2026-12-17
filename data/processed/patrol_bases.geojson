@@ -1,0 +1,117 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Pangkalan Batam (Zona Barat)",
+        "agency": "Bakamla / PSDKP"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.01,
+          1.15
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Pos Pengawasan Ranai - Natuna",
+        "agency": "PSDKP / TNI AL"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.39,
+          3.94
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Pangkalan Pontianak",
+        "agency": "PSDKP"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.33,
+          -0.02
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Pangkalan Bitung (Zona Tengah)",
+        "agency": "Bakamla / PSDKP"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.19,
+          1.44
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Pangkalan Benoa - Bali",
+        "agency": "PSDKP"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.21,
+          -8.74
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Pangkalan Kupang",
+        "agency": "PSDKP"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.58,
+          -10.17
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Pangkalan Ambon (Zona Timur)",
+        "agency": "Bakamla / PSDKP"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          128.17,
+          -3.69
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Pangkalan Tual / Arafura",
+        "agency": "PSDKP"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.75,
+          -5.63
+        ]
+      }
+    }
+  ]
+}
