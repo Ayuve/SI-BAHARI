@@ -27,9 +27,16 @@ const STATUS_OPTIONS: AlertStatus[] = [
 interface CommandMapViewProps {
   summary: SummaryResponse | null;
   visible: boolean;
+  requestedWpp?: string;
+  requestedRisk?: string;
 }
 
-export function CommandMapView({ summary, visible }: CommandMapViewProps) {
+export function CommandMapView({
+  summary,
+  visible,
+  requestedWpp,
+  requestedRisk,
+}: CommandMapViewProps) {
   const mapContainerRef = useRef<HTMLDivElement | null>(null);
   const mapRef = useRef<L.Map | null>(null);
   const basemapRef = useRef<L.Layer | null>(null);
@@ -193,6 +200,15 @@ export function CommandMapView({ summary, visible }: CommandMapViewProps) {
     nextLayer.addTo(map);
     basemapRef.current = nextLayer;
   }, [basemapKey]);
+
+  useEffect(() => {
+    if (requestedWpp) {
+      setWppCode(requestedWpp);
+    }
+    if (requestedRisk) {
+      setRiskLevel(requestedRisk);
+    }
+  }, [requestedWpp, requestedRisk]);
 
   useEffect(() => {
     if (visible && mapRef.current) {

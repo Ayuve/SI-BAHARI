@@ -1,4 +1,3 @@
-import { BarChart3, Map, ScanSearch } from "lucide-react";
 import type { TabKey } from "../types/maritime";
 
 interface HeaderNavProps {
@@ -7,42 +6,49 @@ interface HeaderNavProps {
   period: string;
 }
 
-export function HeaderNav({ activeTab, onSelectTab, period }: HeaderNavProps) {
+export function HeaderNav({ activeTab, onSelectTab }: HeaderNavProps) {
   return (
     <header className="topbar">
-      <div className="brand">
+      <div
+        className="brand"
+        style={{ cursor: "pointer" }}
+        onClick={() => onSelectTab("home")}
+        title="Beranda SI-BAHARI"
+      >
         <div className="brand-badge">SB</div>
-        <div>
-          <h1>SI-BAHARI</h1>
-          <span>Maritime Domain Awareness • Hybrid GeoAI &amp; SAR CV</span>
-        </div>
+        <h1>SI-BAHARI</h1>
       </div>
 
-      <nav className="tabs">
+      <nav className="nav-links">
         <button
-          className={`tab-btn ${activeTab === "map" ? "active" : ""}`}
+          className={`nav-link ${activeTab === "home" ? "active" : ""}`}
+          onClick={() => onSelectTab("home")}
+        >
+          Beranda
+        </button>
+        <button
+          className={`nav-link ${activeTab === "map" ? "active" : ""}`}
           onClick={() => onSelectTab("map")}
         >
-          <Map size={15} />
-          Command Map &amp; Alerts
+          Peta Pantau
         </button>
         <button
-          className={`tab-btn ${activeTab === "analytics" ? "active" : ""}`}
+          className={`nav-link ${activeTab === "analytics" ? "active" : ""}`}
           onClick={() => onSelectTab("analytics")}
         >
-          <BarChart3 size={15} />
-          Analitik WPP &amp; Model
+          Analitik WPP
         </button>
         <button
-          className={`tab-btn ${activeTab === "cv" ? "active" : ""}`}
+          className={`nav-link ${activeTab === "cv" ? "active" : ""}`}
           onClick={() => onSelectTab("cv")}
         >
-          <ScanSearch size={15} />
-          Scan Citra SAR (CV)
+          Scan SAR
         </button>
       </nav>
 
-      <div className="period-pill">{period || "Memuat data..."}</div>
+      <button className="nav-cta" onClick={() => onSelectTab("map")}>
+        Buka Command Map
+      </button>
     </header>
   );
 }

@@ -81,6 +81,22 @@ def serve_index() -> FileResponse:
     return FileResponse(STATIC_DIR / "index.html")
 
 
+@app.get("/hero-maritime.jpg")
+def serve_hero_image() -> FileResponse:
+    for p in (FRONTEND_DIST_DIR / "hero-maritime.jpg", BASE_DIR / "frontend" / "public" / "hero-maritime.jpg"):
+        if p.exists():
+            return FileResponse(p)
+    raise HTTPException(status_code=404, detail="Hero image not found")
+
+
+@app.get("/zee-preview.png")
+def serve_zee_preview() -> FileResponse:
+    for p in (FRONTEND_DIST_DIR / "zee-preview.png", BASE_DIR / "frontend" / "public" / "zee-preview.png"):
+        if p.exists():
+            return FileResponse(p)
+    raise HTTPException(status_code=404, detail="ZEE preview not found")
+
+
 @app.get("/api/health")
 def health_check() -> dict:
     files_ok = {k: p.exists() for k, p in LAYER_FILES.items()}

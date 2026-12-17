@@ -1,7 +1,7 @@
 export type RiskLevel = "KRITIS" | "Tinggi" | "Sedang" | "Rendah";
 export type AlertStatus = "Baru" | "Investigasi" | "Patroli Dikirim" | "Selesai" | "False Alarm";
 export type BasemapKey = "esri_dark" | "esri_sat" | "esri_ocean" | "osm";
-export type TabKey = "map" | "analytics" | "cv";
+export type TabKey = "home" | "map" | "analytics" | "cv";
 
 export interface WppStat {
   wpp_code: string;
