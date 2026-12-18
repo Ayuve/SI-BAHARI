@@ -26,20 +26,20 @@ export function AnalyticsView({ summary, visible }: AnalyticsViewProps) {
             {
               label: "Dark Vessels (SAR Unmatched)",
               data: summary.wpp_ranking.map((w) => w.dark_detections),
-              backgroundColor: "#ef4444",
+              backgroundColor: "#e11d48",
             },
             {
               label: "AIS Matched",
               data: summary.wpp_ranking.map((w) => w.ais_matched_detections),
-              backgroundColor: "#38bdf8",
+              backgroundColor: "#64748b",
             },
           ],
         },
         options: {
-          plugins: { legend: { labels: { color: "#e6eef8" } } },
+          plugins: { legend: { labels: { color: "#f2f0ea" } } },
           scales: {
-            x: { ticks: { color: "#8ca3bf" }, grid: { color: "#1e3554" } },
-            y: { ticks: { color: "#8ca3bf" }, grid: { color: "#1e3554" } },
+            x: { ticks: { color: "#8b8d94" }, grid: { color: "rgba(255,255,255,0.08)" } },
+            y: { ticks: { color: "#8b8d94" }, grid: { color: "rgba(255,255,255,0.08)" } },
           },
         },
       });
@@ -71,7 +71,7 @@ export function AnalyticsView({ summary, visible }: AnalyticsViewProps) {
         },
         options: {
           plugins: {
-            legend: { position: "bottom", labels: { color: "#e6eef8", font: { size: 11 } } },
+            legend: { position: "bottom", labels: { color: "#f2f0ea", font: { size: 11 } } },
           },
         },
       });

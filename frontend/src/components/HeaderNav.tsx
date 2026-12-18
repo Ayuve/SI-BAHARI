@@ -1,3 +1,4 @@
+import { ArrowRight, Compass } from "lucide-react";
 import type { TabKey } from "../types/maritime";
 
 interface HeaderNavProps {
@@ -6,48 +7,46 @@ interface HeaderNavProps {
   period: string;
 }
 
+const NAV_ITEMS: Array<{ key: TabKey; label: string }> = [
+  { key: "home", label: "Beranda" },
+  { key: "map", label: "Peta Pantau" },
+  { key: "analytics", label: "Analitik WPP" },
+  { key: "cv", label: "Scan SAR" },
+];
+
 export function HeaderNav({ activeTab, onSelectTab }: HeaderNavProps) {
   return (
     <header className="topbar">
-      <div
+      <button
+        type="button"
         className="brand"
-        style={{ cursor: "pointer" }}
         onClick={() => onSelectTab("home")}
         title="Beranda SI-BAHARI"
       >
-        <div className="brand-badge">SB</div>
-        <h1>SI-BAHARI</h1>
-      </div>
+        <span className="brand-emblem" aria-hidden="true">
+          <Compass size={17} />
+        </span>
+        <span className="brand-text">
+          <span className="brand-wordmark">SI-BAHARI</span>
+          <span className="brand-sub">Maritime Intelligence</span>
+        </span>
+      </button>
 
-      <nav className="nav-links">
-        <button
-          className={`nav-link ${activeTab === "home" ? "active" : ""}`}
-          onClick={() => onSelectTab("home")}
-        >
-          Beranda
-        </button>
-        <button
-          className={`nav-link ${activeTab === "map" ? "active" : ""}`}
-          onClick={() => onSelectTab("map")}
-        >
-          Peta Pantau
-        </button>
-        <button
-          className={`nav-link ${activeTab === "analytics" ? "active" : ""}`}
-          onClick={() => onSelectTab("analytics")}
-        >
-          Analitik WPP
-        </button>
-        <button
-          className={`nav-link ${activeTab === "cv" ? "active" : ""}`}
-          onClick={() => onSelectTab("cv")}
-        >
-          Scan SAR
-        </button>
+      <nav className="nav-links" aria-label="Navigasi Utama">
+        {NAV_ITEMS.map((item) => (
+          <button
+            key={item.key}
+            type="button"
+            className={`nav-link ${activeTab === item.key ? "active" : ""}`}
+            onClick={() => onSelectTab(item.key)}
+          >
+            {item.label}
+          </button>
+        ))}
       </nav>
 
-      <button className="nav-cta" onClick={() => onSelectTab("map")}>
-        Buka Command Map
+      <button type="button" className="nav-cta" onClick={() => onSelectTab("map")}>
+        Buka Peta <ArrowRight size={14} />
       </button>
     </header>
   );

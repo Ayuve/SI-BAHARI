@@ -1,0 +1,20 @@
+Copyright (c) 2026 Eky Ayu Veriska (GitHub: @Ayuve)
+All Rights Reserved.
+
+Hak Cipta atas kode sumber, desain antarmuka, arsitektur pemodelan GeoAI, dan
+dokumentasi proyek SI-BAHARI dimiliki sepenuhnya oleh Eky Ayu Veriska.
+
+Penggunaan yang Diizinkan:
+- Peninjauan kode sumber dan tampilan proyek untuk keperluan portofolio,
+  evaluasi akademik, atau penilaian kompetisi.
+
+Larangan:
+- Dilarang menyalin, memodifikasi, mendistribusikan ulang, menerbitkan ulang,
+  atau menggunakan sebagian maupun seluruh kode sumber proyek ini untuk tujuan
+  komersial maupun non-komersial tanpa izin tertulis dari pemilik hak cipta.
+
+Atribusi Data Pihak Ketiga:
+- Dataset geospasial dan citra satelit yang digunakan dalam proyek ini tetap
+  tunduk pada lisensi masing-masing penyedia data: Global Fishing Watch (GFW),
+  Copernicus Data Space Ecosystem (Sentinel-1), Marine Regions (World EEZ),
+  Protected Planet / UNEP-WCMC, dan Badan Informasi Geospasial (BIG).

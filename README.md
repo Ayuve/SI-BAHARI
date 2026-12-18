@@ -63,3 +63,8 @@ gcloud run deploy si-bahari --source . --region asia-southeast2 --memory 2Gi --a
 
 ### Opsi C — Hugging Face Spaces (Docker, Gratis 16 GB RAM)
 Buat Space baru bertipe **Docker** (blank) dan set port `7860` (`PORT=7860` di Variables).
+
+## Hak Cipta & Lisensi
+**Copyright © 2026 Eky Ayu Veriska ([@Ayuve](https://github.com/Ayuve)). All Rights Reserved.**
+
+Seluruh kode sumber dan desain platform **SI-BAHARI** dilindungi hak cipta (lihat berkas [LICENSE](LICENSE)). Diizinkan untuk peninjauan portofolio atau evaluasi akademik/kompetisi, namun dilarang menyalin, mendistribusikan ulang, atau memakai ulang untuk kepentingan komersial tanpa izin tertulis pemilik hak cipta. Data maritim eksternal mengikuti ketentuan lisensi masing-masing penyedia (Global Fishing Watch, Copernicus Sentinel-1, Marine Regions, dan BIG).
