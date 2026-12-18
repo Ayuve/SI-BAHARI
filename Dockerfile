@@ -12,7 +12,7 @@ WORKDIR /app
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
-    PORT=8000
+    PORT=7860
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
     libgomp1 \
@@ -27,6 +27,6 @@ COPY data/processed/ ./data/processed/
 COPY data/samples/ ./data/samples/
 COPY --from=frontend-builder /frontend/dist ./frontend/dist
 
-EXPOSE 8000
+EXPOSE 7860
 
-CMD ["sh", "-c", "uvicorn app.main:app --host 0.0.0.0 --port ${PORT:-8000}"]
+CMD ["sh", "-c", "uvicorn app.main:app --host 0.0.0.0 --port ${PORT:-7860}"]

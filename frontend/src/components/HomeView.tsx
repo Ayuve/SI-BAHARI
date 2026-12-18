@@ -3,7 +3,7 @@ import {
   Activity,
   Anchor,
   ArrowRight,
-  CheckCircle2,
+  ArrowUpRight,
   Crosshair,
   Globe2,
   Play,
@@ -27,36 +27,40 @@ export function HomeView({ summary, visible, onNavigate }: HomeViewProps) {
   const totals = summary?.totals;
   const topWpps = summary?.wpp_ranking.slice(0, 3) ?? [];
 
-  const pillars = [
+  const totalPoints = totals?.dark_vessel_points || 3079;
+  const riskTiers = [
     {
-      icon: Radar,
-      tone: "red",
-      title: "Deteksi Dark Vessel",
-      desc: "Menemukan kapal yang mematikan transponder AIS lewat pemindaian radar satelit Sentinel-1.",
-      tab: "map" as TabKey,
+      label: "Kritis",
+      range: "75–100",
+      count: totals?.critical_alerts ?? 131,
+      color: "var(--kritis)",
+      filter: "KRITIS",
     },
     {
-      icon: Globe2,
-      tone: "blue",
-      title: "Pemetaan ZEE & ALKI",
-      desc: "Memeriksa posisi kapal terhadap 49 segmen batas luar ZEE, 11 WPP-NRI, dan koridor ALKI.",
-      tab: "map" as TabKey,
+      label: "Tinggi",
+      range: "55–74",
+      count: totals?.high_alerts ?? 824,
+      color: "var(--tinggi)",
+      filter: "Tinggi",
     },
     {
-      icon: ShieldAlert,
-      tone: "amber",
-      title: "Skor Risiko GeoAI",
-      desc: "Menggabungkan aturan maritim, klaster DBSCAN lepas pantai, dan jarak ke pangkalan patroli.",
-      tab: "analytics" as TabKey,
+      label: "Sedang",
+      range: "35–54",
+      count: totals?.medium_alerts ?? 986,
+      color: "var(--sedang)",
+      filter: "Sedang",
     },
     {
-      icon: Crosshair,
-      tone: "emerald",
-      title: "Scan Citra Satelit",
-      desc: "Menguji langsung potongan file GeoTIFF untuk mendeteksi kandidat kapal dan oil spill.",
-      tab: "cv" as TabKey,
+      label: "Rendah",
+      range: "0–34",
+      count: totals?.low_alerts ?? 1138,
+      color: "var(--rendah)",
+      filter: "Rendah",
     },
-  ];
+  ].map((tier) => ({
+    ...tier,
+    pct: ((tier.count / Math.max(1, totalPoints)) * 100).toFixed(1),
+  }));
 
   return (
     <section className="scroll-view home-page">
@@ -100,7 +104,7 @@ export function HomeView({ summary, visible, onNavigate }: HomeViewProps) {
             </div>
           </div>
 
-          {/* Bottom-Right Subtle Live Insights Widget */}
+          {/* Subtle Live Insights Card */}
           <div className="hero-insight-card">
             <div className="insight-head">
               <span className="insight-title">
@@ -196,139 +200,202 @@ export function HomeView({ summary, visible, onNavigate }: HomeViewProps) {
       </div>
 
       <div className="home-container">
-        {/* 4-Card Capability Strip */}
-        <div>
-          <div className="section-head-split">
-            <div>
-              <span className="section-eyebrow">KAPABILITAS SISTEM</span>
-              <h3>Solusi Terpadu Pengawasan Laut</h3>
-            </div>
-            <p>
-              Dari citra satelit hingga peta patroli, seluruh data diolah dalam satu alur yang
-              mudah dibaca dan langsung bisa ditindaklanjuti.
-            </p>
+        {/* Editorial Statement Row */}
+        <div className="editorial-intro">
+          <div className="editorial-intro-head">
+            <span className="section-eyebrow">Tentang SI-BAHARI</span>
+            <h3>Pemantauan Kedaulatan Laut Berbasis Satelit</h3>
           </div>
+          <p className="intro-statement">
+            SI-BAHARI adalah platform pemantauan maritim untuk mendeteksi kapal yang mematikan
+            transponder AIS di Zona Ekonomi Eksklusif Indonesia. Platform ini memadukan citra radar
+            satelit Sentinel-1, data AIS, dan batas resmi wilayah laut, lalu memberi skor risiko
+            pada setiap deteksi agar patroli dapat difokuskan pada wilayah yang paling rawan.
+          </p>
+        </div>
 
-          <div className="capability-grid">
-            {pillars.map((item) => {
-              const Icon = item.icon;
-              return (
-                <article
-                  key={item.title}
-                  className="capability-card"
-                  onClick={() => onNavigate(item.tab)}
+        {/* 3 Asymmetric Bento Cards (Horizon Courts + Lumior inspired) */}
+        <div className="bento-trio">
+          {/* Card 1: Dark Statement Card */}
+          <article className="bento-card bento-dark" onClick={() => onNavigate("map")}>
+            <div className="bento-top-icon">
+              <Radar size={20} />
+            </div>
+            <p className="bento-lead">
+              Deteksi radar <strong>Sentinel-1</strong> menembus malam dan awan —{" "}
+              <span>
+                memetakan posisi kapal tanpa AIS terhadap 49 batas luar ZEE dan jalur resmi ALKI.
+              </span>
+            </p>
+            <div className="bento-switch-row">
+              <span className="switch-pill" aria-hidden="true">
+                <span className="switch-knob" />
+              </span>
+              <span>Filter Pesisir &gt; 12 NM</span>
+            </div>
+          </article>
+
+          {/* Card 2: Visual Map Card with Center Glass Pill */}
+          <article className="bento-card bento-visual" onClick={() => onNavigate("map")}>
+            <img
+              src="/zee-preview.png"
+              alt="Peta sebaran ZEE dan dark vessel Indonesia"
+              className="bento-bg-img"
+            />
+            <div className="bento-visual-scrim" />
+            <span className="bento-center-pill">Peta ZEE &amp; 439 Zona MPA</span>
+            <span className="bento-corner-arrow" aria-hidden="true">
+              <ArrowUpRight size={15} />
+            </span>
+          </article>
+
+          {/* Card 3: Dark Informative Risk Classification Breakdown */}
+          <article className="bento-card bento-risk">
+            <div className="risk-card-head">
+              <div>
+                <div className="bento-big-num">{totalPoints.toLocaleString("id-ID")}</div>
+                <div className="bento-risk-sub">Klasifikasi Risiko Dark Vessel</div>
+              </div>
+              <span className="risk-scope-badge">Skor 0–100</span>
+            </div>
+
+            <div
+              className="risk-stacked-bar"
+              role="img"
+              aria-label="Proporsi tingkat risiko Kritis, Tinggi, Sedang, dan Rendah"
+            >
+              {riskTiers.map((tier) => (
+                <div
+                  key={tier.label}
+                  style={{ width: `${tier.pct}%`, background: tier.color }}
+                  title={`${tier.label}: ${tier.count} titik (${tier.pct}%)`}
+                />
+              ))}
+            </div>
+
+            <div className="risk-tier-list">
+              {riskTiers.map((tier) => (
+                <button
+                  key={tier.label}
+                  type="button"
+                  className="risk-tier-row"
+                  onClick={() => onNavigate("map", "ALL", tier.filter)}
                 >
-                  <div className={`cap-icon ${item.tone}`}>
-                    <Icon size={18} />
-                  </div>
-                  <h4>{item.title}</h4>
-                  <p>{item.desc}</p>
-                  <span className="cap-arrow" aria-label={`Buka ${item.title}`}>
-                    <ArrowRight size={14} />
+                  <span className="risk-tier-name">
+                    <span className="risk-dot" style={{ background: tier.color }} />
+                    <span>{tier.label}</span>
+                    <span className="risk-range">({tier.range})</span>
                   </span>
-                </article>
-              );
-            })}
+                  <span className="risk-tier-val">
+                    <strong>{tier.count.toLocaleString("id-ID")}</strong>
+                    <span className="risk-pct">{tier.pct}%</span>
+                  </span>
+                </button>
+              ))}
+            </div>
+          </article>
+        </div>
+
+        {/* Clean Open Numbers Row (Horizon style) */}
+        <div className="numbers-strip">
+          <div className="numbers-caption">Sekilas indikator pengawasan pada periode aktif</div>
+          <div className="numbers-grid">
+            <div className="number-col">
+              <strong>{totals ? `${totals.overall_dark_ratio_pct}%` : "59.6%"}</strong>
+              <span>Rasio Tanpa AIS</span>
+            </div>
+            <div className="number-col">
+              <strong>439</strong>
+              <span>Kawasan Konservasi MPA</span>
+            </div>
+            <div className="number-col">
+              <strong>42</strong>
+              <span>Segmen Koridor ALKI</span>
+            </div>
+            <div className="number-col">
+              <strong>0.817</strong>
+              <span>F1-Score Deteksi SAR</span>
+            </div>
           </div>
         </div>
 
-        {/* Platform Overview Split (Zenze-style) */}
-        <div className="overview-split">
-          <div className="overview-copy">
-            <span className="section-eyebrow">TEKNOLOGI GEOAI</span>
-            <h2>
-              Radar. Spasial. AI.
-              <br />
-              Satu Peta Terpadu.
-            </h2>
+        {/* Asymmetric Services / Modules Row (Horizon bottom Services style) */}
+        <div className="modules-trio">
+          <div className="modules-intro">
+            <span className="pill-tag">Modul Sistem</span>
+            <h3>Dari citra radar mentah hingga estimasi rute patroli.</h3>
             <p>
-              SI-BAHARI memisahkan target kapal gelap di laut lepas dari aktivitas nelayan lokal
-              pesisir. Setiap deteksi diuji terhadap batas negara, kawasan konservasi, dan klaster
-              spasial untuk menentukan prioritas patroli terdekat.
+              Jelajahi analitik wilayah perairan WPP-NRI, pindai potongan citra GeoTIFF, atau filter
+              langsung zona rawan di peta interaktif.
             </p>
-
-            <ul className="check-list">
-              <li>
-                <CheckCircle2 size={15} /> Pemantauan radar Sentinel-1 &amp; pencocokan AIS
-              </li>
-              <li>
-                <CheckCircle2 size={15} /> 49 segmen batas luar ZEE &amp; 439 zona konservasi MPA
-              </li>
-              <li>
-                <CheckCircle2 size={15} /> Klaster hotspot DBSCAN &amp; ETA pangkalan Bakamla
-              </li>
-              <li>
-                <CheckCircle2 size={15} /> Scan GeoTIFF langsung untuk kapal &amp; oil spill
-              </li>
-            </ul>
-
-            <div className="quick-filter-row">
-              <select
-                aria-label="Pilih WPP-NRI"
-                value={quickWpp}
-                onChange={(e) => setQuickWpp(e.target.value)}
-              >
-                <option value="ALL">Seluruh ZEE Indonesia</option>
-                {summary?.wpp_ranking.map((w) => (
-                  <option key={w.wpp_code} value={w.wpp_code}>
-                    {w.wpp_code} ({w.dark_vessels})
-                  </option>
-                ))}
-              </select>
-              <select
-                aria-label="Pilih Tingkat Risiko"
-                value={quickRisk}
-                onChange={(e) => setQuickRisk(e.target.value)}
-              >
-                <option value="ALL">Semua Risiko</option>
-                <option value="KRITIS">Kritis (75–100)</option>
-                <option value="Tinggi">Tinggi (55–74)</option>
-                <option value="Sedang">Sedang (35–54)</option>
-              </select>
-              <button
-                type="button"
-                className="hero-btn-primary"
-                onClick={() => onNavigate("map", quickWpp, quickRisk)}
-              >
-                Lihat Peta <ArrowRight size={14} />
-              </button>
-            </div>
+            <button
+              type="button"
+              className="pill-cta-btn"
+              onClick={() => onNavigate("analytics")}
+            >
+              Buka Analitik WPP <ArrowUpRight size={14} />
+            </button>
           </div>
 
-          <div className="overview-window">
-            <div className="overview-topbar">
-              <span className="overview-title">
-                <span className="win-dot" /> Ringkasan Sebaran ZEE Indonesia
-              </span>
-              <span className="overview-meta">WGS84 · GFW &amp; Marine Regions</span>
-            </div>
-
-            <div className="overview-kpis">
-              <div className="ov-kpi">
-                <span>Dark Vessel</span>
-                <strong>{totals ? totals.dark_vessel_points.toLocaleString("id-ID") : "3.079"}</strong>
-              </div>
-              <div className="ov-kpi">
-                <span>Alert Kritis</span>
-                <strong style={{ color: "var(--kritis)" }}>
-                  {totals?.critical_alerts ?? 131}
-                </strong>
-              </div>
-              <div className="ov-kpi">
-                <span>Alert Tinggi</span>
-                <strong style={{ color: "var(--tinggi)" }}>{totals?.high_alerts ?? 824}</strong>
-              </div>
-              <div className="ov-kpi">
-                <span>CV F1-Score</span>
-                <strong style={{ color: "var(--rendah)" }}>0.817</strong>
-              </div>
-            </div>
-
+          <article className="module-photo-card" onClick={() => onNavigate("cv")}>
             <img
-              src="/zee-preview.png"
-              alt="Pratinjau Peta Sebaran Dark Vessel dan ZEE Indonesia SI-BAHARI"
-              className="zee-preview-img"
+              src="/hero-maritime.jpg"
+              alt="Scan citra radar satelit Sentinel-1 SAR"
+              className="bento-bg-img"
             />
+            <div className="module-photo-scrim" />
+            <span className="module-top-pill">Lab Scan Citra SAR</span>
+            <div className="module-photo-bottom">
+              <p>Deteksi kandidat kapal &amp; anomali tumpahan minyak langsung dari GeoTIFF.</p>
+              <span className="module-circle-btn" aria-hidden="true">
+                <ArrowUpRight size={15} />
+              </span>
+            </div>
+          </article>
+
+          <div className="module-filter-card">
+            <div className="module-thumb-wrap">
+              <img
+                src="/zee-preview.png"
+                alt="Pratinjau Peta Sebaran ZEE"
+                className="module-thumb-img"
+              />
+              <span className="module-top-pill dark">Peta Interaktif</span>
+            </div>
+            <div className="module-filter-body">
+              <p>Pilih wilayah WPP-NRI dan tingkat risiko untuk langsung memantau titik di peta.</p>
+              <div className="module-selects">
+                <select
+                  aria-label="Pilih WPP-NRI"
+                  value={quickWpp}
+                  onChange={(e) => setQuickWpp(e.target.value)}
+                >
+                  <option value="ALL">Seluruh ZEE Indonesia</option>
+                  {summary?.wpp_ranking.map((w) => (
+                    <option key={w.wpp_code} value={w.wpp_code}>
+                      {w.wpp_code} ({w.dark_vessels})
+                    </option>
+                  ))}
+                </select>
+                <select
+                  aria-label="Pilih Tingkat Risiko"
+                  value={quickRisk}
+                  onChange={(e) => setQuickRisk(e.target.value)}
+                >
+                  <option value="ALL">Semua Risiko</option>
+                  <option value="KRITIS">Kritis (75–100)</option>
+                  <option value="Tinggi">Tinggi (55–74)</option>
+                  <option value="Sedang">Sedang (35–54)</option>
+                </select>
+              </div>
+              <button
+                type="button"
+                className="module-go-btn"
+                onClick={() => onNavigate("map", quickWpp, quickRisk)}
+              >
+                Tampilkan di Peta <ArrowRight size={14} />
+              </button>
+            </div>
           </div>
         </div>
 
@@ -379,7 +446,10 @@ export function HomeView({ summary, visible, onNavigate }: HomeViewProps) {
         </div>
 
         <footer className="home-footer">
-          <span>© 2026 SI-BAHARI · Eky Ayu Veriska — Pemantauan Dark Vessel &amp; Kedaulatan ZEE Indonesia</span>
+          <span>
+            © 2026 SI-BAHARI · Eky Ayu Veriska — Pemantauan Dark Vessel &amp; Kedaulatan ZEE
+            Indonesia
+          </span>
           <span>Data: Global Fishing Watch SAR · Copernicus Sentinel-1 · Marine Regions · BIG</span>
         </footer>
       </div>
