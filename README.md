@@ -5,6 +5,16 @@ app_port: 7860
 ---
 
 
+---
+title: SI-BAHARI
+emoji: 🛰️
+colorFrom: red
+colorTo: gray
+sdk: docker
+app_port: 7860
+pinned: false
+---
+
 # SI-BAHARI — Maritime Domain Awareness & Dark Vessel Monitoring Platform
 
 Platform pemantauan maritim berbasis **Hybrid GeoAI, Analisis Spasial, dan Computer Vision SAR** untuk mendeteksi kapal tanpa sinyal AIS (*Dark Vessels*), intrusi kawasan konservasi laut, dan indikasi tumpahan minyak (*Oil Spill*) di wilayah **ZEE Indonesia**.

@@ -8,24 +8,32 @@ RUN npm run build
 
 # Stage 2: Python 3.13 + FastAPI + GeoAI & SAR CV runtime
 FROM python:3.13-slim AS runtime
-WORKDIR /app
-
-ENV PYTHONDONTWRITEBYTECODE=1 \
-    PYTHONUNBUFFERED=1 \
-    PORT=7860
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
     libgomp1 \
     libglib2.0-0 \
-    && rm -rf /var/lib/apt/lists/*
+    && rm -rf /var/lib/apt/lists/* \
+    && useradd -m -u 1000 user
+
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1 \
+    HOME=/home/user \
+    PATH=/home/user/.local/bin:$PATH \
+    PORT=7860
+
+WORKDIR /home/user/app
 
 COPY requirements.txt ./
 RUN pip install --no-cache-dir -r requirements.txt
 
-COPY app/ ./app/
-COPY data/processed/ ./data/processed/
-COPY data/samples/ ./data/samples/
-COPY --from=frontend-builder /frontend/dist ./frontend/dist
+COPY --chown=user:user app/ ./app/
+COPY --chown=user:user data/processed/ ./data/processed/
+COPY --chown=user:user data/samples/ ./data/samples/
+COPY --chown=user:user --from=frontend-builder /frontend/dist ./frontend/dist
+
+RUN mkdir -p data/processed/cv_previews && chown -R user:user /home/user/app
+
+USER user
 
 EXPOSE 7860
 

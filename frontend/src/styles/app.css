@@ -14,8 +14,8 @@
   --sedang: #eab308;
   --rendah: #22c55e;
   --sea: #38bdf8;
-  --font-display: "DM Sans", "Plus Jakarta Sans", system-ui, sans-serif;
-  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-display: "IBM Plex Sans", "Inter", system-ui, sans-serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
 }
 
 * {
@@ -255,8 +255,10 @@ table td {
   margin: 0 0 26px 0;
   max-width: 510px;
   font-size: 14.5px;
-  line-height: 1.65;
+  line-height: 1.68;
   color: #cbd5e1;
+  text-align: justify;
+  text-justify: inter-word;
 }
 
 .hero-cta-row {
@@ -493,12 +495,20 @@ table td {
   color: #ffffff;
 }
 
-/* Editorial Statement Row (Horizon / Lumior style) */
+/* Editorial Statement Row */
 .editorial-intro {
   display: grid;
-  grid-template-columns: 0.45fr 1fr;
-  gap: 32px;
+  grid-template-columns: 0.42fr 1fr;
+  gap: 36px;
   align-items: start;
+}
+
+.editorial-intro-head h3 {
+  margin: 2px 0 0 0;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.25;
+  color: #ffffff;
 }
 
 .pill-tag {
@@ -513,15 +523,13 @@ table td {
 
 .intro-statement {
   margin: 0;
-  font-family: var(--font-display);
-  font-size: clamp(1.3rem, 2.05vw, 1.65rem);
-  font-weight: 500;
-  line-height: 1.42;
-  color: #f8fafc;
-}
-
-.intro-statement span {
-  color: var(--muted);
+  font-family: var(--font-sans);
+  font-size: 15.5px;
+  font-weight: 400;
+  line-height: 1.78;
+  color: #cbd5e1;
+  text-align: justify;
+  text-justify: inter-word;
 }
 
 /* 3 Asymmetric Bento Cards (Horizon Courts + Lumior inspired) */
@@ -566,9 +574,11 @@ table td {
 
 .bento-lead {
   margin: 0;
-  font-size: 16.5px;
-  line-height: 1.5;
+  font-size: 15px;
+  line-height: 1.62;
   color: #f8fafc;
+  text-align: justify;
+  text-justify: inter-word;
 }
 
 .bento-lead strong {
@@ -856,8 +866,10 @@ table td {
 .modules-intro p {
   margin: 0;
   font-size: 13px;
-  line-height: 1.6;
+  line-height: 1.65;
   color: var(--muted);
+  text-align: justify;
+  text-justify: inter-word;
 }
 
 .pill-cta-btn {
@@ -984,8 +996,10 @@ table td {
 .module-filter-body p {
   margin: 0;
   font-size: 12.5px;
-  line-height: 1.5;
+  line-height: 1.55;
   color: var(--muted);
+  text-align: justify;
+  text-justify: inter-word;
 }
 
 .module-selects {
