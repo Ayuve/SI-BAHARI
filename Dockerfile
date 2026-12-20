@@ -10,6 +10,8 @@ RUN npm run build
 FROM python:3.12-slim-bookworm AS runtime
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
+    libexpat1 \
+    libgl1 \
     libgomp1 \
     libglib2.0-0 \
     && rm -rf /var/lib/apt/lists/* \
@@ -24,7 +26,8 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
 WORKDIR /home/user/app
 
 COPY requirements.txt ./
-RUN pip install --no-cache-dir -r requirements.txt
+RUN pip install --no-cache-dir -r requirements.txt \
+    && python -c "import rasterio, cv2, geopandas, sklearn, fastapi; print('Runtime libs OK')"
 
 COPY --chown=user:user app/ ./app/
 COPY --chown=user:user data/processed/ ./data/processed/
