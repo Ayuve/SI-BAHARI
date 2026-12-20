@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import L from "leaflet";
-import { fetchCvBenchmark, scanSampleSar, scanUploadSar } from "../api/client";
+import { buildApiUrl, fetchCvBenchmark, scanSampleSar, scanUploadSar } from "../api/client";
 import type { CvBenchmarkReport, CvScanResult } from "../types/maritime";
 
 interface CvLabViewProps {
@@ -202,7 +202,7 @@ export function CvLabView({ visible }: CvLabViewProps) {
           {result ? (
             <img
               className="cv-preview-img"
-              src={`${result.preview_url}?t=${result.scan_id}`}
+              src={`${buildApiUrl(result.preview_url)}?t=${result.scan_id}`}
               alt="Hasil deteksi citra SAR"
             />
           ) : (

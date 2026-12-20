@@ -7,8 +7,17 @@ import type {
   SummaryResponse,
 } from "../types/maritime";
 
-async function requestJson<T>(url: string, init?: RequestInit): Promise<T> {
-  const resp = await fetch(url, init);
+const API_BASE_URL = (import.meta.env.VITE_API_BASE_URL ?? "").trim().replace(/\/+$/, "");
+
+/** Resolve relative `/api/...` paths against an optional remote backend origin. */
+export function buildApiUrl(path: string): string {
+  if (/^https?:\/\//i.test(path)) return path;
+  const normalized = path.startsWith("/") ? path : `/${path}`;
+  return `${API_BASE_URL}${normalized}`;
+}
+
+async function requestJson<T>(path: string, init?: RequestInit): Promise<T> {
+  const resp = await fetch(buildApiUrl(path), init);
   if (!resp.ok) {
     const text = await resp.text();
     throw new Error(`HTTP ${resp.status}: ${text}`);
