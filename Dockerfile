@@ -6,8 +6,8 @@ RUN npm ci
 COPY frontend/ ./
 RUN npm run build
 
-# Stage 2: Python 3.13 + FastAPI + GeoAI & SAR CV runtime
-FROM python:3.13-slim AS runtime
+# Stage 2: Python 3.12 (Debian Bookworm) + FastAPI + GeoAI & SAR CV runtime
+FROM python:3.12-slim-bookworm AS runtime
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
     libgomp1 \
