@@ -1,38 +1,53 @@
-
-
----
-title: SI-BAHARI
-emoji: 🛰️
-colorFrom: red
-colorTo: gray
-sdk: docker
-app_port: 7860
-pinned: false
----
-
 # SI-BAHARI — Maritime Domain Awareness & Dark Vessel Monitoring Platform
 
-Platform pemantauan maritim berbasis **Hybrid GeoAI, Analisis Spasial, dan Computer Vision SAR** untuk mendeteksi kapal tanpa sinyal AIS (*Dark Vessels*), intrusi kawasan konservasi laut, dan indikasi tumpahan minyak (*Oil Spill*) di wilayah **ZEE Indonesia**.
+Platform pemantauan maritim berbasis **Hybrid GeoAI, Analisis Spasial, dan Computer Vision SAR** untuk mendeteksi kapal tanpa sinyal AIS (*Dark Vessels*), intrusi kawasan konservasi laut, dan indikasi tumpahan minyak (*Oil Spill*) di wilayah **Zona Ekonomi Eksklusif (ZEE) Indonesia**.
+
+- **Live Website (Frontend — Vercel):** https://si-bahari.vercel.app/
+- **Live Backend API (FastAPI — Railway):** https://si-bahari-production.up.railway.app/api/health
+
+---
+
+## Latar Belakang Masalah & Solusi SI-BAHARI
+
+### Masalah yang Dihadapi
+1. **Kapal Gelap (*Dark Vessel*) Mematikan Transponder AIS:** Pelaku penangkapan ikan ilegal (*IUU Fishing*) dan aktivitas mencurigakan di laut sering menonaktifkan sinyal *Automatic Identification System* (AIS) agar tidak terpantau oleh sistem pelacakan kapal konvensional.
+2. **Tingginya *False Alarm* di Pesisir:** Pemindaian radar satelit mentah menangkap ribuan objek di laut, termasuk perahu nelayan lokal di wilayah pesisir dan pantulan pulau kecil, sehingga menyulitkan identifikasi target ancaman lepas pantai yang sesungguhnya.
+3. **Keterbatasan Armada Patroli di Wilayah Laut yang Luas:** Wilayah ZEE Indonesia dan 11 Wilayah Pengelolaan Perikanan (WPP-NRI 571–718) sangat luas, sehingga dibutuhkan sistem penilaian risiko otomatis dan estimasi jarak patroli terdekat agar respons lebih tepat sasaran.
+
+### Solusi yang Dihadirkan SI-BAHARI
+1. **Fusi Radar Satelit Sentinel-1 SAR + Data AIS:** Mengidentifikasi kapal yang tetap tertangkap radar satelit meskipun mematikan AIS (*unmatched / dark vessel*), menghasilkan **3.079** titik *dark vessel* dengan rasio **59,6%** tanpa AIS pada periode pengamatan (`2026-12-01` s.d. `2026-12-05`).
+2. **Hybrid GeoAI Scoring (`0–100`) & Filter Pesisir (`≤ 12 NM`):** Menggabungkan aturan kebijakan maritim (`70%`) dengan *Unsupervised ML* `Isolation Forest` (`30%`) dan klaster spasial `DBSCAN` (**46** hotspot lepas pantai), serta menurunkan bobot **1.208** titik pesisir (`≤ 12 NM`) untuk menekan *false alarm* nelayan lokal.
+3. **Evaluasi Spasial ZEE, MPA, & ALKI + Dispatch Patroli:** Menguji posisi setiap kapal terhadap **49** segmen batas maritim terluar, **439** kawasan konservasi laut (MPA), dan **42** segmen koridor resmi ALKI, lalu menghitung jarak geodesik `WGS84` dan estimasi waktu tiba (*ETA*) dari **8** pangkalan patroli Bakamla/PSDKP terdekat.
+4. **Lab Computer Vision Citra SAR:** Memindai potongan citra Sentinel-1 GeoTIFF secara langsung menggunakan detektor adaptif skala desibel (*CFAR-inspired*) + *Vector Land Mask* (Natural Earth 1:10m + buffer 250 m) untuk menemukan kandidat kapal dan anomali *oil spill*, dengan validasi silang terhadap referensi *Deep Learning* Global Fishing Watch (**F1-Score `0.817` & `0.798`**).
+
+---
+
+## Tampilan Dashboard
+
+### 1. Beranda & Ringkasan Indikator ZEE
+![Beranda SI-BAHARI](docs/screenshots/beranda.png)
+
+### 2. Peta Pantau Interaktif & Antrean Peringatan Prioritas
+![Peta Pantau SI-BAHARI](docs/screenshots/peta-pantau.png)
+
+### 3. Analitik Kerawanan per WPP-NRI & Tren Bendera Events
+![Analitik WPP SI-BAHARI](docs/screenshots/analitik-wpp.png)
+
+### 4. Lab Computer Vision — Scan Citra Sentinel-1 GeoTIFF
+![Scan Citra SAR SI-BAHARI](docs/screenshots/scan-sar.png)
+
+---
 
 ## Arsitektur & Tech Stack
-- **Backend:** Python 3.13 + **FastAPI** + `GeoPandas`, `Shapely`, `PyProj`, `scikit-learn` (`DBSCAN`, `IsolationForest`), `Rasterio`, `OpenCV`.
-- **Frontend:** **Vite + React + TypeScript** + `Leaflet.js` + `Chart.js` + `Lucide Icons`. Hasil build (`frontend/dist`) disajikan langsung oleh FastAPI sehingga cukup menjalankan satu server lokal.
+- **Frontend (`frontend/` — Deployed on Vercel):** **Vite + React + TypeScript**, `Leaflet.js`, `Chart.js`, dan `Lucide Icons`. Terhubung ke API backend melalui variabel `VITE_API_BASE_URL` (atau `/api/...` otomatis saat dijalankan dalam satu server).
+- **Backend & GeoAI Engine (`app/` — Deployed on Railway):** **Python 3.12 + FastAPI**, `GeoPandas`, `Shapely`, `PyProj`, `scikit-learn` (`DBSCAN`, `IsolationForest`), `Rasterio`, dan `OpenCV`.
+- **Sumber Data:** Global Fishing Watch (GFW SAR & Events API), Copernicus Data Space Ecosystem (Sentinel-1 GRD GeoTIFF), Marine Regions (World EEZ v12), Protected Planet / UNEP-WCMC (MPA), dan Badan Informasi Geospasial / BIG (WPP-NRI & ALKI).
 
-## Fitur Utama & Metodologi Model
-1. **Command Map & Priority Alert Queue (`Leaflet.js`):**
-   - Multi-layer spasial: ZEE Indonesia, 49 segmen Batas Maritim Terluar, 11 WPP-NRI, 439 Kawasan Konservasi Laut (MPA), 42 segmen ALKI, 8 Pangkalan Patroli Bakamla/PSDKP, Events (*Loitering* & *Encounters*), serta titik *Dark Vessel*.
-   - Filter operasional termasuk **Sembunyikan Pesisir (`≤ 12 NM`)**, **Hanya Kawasan MPA**, dan **Hanya Hotspot DBSCAN**.
-2. **Hybrid GeoAI Risk & Anomaly Scoring (`0–100`):**
-   - Menggabungkan **Rule-Based Maritime Policy Scoring (70%)** (jarak garis pantai dari 6.150+ kontur pulau, batas ZEE, MPA, koridor ALKI `25 NM` PP 37/2002) dengan **Unsupervised ML `Isolation Forest` (30%)** atas 7 fitur spasial-perilaku dan **Spatial Hotspot Clustering `DBSCAN`** lepas pantai (`eps = 10 NM`).
-3. **Patrol Dispatch Estimator & Workflow:**
-   - Menghitung jarak geodesik `WGS84` (`NM`) dan estimasi waktu tempuh (`ETA`, asumsi 22 knot) dari 3 pangkalan terdekat serta pengelolaan status investigasi alert.
-4. **Lab Computer Vision Citra SAR (`Rasterio` + `OpenCV`):**
-   - Detektor adaptif skala desibel (*CFAR-inspired*) + **Vector Land Masking** (Natural Earth 1:10m + buffer 250 m) untuk kandidat kapal & anomali *oil spill*.
-   - Tervalidasi silang pada 2 lintasan Sentinel-1 (`2026-11-27` & `2026-12-08`) melawan referensi Deep Learning GFW (**F1-Score `0.817` & `0.798`**).
+---
 
 ## Cara Menjalankan Secara Lokal
 
-1. **Salin & isi konfigurasi environment:**
+1. **Salin & isi konfigurasi environment (opsional, hanya untuk menarik data API baru via `scripts/`):**
    ```powershell
    copy .env.example .env
    ```
@@ -47,34 +62,25 @@ Platform pemantauan maritim berbasis **Hybrid GeoAI, Analisis Spasial, dan Compu
 
 3. **Build Frontend React + TypeScript:**
    ```powershell
-   npm --prefix frontend install
-   npm --prefix frontend run build
+   cd frontend
+   npm install
+   npm run build
+   cd ..
    ```
 
 4. **Jalankan server terpadu (FastAPI + Frontend Build):**
    ```powershell
    .\.venv\Scripts\uvicorn.exe app.main:app --host 127.0.0.1 --port 8000
    ```
-   Buka `http://127.0.0.1:8000` di browser. *(Untuk mode pengembangan frontend terpisah dengan hot-reload, jalankan juga `npm --prefix frontend run dev` pada port `5173`.)*
+   Buka `http://127.0.0.1:8000` di browser. *(Di Windows, bisa langsung klik 2x file `run.bat`.)*
 
-## Cara Menjalankan Cepat (Windows)
-Klik 2x file `run.bat` di folder project untuk langsung menyalakan server lokal dan membuka `http://127.0.0.1:8000`.
+---
 
-## Cara Deploy (Docker — Cloud Run / Render / HF Spaces)
-Proyek ini sudah dilengkapi `Dockerfile` multi-stage (otomatis build `frontend/dist` dan menjalankan FastAPI pada `$PORT`).
+## Arsitektur Deployment Produksi
+- **Backend (Railway via `Dockerfile`):** Multi-stage build berbasis `node:22-bookworm-slim` dan `python:3.12-slim-bookworm` (`libexpat1`, `libgl1`, `libgomp1`, `libglib2.0-0`), mendukung konfigurasi `PORT` dinamis dan `ALLOWED_ORIGINS` CORS.
+- **Frontend (Vercel):** Root directory `frontend/` (Vite build) dengan environment variable `VITE_API_BASE_URL` diarahkan ke domain Railway (`https://si-bahari-production.up.railway.app`).
 
-### Opsi A — Google Cloud Run (`gcloud`)
-```bash
-gcloud run deploy si-bahari --source . --region asia-southeast2 --memory 2Gi --allow-unauthenticated
-```
-
-### Opsi B — Render (GitHub Auto-Deploy)
-1. Buat **New Web Service** di Render → hubungkan ke repo `Ayuve/SI-BAHARI`.
-2. Pilih **Language / Runtime: Docker**.
-3. Tambahkan Environment Variables (opsional, hanya jika ingin tarik data API baru): `GFW_API_TOKEN`, `CDSE_CLIENT_ID`, `CDSE_CLIENT_SECRET`.
-
-### Opsi C — Hugging Face Spaces (Docker, Gratis 16 GB RAM)
-Buat Space baru bertipe **Docker** (blank) dan set port `7860` (`PORT=7860` di Variables).
+---
 
 ## Hak Cipta & Lisensi
 **Copyright © 2026 Eky Ayu Veriska ([@Ayuve](https://github.com/Ayuve)). All Rights Reserved.**
