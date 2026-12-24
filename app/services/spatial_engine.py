@@ -142,7 +142,7 @@ def _compute_nearest_event_km(dark_xy: np.ndarray, event_xy: np.ndarray) -> np.n
     return dists
 
 
-def build_spatial_analytics() -> dict[str, Any]:
+def build_spatial_analytics(period_label: str | None = None) -> dict[str, Any]:
     """Run spatial enrichment, coastline filtering, DBSCAN hotspots, and Isolation Forest scoring."""
     eez = gpd.read_file(PROCESSED_DIR / "indonesia_eez.geojson").to_crs(epsg=4326)
     outer_borders_path = PROCESSED_DIR / "indonesia_outer_borders.geojson"
@@ -524,9 +524,32 @@ def build_spatial_analytics() -> dict[str, Any]:
         else 0.0
     )
     n_clusters = int(len(set(dbscan_labels) - {-1}))
+    if period_label:
+        computed_period = period_label
+    else:
+        sar_dates = dark_sorted["date"].dropna().astype(str) if not dark_sorted.empty else pd.Series(dtype=str)
+        sar_period = (
+            f"{sar_dates.min()} s.d. {sar_dates.max()} (SAR)"
+            if not sar_dates.empty
+            else "- (SAR)"
+        )
+        ev_ends = (
+            ev_j["end"].dropna().astype(str).str.slice(0, 10)
+            if not ev_j.empty and "end" in ev_j.columns
+            else pd.Series(dtype=str)
+        )
+        if not ev_ends.empty:
+            ev_max = ev_ends.max()
+            ev_starts = ev_j["start"].dropna().astype(str).str.slice(0, 10)
+            recent_starts = ev_starts[ev_starts >= f"{int(ev_max[:4]) - 1}-01-01"]
+            ev_min = recent_starts.min() if not recent_starts.empty else ev_max
+            ev_period = f"{ev_min} s.d. {ev_max} (Events)"
+        else:
+            ev_period = "- (Events)"
+        computed_period = f"{sar_period} & {ev_period}"
 
     summary = {
-        "period": "2026-12-01 s.d. 2026-12-05 (SAR) & 2026-11-01 s.d. 2026-12-05 (Events)",
+        "period": computed_period,
         "model_info": {
             "scoring_formula": "0.70 * Rule-Based Domain Score + 0.30 * Isolation Forest Anomaly Score",
             "dbscan_offshore_hotspots": n_clusters,

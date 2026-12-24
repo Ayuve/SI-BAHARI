@@ -61,7 +61,7 @@ export function CommandMapView({
   const [riskLevel, setRiskLevel] = useState("ALL");
   const [wppCode, setWppCode] = useState("ALL");
   const [statusFilter, setStatusFilter] = useState("ALL");
-  const [limit, setLimit] = useState(3500);
+  const [limit, setLimit] = useState(10000);
   const [mpaOnly, setMpaOnly] = useState(false);
   const [hideCoastal, setHideCoastal] = useState(false);
   const [hotspotOnly, setHotspotOnly] = useState(false);
@@ -413,7 +413,7 @@ export function CommandMapView({
     (riskLevel !== "ALL" ? 1 : 0) +
     (wppCode !== "ALL" ? 1 : 0) +
     (statusFilter !== "ALL" ? 1 : 0) +
-    (limit !== 3500 ? 1 : 0) +
+    (limit !== 10000 ? 1 : 0) +
     (hideCoastal ? 1 : 0) +
     (mpaOnly ? 1 : 0) +
     (hotspotOnly ? 1 : 0);
@@ -422,7 +422,7 @@ export function CommandMapView({
     setRiskLevel("ALL");
     setWppCode("ALL");
     setStatusFilter("ALL");
-    setLimit(3500);
+    setLimit(10000);
     setHideCoastal(false);
     setMpaOnly(false);
     setHotspotOnly(false);
@@ -633,7 +633,10 @@ export function CommandMapView({
                           value={String(limit)}
                           onChange={(val) => setLimit(Number(val))}
                           options={[
-                            { value: "3500", label: "Semua (3.079)" },
+                            {
+                              value: "10000",
+                              label: `Semua (${totals ? totals.dark_vessel_points.toLocaleString("id-ID") : "Semua"})`,
+                            },
                             { value: "800", label: "800 teratas" },
                             { value: "300", label: "300 teratas" },
                           ]}

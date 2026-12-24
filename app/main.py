@@ -152,7 +152,7 @@ def get_alerts(
     mpa_only: bool = Query(default=False),
     hide_coastal: bool = Query(default=False),
     hotspot_only: bool = Query(default=False),
-    limit: int = Query(default=300, ge=1, le=3500),
+    limit: int = Query(default=300, ge=1, le=10000),
 ) -> JSONResponse:
     path = PROCESSED_DIR / "alerts_dark_vessels.geojson"
     if not path.exists():
