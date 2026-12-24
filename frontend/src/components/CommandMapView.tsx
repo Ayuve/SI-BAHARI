@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import L from "leaflet";
-import { ChevronDown, ChevronUp, ListFilter, X } from "lucide-react";
+import { ChevronDown, ChevronUp, ListFilter, RotateCcw, SlidersHorizontal, X } from "lucide-react";
 import { fetchAlerts, fetchDispatch, fetchLayer, updateAlertStatus } from "../api/client";
 import type {
   AlertStatus,
@@ -52,6 +52,9 @@ export function CommandMapView({
   const [dispatch, setDispatch] = useState<DispatchResponse | null>(null);
 
   const [drawerOpen, setDrawerOpen] = useState(false);
+  const [controlsOpen, setControlsOpen] = useState(false);
+  const [filterSectionOpen, setFilterSectionOpen] = useState(true);
+  const [layerSectionOpen, setLayerSectionOpen] = useState(true);
   const [legendOpen, setLegendOpen] = useState(true);
 
   const [riskLevel, setRiskLevel] = useState("ALL");
@@ -337,6 +340,7 @@ export function CommandMapView({
     if (!map) return;
 
     setLegendOpen(false);
+    setControlsOpen(false);
     setSelected(feat);
     setDispatch(null);
     const [lon, lat] = feat.geometry.coordinates;
@@ -360,8 +364,8 @@ export function CommandMapView({
         minWidth: 325,
         className: "vessel-bubble-popup",
         closeButton: false,
-        autoPanPaddingTopLeft: L.point(20, 155),
-        autoPanPaddingBottomRight: L.point(260, 40),
+        autoPanPaddingTopLeft: L.point(20, 80),
+        autoPanPaddingBottomRight: L.point(40, 40),
       });
     }
 
@@ -404,6 +408,24 @@ export function CommandMapView({
   };
 
   const totals = summary?.totals;
+  const activeFilterCount =
+    (riskLevel !== "ALL" ? 1 : 0) +
+    (wppCode !== "ALL" ? 1 : 0) +
+    (statusFilter !== "ALL" ? 1 : 0) +
+    (limit !== 3500 ? 1 : 0) +
+    (hideCoastal ? 1 : 0) +
+    (mpaOnly ? 1 : 0) +
+    (hotspotOnly ? 1 : 0);
+
+  const handleResetFilters = () => {
+    setRiskLevel("ALL");
+    setWppCode("ALL");
+    setStatusFilter("ALL");
+    setLimit(3500);
+    setHideCoastal(false);
+    setMpaOnly(false);
+    setHotspotOnly(false);
+  };
 
   return (
     <section className="command-view" style={{ display: visible ? "block" : "none" }}>
@@ -451,65 +473,6 @@ export function CommandMapView({
             </div>
           </div>
 
-          <div className="map-filter-bar">
-            <select aria-label="Filter Risiko" value={riskLevel} onChange={(e) => setRiskLevel(e.target.value)}>
-              <option value="ALL">Semua Risiko</option>
-              <option value="KRITIS">KRITIS (75–100)</option>
-              <option value="Tinggi">Tinggi (55–74)</option>
-              <option value="Sedang">Sedang (35–54)</option>
-              <option value="Rendah">Rendah (&lt;35)</option>
-            </select>
-
-            <select aria-label="Filter WPP-NRI" value={wppCode} onChange={(e) => setWppCode(e.target.value)}>
-              <option value="ALL">Semua WPP-NRI</option>
-              {summary?.wpp_ranking.map((w) => (
-                <option key={w.wpp_code} value={w.wpp_code}>
-                  {w.wpp_code} ({w.dark_vessels})
-                </option>
-              ))}
-            </select>
-
-            <select aria-label="Filter Status" value={statusFilter} onChange={(e) => setStatusFilter(e.target.value)}>
-              <option value="ALL">Semua Status</option>
-              {STATUS_OPTIONS.map((st) => (
-                <option key={st} value={st}>
-                  {st}
-                </option>
-              ))}
-            </select>
-
-            <select aria-label="Batas Titik" value={limit} onChange={(e) => setLimit(Number(e.target.value))}>
-              <option value={3500}>Semua titik (3.079)</option>
-              <option value={800}>800 teratas</option>
-              <option value={300}>300 teratas</option>
-            </select>
-
-            <label className="hud-check">
-              <input
-                type="checkbox"
-                checked={hideCoastal}
-                onChange={(e) => setHideCoastal(e.target.checked)}
-              />
-              Sembunyikan pesisir &le;12 NM
-            </label>
-            <label className="hud-check">
-              <input
-                type="checkbox"
-                checked={mpaOnly}
-                onChange={(e) => setMpaOnly(e.target.checked)}
-              />
-              Hanya MPA
-            </label>
-            <label className="hud-check">
-              <input
-                type="checkbox"
-                checked={hotspotOnly}
-                onChange={(e) => setHotspotOnly(e.target.checked)}
-              />
-              Hanya Hotspot
-            </label>
-          </div>
-
           {/* Collapsible Priority Queue Drawer */}
           {drawerOpen && (
             <aside className="priority-drawer">
@@ -554,77 +517,237 @@ export function CommandMapView({
           )}
         </div>
 
-        {/* Top-Right Basemap & Spatial Layers Control */}
-        <div className="layer-box">
-          <h4>Peta Dasar (Basemap)</h4>
-          <select
-            value={basemapKey}
-            onChange={(e) => setBasemapKey(e.target.value as BasemapKey)}
-            style={{ marginBottom: 10 }}
+        {/* Top-Right Unified Controls & Filters Dropdown */}
+        <div className="map-control-wrap">
+          <button
+            type="button"
+            className={`controls-toggle-btn ${controlsOpen ? "open" : ""}`}
+            onClick={() => setControlsOpen((o) => !o)}
           >
-            <option value="esri_ocean">Peta Laut (Esri Ocean)</option>
-            <option value="osm">OpenStreetMap</option>
-            <option value="esri_sat">Citra Satelit (Esri)</option>
-            <option value="esri_dark">Dark Maritime (Esri)</option>
-          </select>
+            <SlidersHorizontal size={14} />
+            <span>Kontrol &amp; Filter</span>
+            {activeFilterCount > 0 && (
+              <span className="control-badge">{activeFilterCount}</span>
+            )}
+            {controlsOpen ? <ChevronUp size={14} /> : <ChevronDown size={14} />}
+          </button>
 
-          <h4>Layer Spasial</h4>
-          <label>
-            <input
-              type="checkbox"
-              checked={layerState.eez}
-              onChange={() => handleToggleLayer("eez")}
-            />
-            Batas ZEE Indonesia
-          </label>
-          <label>
-            <input
-              type="checkbox"
-              checked={layerState.outer}
-              onChange={() => handleToggleLayer("outer")}
-            />
-            Batas Maritim Terluar
-          </label>
-          <label>
-            <input
-              type="checkbox"
-              checked={layerState.wpp}
-              onChange={() => handleToggleLayer("wpp")}
-            />
-            Wilayah WPP-NRI (11)
-          </label>
-          <label>
-            <input
-              type="checkbox"
-              checked={layerState.mpa}
-              onChange={() => handleToggleLayer("mpa")}
-            />
-            Konservasi MPA (439)
-          </label>
-          <label>
-            <input
-              type="checkbox"
-              checked={layerState.alki}
-              onChange={() => handleToggleLayer("alki")}
-            />
-            Koridor Resmi ALKI
-          </label>
-          <label>
-            <input
-              type="checkbox"
-              checked={layerState.bases}
-              onChange={() => handleToggleLayer("bases")}
-            />
-            Pangkalan Patroli (8)
-          </label>
-          <label>
-            <input
-              type="checkbox"
-              checked={layerState.events}
-              onChange={() => handleToggleLayer("events")}
-            />
-            Events Loitering/Encounters
-          </label>
+          {controlsOpen && (
+            <div className="control-panel">
+              {/* Accordion 1: Target Filters */}
+              <div className="control-section">
+                <button
+                  type="button"
+                  className="accordion-head"
+                  onClick={() => setFilterSectionOpen((o) => !o)}
+                >
+                  <span className="accordion-title">
+                    Filter Target
+                    {activeFilterCount > 0 && (
+                      <span className="control-badge">{activeFilterCount}</span>
+                    )}
+                  </span>
+                  {filterSectionOpen ? <ChevronUp size={14} /> : <ChevronDown size={14} />}
+                </button>
+
+                {filterSectionOpen && (
+                  <div className="accordion-body">
+                    <div className="control-field">
+                      <label htmlFor="flt-risk">Tingkat Risiko</label>
+                      <select
+                        id="flt-risk"
+                        aria-label="Filter Risiko"
+                        value={riskLevel}
+                        onChange={(e) => setRiskLevel(e.target.value)}
+                      >
+                        <option value="ALL">Semua Risiko</option>
+                        <option value="KRITIS">KRITIS (75–100)</option>
+                        <option value="Tinggi">Tinggi (55–74)</option>
+                        <option value="Sedang">Sedang (35–54)</option>
+                        <option value="Rendah">Rendah (&lt;35)</option>
+                      </select>
+                    </div>
+
+                    <div className="control-field">
+                      <label htmlFor="flt-wpp">Wilayah WPP-NRI</label>
+                      <select
+                        id="flt-wpp"
+                        aria-label="Filter WPP-NRI"
+                        value={wppCode}
+                        onChange={(e) => setWppCode(e.target.value)}
+                      >
+                        <option value="ALL">Semua WPP-NRI</option>
+                        {summary?.wpp_ranking.map((w) => (
+                          <option key={w.wpp_code} value={w.wpp_code}>
+                            {w.wpp_code} ({w.dark_vessels})
+                          </option>
+                        ))}
+                      </select>
+                    </div>
+
+                    <div className="control-field">
+                      <label htmlFor="flt-status">Status Penanganan</label>
+                      <select
+                        id="flt-status"
+                        aria-label="Filter Status"
+                        value={statusFilter}
+                        onChange={(e) => setStatusFilter(e.target.value)}
+                      >
+                        <option value="ALL">Semua Status</option>
+                        {STATUS_OPTIONS.map((st) => (
+                          <option key={st} value={st}>
+                            {st}
+                          </option>
+                        ))}
+                      </select>
+                    </div>
+
+                    <div className="control-field">
+                      <label htmlFor="flt-limit">Batas Titik Tampil</label>
+                      <select
+                        id="flt-limit"
+                        aria-label="Batas Titik"
+                        value={limit}
+                        onChange={(e) => setLimit(Number(e.target.value))}
+                      >
+                        <option value={3500}>Semua titik (3.079)</option>
+                        <option value={800}>800 teratas</option>
+                        <option value={300}>300 teratas</option>
+                      </select>
+                    </div>
+
+                    <div className="control-checks">
+                      <label>
+                        <input
+                          type="checkbox"
+                          checked={hideCoastal}
+                          onChange={(e) => setHideCoastal(e.target.checked)}
+                        />
+                        Sembunyikan pesisir &le;12 NM
+                      </label>
+                      <label>
+                        <input
+                          type="checkbox"
+                          checked={mpaOnly}
+                          onChange={(e) => setMpaOnly(e.target.checked)}
+                        />
+                        Hanya MPA
+                      </label>
+                      <label>
+                        <input
+                          type="checkbox"
+                          checked={hotspotOnly}
+                          onChange={(e) => setHotspotOnly(e.target.checked)}
+                        />
+                        Hanya Hotspot
+                      </label>
+                    </div>
+
+                    {activeFilterCount > 0 && (
+                      <button
+                        type="button"
+                        className="reset-filter-btn"
+                        onClick={handleResetFilters}
+                      >
+                        <RotateCcw size={12} />
+                        Reset Filter
+                      </button>
+                    )}
+                  </div>
+                )}
+              </div>
+
+              {/* Accordion 2: Basemap & Spatial Layers */}
+              <div className="control-section">
+                <button
+                  type="button"
+                  className="accordion-head"
+                  onClick={() => setLayerSectionOpen((o) => !o)}
+                >
+                  <span className="accordion-title">Peta Dasar &amp; Layer</span>
+                  {layerSectionOpen ? <ChevronUp size={14} /> : <ChevronDown size={14} />}
+                </button>
+
+                {layerSectionOpen && (
+                  <div className="accordion-body">
+                    <div className="control-field">
+                      <label htmlFor="flt-basemap">Peta Dasar (Basemap)</label>
+                      <select
+                        id="flt-basemap"
+                        value={basemapKey}
+                        onChange={(e) => setBasemapKey(e.target.value as BasemapKey)}
+                      >
+                        <option value="esri_ocean">Peta Laut (Esri Ocean)</option>
+                        <option value="osm">OpenStreetMap</option>
+                        <option value="esri_sat">Citra Satelit (Esri)</option>
+                        <option value="esri_dark">Dark Maritime (Esri)</option>
+                      </select>
+                    </div>
+
+                    <div className="control-checks">
+                      <span className="control-sublabel">Layer Spasial</span>
+                      <label>
+                        <input
+                          type="checkbox"
+                          checked={layerState.eez}
+                          onChange={() => handleToggleLayer("eez")}
+                        />
+                        Batas ZEE Indonesia
+                      </label>
+                      <label>
+                        <input
+                          type="checkbox"
+                          checked={layerState.outer}
+                          onChange={() => handleToggleLayer("outer")}
+                        />
+                        Batas Maritim Terluar
+                      </label>
+                      <label>
+                        <input
+                          type="checkbox"
+                          checked={layerState.wpp}
+                          onChange={() => handleToggleLayer("wpp")}
+                        />
+                        Wilayah WPP-NRI (11)
+                      </label>
+                      <label>
+                        <input
+                          type="checkbox"
+                          checked={layerState.mpa}
+                          onChange={() => handleToggleLayer("mpa")}
+                        />
+                        Konservasi MPA (439)
+                      </label>
+                      <label>
+                        <input
+                          type="checkbox"
+                          checked={layerState.alki}
+                          onChange={() => handleToggleLayer("alki")}
+                        />
+                        Koridor Resmi ALKI
+                      </label>
+                      <label>
+                        <input
+                          type="checkbox"
+                          checked={layerState.bases}
+                          onChange={() => handleToggleLayer("bases")}
+                        />
+                        Pangkalan Patroli (8)
+                      </label>
+                      <label>
+                        <input
+                          type="checkbox"
+                          checked={layerState.events}
+                          onChange={() => handleToggleLayer("events")}
+                        />
+                        Events Loitering/Encounters
+                      </label>
+                    </div>
+                  </div>
+                )}
+              </div>
+            </div>
+          )}
         </div>
 
         {/* Bottom-Left Map Legend */}
