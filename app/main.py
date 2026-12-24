@@ -169,8 +169,12 @@ def get_alerts(
             props["status"] = overrides[aid].get("status", props.get("status", "Baru"))
             props["officer_note"] = overrides[aid].get("note", "")
 
-        if risk_level and risk_level != "ALL" and props.get("risk_level") != risk_level:
-            continue
+        if risk_level and risk_level != "ALL":
+            if risk_level == "KRITIS_TINGGI":
+                if props.get("risk_level") not in ("KRITIS", "Tinggi"):
+                    continue
+            elif props.get("risk_level") != risk_level:
+                continue
         if wpp_code and wpp_code != "ALL" and props.get("wpp_code") != wpp_code:
             continue
         if status and status != "ALL" and props.get("status") != status:

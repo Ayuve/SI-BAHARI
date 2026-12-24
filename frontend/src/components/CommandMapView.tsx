@@ -58,7 +58,7 @@ export function CommandMapView({
   const [layerSectionOpen, setLayerSectionOpen] = useState(false);
   const [legendOpen, setLegendOpen] = useState(true);
 
-  const [riskLevel, setRiskLevel] = useState("ALL");
+  const [riskLevel, setRiskLevel] = useState("KRITIS_TINGGI");
   const [wppCode, setWppCode] = useState("ALL");
   const [statusFilter, setStatusFilter] = useState("ALL");
   const [limit, setLimit] = useState(10000);
@@ -585,6 +585,7 @@ export function CommandMapView({
                           value={riskLevel}
                           onChange={setRiskLevel}
                           options={[
+                            { value: "KRITIS_TINGGI", label: "Kritis & Tinggi" },
                             { value: "ALL", label: "Semua Risiko" },
                             { value: "KRITIS", label: "KRITIS (75–100)" },
                             { value: "Tinggi", label: "Tinggi (55–74)" },
