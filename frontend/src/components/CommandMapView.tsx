@@ -442,7 +442,12 @@ export function CommandMapView({
               onClick={() => {
                 setDrawerOpen((o) => {
                   const next = !o;
-                  if (next) setControlsOpen(false);
+                  if (next) {
+                    setControlsOpen(false);
+                    setLegendOpen(false);
+                  } else if (!selected) {
+                    setLegendOpen(true);
+                  }
                   return next;
                 });
               }}
@@ -482,7 +487,7 @@ export function CommandMapView({
 
           {/* Collapsible Priority Queue Drawer */}
           {drawerOpen && (
-            <aside className="priority-drawer">
+            <aside className={`priority-drawer ${legendOpen ? "legend-expanded" : ""}`}>
               <div className="queue-header">
                 <span>ANTREAN PRIORITAS ({alerts.length} tampil)</span>
                 <span style={{ color: "var(--accent)" }}>Hybrid Score &darr;</span>
@@ -781,7 +786,7 @@ export function CommandMapView({
         </div>
 
         {/* Bottom-Left Map Legend */}
-        <div className={`map-legend ${drawerOpen ? "shifted" : ""}`}>
+        <div className="map-legend">
           <button
             type="button"
             className="legend-head"
