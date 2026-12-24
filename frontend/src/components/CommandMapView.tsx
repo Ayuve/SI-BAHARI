@@ -3,6 +3,7 @@ import { createPortal } from "react-dom";
 import L from "leaflet";
 import { ChevronDown, ChevronUp, ListFilter, RotateCcw, SlidersHorizontal, X } from "lucide-react";
 import { fetchAlerts, fetchDispatch, fetchLayer, updateAlertStatus } from "../api/client";
+import { DarkSelect } from "./DarkSelect";
 import type {
   AlertStatus,
   BasemapKey,
@@ -54,7 +55,7 @@ export function CommandMapView({
   const [drawerOpen, setDrawerOpen] = useState(false);
   const [controlsOpen, setControlsOpen] = useState(false);
   const [filterSectionOpen, setFilterSectionOpen] = useState(true);
-  const [layerSectionOpen, setLayerSectionOpen] = useState(true);
+  const [layerSectionOpen, setLayerSectionOpen] = useState(false);
   const [legendOpen, setLegendOpen] = useState(true);
 
   const [riskLevel, setRiskLevel] = useState("ALL");
@@ -438,7 +439,13 @@ export function CommandMapView({
             <button
               type="button"
               className={`queue-toggle-btn ${drawerOpen ? "open" : ""}`}
-              onClick={() => setDrawerOpen((o) => !o)}
+              onClick={() => {
+                setDrawerOpen((o) => {
+                  const next = !o;
+                  if (next) setControlsOpen(false);
+                  return next;
+                });
+              }}
             >
               <ListFilter size={14} />
               <span>Antrean Prioritas ({alerts.length})</span>
@@ -522,7 +529,13 @@ export function CommandMapView({
           <button
             type="button"
             className={`controls-toggle-btn ${controlsOpen ? "open" : ""}`}
-            onClick={() => setControlsOpen((o) => !o)}
+            onClick={() => {
+              setControlsOpen((o) => {
+                const next = !o;
+                if (next) setDrawerOpen(false);
+                return next;
+              });
+            }}
           >
             <SlidersHorizontal size={14} />
             <span>Kontrol &amp; Filter</span>
@@ -539,7 +552,13 @@ export function CommandMapView({
                 <button
                   type="button"
                   className="accordion-head"
-                  onClick={() => setFilterSectionOpen((o) => !o)}
+                  onClick={() => {
+                    setFilterSectionOpen((o) => {
+                      const next = !o;
+                      if (next) setLayerSectionOpen(false);
+                      return next;
+                    });
+                  }}
                 >
                   <span className="accordion-title">
                     Filter Target
@@ -552,68 +571,69 @@ export function CommandMapView({
 
                 {filterSectionOpen && (
                   <div className="accordion-body">
-                    <div className="control-field">
-                      <label htmlFor="flt-risk">Tingkat Risiko</label>
-                      <select
-                        id="flt-risk"
-                        aria-label="Filter Risiko"
-                        value={riskLevel}
-                        onChange={(e) => setRiskLevel(e.target.value)}
-                      >
-                        <option value="ALL">Semua Risiko</option>
-                        <option value="KRITIS">KRITIS (75–100)</option>
-                        <option value="Tinggi">Tinggi (55–74)</option>
-                        <option value="Sedang">Sedang (35–54)</option>
-                        <option value="Rendah">Rendah (&lt;35)</option>
-                      </select>
-                    </div>
+                    <div className="control-grid-2">
+                      <div className="control-field">
+                        <label htmlFor="flt-risk">Tingkat Risiko</label>
+                        <DarkSelect
+                          id="flt-risk"
+                          ariaLabel="Filter Risiko"
+                          value={riskLevel}
+                          onChange={setRiskLevel}
+                          options={[
+                            { value: "ALL", label: "Semua Risiko" },
+                            { value: "KRITIS", label: "KRITIS (75–100)" },
+                            { value: "Tinggi", label: "Tinggi (55–74)" },
+                            { value: "Sedang", label: "Sedang (35–54)" },
+                            { value: "Rendah", label: "Rendah (<35)" },
+                          ]}
+                        />
+                      </div>
 
-                    <div className="control-field">
-                      <label htmlFor="flt-wpp">Wilayah WPP-NRI</label>
-                      <select
-                        id="flt-wpp"
-                        aria-label="Filter WPP-NRI"
-                        value={wppCode}
-                        onChange={(e) => setWppCode(e.target.value)}
-                      >
-                        <option value="ALL">Semua WPP-NRI</option>
-                        {summary?.wpp_ranking.map((w) => (
-                          <option key={w.wpp_code} value={w.wpp_code}>
-                            {w.wpp_code} ({w.dark_vessels})
-                          </option>
-                        ))}
-                      </select>
-                    </div>
+                      <div className="control-field">
+                        <label htmlFor="flt-wpp">Wilayah WPP-NRI</label>
+                        <DarkSelect
+                          id="flt-wpp"
+                          ariaLabel="Filter WPP-NRI"
+                          value={wppCode}
+                          onChange={setWppCode}
+                          options={[
+                            { value: "ALL", label: "Semua WPP-NRI" },
+                            ...(summary?.wpp_ranking.map((w) => ({
+                              value: w.wpp_code,
+                              label: `${w.wpp_code} (${w.dark_vessels})`,
+                            })) ?? []),
+                          ]}
+                        />
+                      </div>
 
-                    <div className="control-field">
-                      <label htmlFor="flt-status">Status Penanganan</label>
-                      <select
-                        id="flt-status"
-                        aria-label="Filter Status"
-                        value={statusFilter}
-                        onChange={(e) => setStatusFilter(e.target.value)}
-                      >
-                        <option value="ALL">Semua Status</option>
-                        {STATUS_OPTIONS.map((st) => (
-                          <option key={st} value={st}>
-                            {st}
-                          </option>
-                        ))}
-                      </select>
-                    </div>
+                      <div className="control-field">
+                        <label htmlFor="flt-status">Status</label>
+                        <DarkSelect
+                          id="flt-status"
+                          ariaLabel="Filter Status"
+                          value={statusFilter}
+                          onChange={setStatusFilter}
+                          options={[
+                            { value: "ALL", label: "Semua Status" },
+                            ...STATUS_OPTIONS.map((st) => ({ value: st, label: st })),
+                          ]}
+                        />
+                      </div>
 
-                    <div className="control-field">
-                      <label htmlFor="flt-limit">Batas Titik Tampil</label>
-                      <select
-                        id="flt-limit"
-                        aria-label="Batas Titik"
-                        value={limit}
-                        onChange={(e) => setLimit(Number(e.target.value))}
-                      >
-                        <option value={3500}>Semua titik (3.079)</option>
-                        <option value={800}>800 teratas</option>
-                        <option value={300}>300 teratas</option>
-                      </select>
+                      <div className="control-field">
+                        <label htmlFor="flt-limit">Batas Titik</label>
+                        <DarkSelect
+                          id="flt-limit"
+                          ariaLabel="Batas Titik"
+                          value={String(limit)}
+                          onChange={(val) => setLimit(Number(val))}
+                          options={[
+                            { value: "3500", label: "Semua (3.079)" },
+                            { value: "800", label: "800 teratas" },
+                            { value: "300", label: "300 teratas" },
+                          ]}
+                        />
+                      </div>
                     </div>
 
                     <div className="control-checks">
@@ -625,22 +645,24 @@ export function CommandMapView({
                         />
                         Sembunyikan pesisir &le;12 NM
                       </label>
-                      <label>
-                        <input
-                          type="checkbox"
-                          checked={mpaOnly}
-                          onChange={(e) => setMpaOnly(e.target.checked)}
-                        />
-                        Hanya MPA
-                      </label>
-                      <label>
-                        <input
-                          type="checkbox"
-                          checked={hotspotOnly}
-                          onChange={(e) => setHotspotOnly(e.target.checked)}
-                        />
-                        Hanya Hotspot
-                      </label>
+                      <div className="control-checks-row">
+                        <label>
+                          <input
+                            type="checkbox"
+                            checked={mpaOnly}
+                            onChange={(e) => setMpaOnly(e.target.checked)}
+                          />
+                          Hanya MPA
+                        </label>
+                        <label>
+                          <input
+                            type="checkbox"
+                            checked={hotspotOnly}
+                            onChange={(e) => setHotspotOnly(e.target.checked)}
+                          />
+                          Hanya Hotspot
+                        </label>
+                      </div>
                     </div>
 
                     {activeFilterCount > 0 && (
@@ -662,7 +684,13 @@ export function CommandMapView({
                 <button
                   type="button"
                   className="accordion-head"
-                  onClick={() => setLayerSectionOpen((o) => !o)}
+                  onClick={() => {
+                    setLayerSectionOpen((o) => {
+                      const next = !o;
+                      if (next) setFilterSectionOpen(false);
+                      return next;
+                    });
+                  }}
                 >
                   <span className="accordion-title">Peta Dasar &amp; Layer</span>
                   {layerSectionOpen ? <ChevronUp size={14} /> : <ChevronDown size={14} />}
@@ -672,16 +700,18 @@ export function CommandMapView({
                   <div className="accordion-body">
                     <div className="control-field">
                       <label htmlFor="flt-basemap">Peta Dasar (Basemap)</label>
-                      <select
+                      <DarkSelect
                         id="flt-basemap"
+                        ariaLabel="Peta Dasar (Basemap)"
                         value={basemapKey}
-                        onChange={(e) => setBasemapKey(e.target.value as BasemapKey)}
-                      >
-                        <option value="esri_ocean">Peta Laut (Esri Ocean)</option>
-                        <option value="osm">OpenStreetMap</option>
-                        <option value="esri_sat">Citra Satelit (Esri)</option>
-                        <option value="esri_dark">Dark Maritime (Esri)</option>
-                      </select>
+                        onChange={(val) => setBasemapKey(val as BasemapKey)}
+                        options={[
+                          { value: "esri_ocean", label: "Peta Laut (Esri Ocean)" },
+                          { value: "osm", label: "OpenStreetMap" },
+                          { value: "esri_sat", label: "Citra Satelit (Esri)" },
+                          { value: "esri_dark", label: "Dark Maritime (Esri)" },
+                        ]}
+                      />
                     </div>
 
                     <div className="control-checks">
