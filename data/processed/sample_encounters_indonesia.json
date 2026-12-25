@@ -7,212 +7,16 @@
       "public-global-encounters-events:v5.0"
     ],
     "dateRange": {
-      "from": "2026-11-17",
-      "to": "2026-12-21"
+      "from": "2026-11-18",
+      "to": "2026-12-22"
     },
     "region": {
       "dataset": "public-eez-areas",
       "id": 8492
     }
   },
-  "total": 358,
+  "total": 376,
   "entries": [
-    {
-      "start": "2026-11-17T01:00:00.000Z",
-      "end": "2026-11-17T04:40:00.000Z",
-      "id": "2ef63a4fb62a9374de485846b8262103.1",
-      "type": "encounter",
-      "position": {
-        "lat": -3.5483,
-        "lon": 110.3096
-      },
-      "regions": {
-        "mpa": [],
-        "eez": [
-          "8492"
-        ],
-        "rfmo": [
-          "ACAP",
-          "WCPFC",
-          "IWC",
-          "SEAFDEC",
-          "APFIC"
-        ],
-        "fao": [
-          "71"
-        ],
-        "majorFao": [
-          "71"
-        ],
-        "eez12Nm": [],
-        "highSeas": [],
-        "mpaNoTakePartial": [],
-        "mpaNoTake": [],
-        "ebsa": [],
-        "imma": [],
-        "dukePaa": [],
-        "protectedseas": [
-          "AIHSTREATY28",
-          "AIHSTREATY36",
-          "AIHSTREATY9",
-          "AIHSTREATY29",
-          "AIHSTREATY7",
-          "AIIDN100"
-        ],
-        "hsp": [],
-        "fraGfcmFao": []
-      },
-      "boundingBox": [
-        110.30964822259094,
-        -3.548272950013298,
-        110.30964822259094,
-        -3.548272950013298
-      ],
-      "distances": {
-        "startDistanceFromShoreKm": 60,
-        "endDistanceFromShoreKm": 60,
-        "startDistanceFromPortKm": 122.356640625,
-        "endDistanceFromPortKm": 122.356640625
-      },
-      "vessel": {
-        "id": "340efd05d-d76c-d66e-1e07-1bb414d850a0",
-        "name": "KM.MANDIRI 88",
-        "ssvid": "525816883",
-        "flag": "IDN",
-        "type": "fishing",
-        "publicAuthorizations": [
-          {
-            "hasPubliclyListedAuthorization": "pending",
-            "rfmo": "WCPFC"
-          }
-        ],
-        "nextPort": {
-          "id": null,
-          "flag": null,
-          "name": null,
-          "portVisitEventId": null
-        }
-      },
-      "encounter": {
-        "vessel": {
-          "id": "8a7dd660a-aca8-b839-6082-04fb4d535509",
-          "flag": "IDN",
-          "name": "MEKAR INDAH 2",
-          "type": "fishing",
-          "ssvid": "525008846",
-          "publicAuthorizations": [
-            {
-              "hasPubliclyListedAuthorization": "pending",
-              "rfmo": "WCPFC"
-            }
-          ]
-        },
-        "medianDistanceKilometers": 0.031,
-        "medianSpeedKnots": 0.054,
-        "type": "fishing-fishing",
-        "potentialRisk": false,
-        "mainVesselPublicAuthorizationStatus": "pending_info",
-        "encounteredVesselPublicAuthorizationStatus": "pending_info"
-      }
-    },
-    {
-      "start": "2026-11-17T01:00:00.000Z",
-      "end": "2026-11-17T04:40:00.000Z",
-      "id": "2ef63a4fb62a9374de485846b8262103.2",
-      "type": "encounter",
-      "position": {
-        "lat": -3.5483,
-        "lon": 110.3096
-      },
-      "regions": {
-        "mpa": [],
-        "eez": [
-          "8492"
-        ],
-        "rfmo": [
-          "WCPFC",
-          "SEAFDEC",
-          "APFIC",
-          "IWC",
-          "ACAP"
-        ],
-        "fao": [
-          "71"
-        ],
-        "majorFao": [
-          "71"
-        ],
-        "eez12Nm": [],
-        "highSeas": [],
-        "mpaNoTakePartial": [],
-        "mpaNoTake": [],
-        "ebsa": [],
-        "imma": [],
-        "dukePaa": [],
-        "protectedseas": [
-          "AIIDN100",
-          "AIHSTREATY7",
-          "AIHSTREATY9",
-          "AIHSTREATY29",
-          "AIHSTREATY28",
-          "AIHSTREATY36"
-        ],
-        "hsp": [],
-        "fraGfcmFao": []
-      },
-      "boundingBox": [
-        110.30964822259094,
-        -3.548272950013298,
-        110.30964822259094,
-        -3.548272950013298
-      ],
-      "distances": {
-        "startDistanceFromShoreKm": 60,
-        "endDistanceFromShoreKm": 60,
-        "startDistanceFromPortKm": 122.356640625,
-        "endDistanceFromPortKm": 122.356640625
-      },
-      "vessel": {
-        "id": "8a7dd660a-aca8-b839-6082-04fb4d535509",
-        "name": "MEKAR INDAH 2",
-        "ssvid": "525008846",
-        "flag": "IDN",
-        "type": "fishing",
-        "publicAuthorizations": [
-          {
-            "hasPubliclyListedAuthorization": "pending",
-            "rfmo": "WCPFC"
-          }
-        ],
-        "nextPort": {
-          "id": null,
-          "flag": null,
-          "name": null,
-          "portVisitEventId": null
-        }
-      },
-      "encounter": {
-        "vessel": {
-          "id": "340efd05d-d76c-d66e-1e07-1bb414d850a0",
-          "flag": "IDN",
-          "name": "KM.MANDIRI 88",
-          "type": "fishing",
-          "ssvid": "525816883",
-          "publicAuthorizations": [
-            {
-              "hasPubliclyListedAuthorization": "pending",
-              "rfmo": "WCPFC"
-            }
-          ]
-        },
-        "medianDistanceKilometers": 0.031,
-        "medianSpeedKnots": 0.054,
-        "type": "fishing-fishing",
-        "potentialRisk": false,
-        "mainVesselPublicAuthorizationStatus": "pending_info",
-        "encounteredVesselPublicAuthorizationStatus": "pending_info"
-      }
-    },
     {
       "start": "2026-11-18T07:50:00.000Z",
       "end": "2026-11-18T13:20:00.000Z",
@@ -229,10 +33,10 @@
         ],
         "rfmo": [
           "APFIC",
+          "IWC",
           "ACAP",
-          "WCPFC",
           "SEAFDEC",
-          "IWC"
+          "WCPFC"
         ],
         "fao": [
           "71"
@@ -248,12 +52,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
+          "AIHSTREATY29",
+          "AIHSTREATY7",
+          "AIIDN100",
           "AIHSTREATY28",
           "AIHSTREATY9",
-          "AIHSTREATY36",
-          "AIHSTREATY7",
-          "AIHSTREATY29",
-          "AIIDN100"
+          "AIHSTREATY36"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -326,10 +130,10 @@
           "8492"
         ],
         "rfmo": [
-          "ACAP",
-          "WCPFC",
           "IWC",
+          "WCPFC",
           "APFIC",
+          "ACAP",
           "SEAFDEC"
         ],
         "fao": [
@@ -346,12 +150,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY9",
-          "AIHSTREATY29",
-          "AIHSTREATY7",
           "AIHSTREATY36",
           "AIHSTREATY28",
-          "AIIDN100"
+          "AIHSTREATY7",
+          "AIIDN100",
+          "AIHSTREATY9",
+          "AIHSTREATY29"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -426,9 +230,9 @@
         "rfmo": [
           "ACAP",
           "SEAFDEC",
-          "IWC",
+          "APFIC",
           "WCPFC",
-          "APFIC"
+          "IWC"
         ],
         "fao": [
           "71"
@@ -444,12 +248,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY36",
-          "AIIDN100",
-          "AIHSTREATY7",
           "AIHSTREATY28",
+          "AIHSTREATY9",
           "AIHSTREATY29",
-          "AIHSTREATY9"
+          "AIHSTREATY7",
+          "AIIDN100",
+          "AIHSTREATY36"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -522,11 +326,11 @@
           "8492"
         ],
         "rfmo": [
-          "WCPFC",
           "APFIC",
+          "SEAFDEC",
           "ACAP",
-          "IWC",
-          "SEAFDEC"
+          "WCPFC",
+          "IWC"
         ],
         "fao": [
           "71"
@@ -542,12 +346,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
+          "AIHSTREATY29",
+          "AIHSTREATY9",
           "AIHSTREATY36",
           "AIIDN100",
-          "AIHSTREATY29",
           "AIHSTREATY7",
-          "AIHSTREATY28",
-          "AIHSTREATY9"
+          "AIHSTREATY28"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -620,11 +424,11 @@
           "8492"
         ],
         "rfmo": [
-          "IWC",
-          "SEAFDEC",
           "WCPFC",
+          "APFIC",
+          "SEAFDEC",
           "ACAP",
-          "APFIC"
+          "IWC"
         ],
         "fao": [
           "71"
@@ -640,12 +444,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY29",
-          "AIHSTREATY7",
           "AIHSTREATY9",
-          "AIHSTREATY28",
           "AIIDN100",
-          "AIHSTREATY36"
+          "AIHSTREATY36",
+          "AIHSTREATY7",
+          "AIHSTREATY28",
+          "AIHSTREATY29"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -718,11 +522,11 @@
           "8492"
         ],
         "rfmo": [
-          "ACAP",
-          "IWC",
           "SEAFDEC",
-          "WCPFC",
-          "APFIC"
+          "IWC",
+          "APFIC",
+          "ACAP",
+          "WCPFC"
         ],
         "fao": [
           "71"
@@ -738,12 +542,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY29",
-          "AIHSTREATY7",
           "AIIDN100",
+          "AIHSTREATY7",
+          "AIHSTREATY9",
+          "AIHSTREATY29",
           "AIHSTREATY36",
-          "AIHSTREATY28",
-          "AIHSTREATY9"
+          "AIHSTREATY28"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -816,11 +620,11 @@
           "8492"
         ],
         "rfmo": [
-          "SEAFDEC",
           "WCPFC",
+          "IWC",
           "APFIC",
           "ACAP",
-          "IWC"
+          "SEAFDEC"
         ],
         "fao": [
           "71"
@@ -836,11 +640,11 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY9",
           "AIHSTREATY28",
+          "AIIDN100",
+          "AIHSTREATY9",
           "AIHSTREATY29",
           "AIHSTREATY7",
-          "AIIDN100",
           "AIHSTREATY36"
         ],
         "hsp": [],
@@ -914,10 +718,10 @@
           "8492"
         ],
         "rfmo": [
-          "APFIC",
-          "ACAP",
           "SEAFDEC",
           "IWC",
+          "APFIC",
+          "ACAP",
           "WCPFC"
         ],
         "fao": [
@@ -934,12 +738,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY29",
+          "AIHSTREATY28",
           "AIHSTREATY7",
           "AIHSTREATY9",
-          "AIIDN100",
+          "AIHSTREATY29",
           "AIHSTREATY36",
-          "AIHSTREATY28"
+          "AIIDN100"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -1012,11 +816,11 @@
           "8492"
         ],
         "rfmo": [
-          "IWC",
           "SEAFDEC",
+          "ACAP",
           "APFIC",
-          "WCPFC",
-          "ACAP"
+          "IWC",
+          "WCPFC"
         ],
         "fao": [
           "71"
@@ -1034,12 +838,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIIDN100",
-          "AIHSTREATY29",
           "AIHSTREATY7",
           "AIHSTREATY28",
           "AIHSTREATY9",
-          "AIHSTREATY36"
+          "AIHSTREATY29",
+          "AIHSTREATY36",
+          "AIIDN100"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -1115,8 +919,8 @@
           "ACAP",
           "WCPFC",
           "APFIC",
-          "SEAFDEC",
-          "IWC"
+          "IWC",
+          "SEAFDEC"
         ],
         "fao": [
           "71"
@@ -1134,9 +938,9 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
+          "AIHSTREATY29",
           "AIHSTREATY9",
           "AIIDN100",
-          "AIHSTREATY29",
           "AIHSTREATY7",
           "AIHSTREATY28",
           "AIHSTREATY36"
@@ -1213,10 +1017,10 @@
         ],
         "rfmo": [
           "SEAFDEC",
-          "ACAP",
           "APFIC",
           "WCPFC",
-          "IWC"
+          "IWC",
+          "ACAP"
         ],
         "fao": [
           "71"
@@ -1234,11 +1038,11 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY7",
-          "AIHSTREATY36",
           "AIHSTREATY29",
           "AIHSTREATY9",
+          "AIHSTREATY7",
           "AIHSTREATY28",
+          "AIHSTREATY36",
           "AIIDN100"
         ],
         "hsp": [],
@@ -1312,11 +1116,11 @@
           "8492"
         ],
         "rfmo": [
-          "SEAFDEC",
-          "ACAP",
+          "APFIC",
           "IWC",
-          "WCPFC",
-          "APFIC"
+          "ACAP",
+          "SEAFDEC",
+          "WCPFC"
         ],
         "fao": [
           "71"
@@ -1334,12 +1138,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY36",
-          "AIHSTREATY9",
-          "AIHSTREATY28",
           "AIHSTREATY7",
+          "AIHSTREATY36",
+          "AIHSTREATY29",
           "AIIDN100",
-          "AIHSTREATY29"
+          "AIHSTREATY9",
+          "AIHSTREATY28"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -1412,10 +1216,10 @@
           "8492"
         ],
         "rfmo": [
-          "WCPFC",
           "IWC",
           "ACAP",
           "APFIC",
+          "WCPFC",
           "SEAFDEC"
         ],
         "fao": [
@@ -1432,12 +1236,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY29",
           "AIHSTREATY9",
           "AIHSTREATY36",
-          "AIIDN100",
+          "AIHSTREATY29",
           "AIHSTREATY7",
-          "AIHSTREATY28"
+          "AIHSTREATY28",
+          "AIIDN100"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -1510,11 +1314,11 @@
           "8492"
         ],
         "rfmo": [
-          "WCPFC",
+          "APFIC",
           "SEAFDEC",
-          "ACAP",
+          "WCPFC",
           "IWC",
-          "APFIC"
+          "ACAP"
         ],
         "fao": [
           "71"
@@ -1530,12 +1334,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
+          "AIHSTREATY28",
           "AIHSTREATY29",
-          "AIHSTREATY36",
           "AIHSTREATY9",
-          "AIIDN100",
           "AIHSTREATY7",
-          "AIHSTREATY28"
+          "AIIDN100",
+          "AIHSTREATY36"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -1610,9 +1414,9 @@
         "rfmo": [
           "APFIC",
           "ACAP",
-          "WCPFC",
+          "IWC",
           "SEAFDEC",
-          "IWC"
+          "WCPFC"
         ],
         "fao": [
           "71"
@@ -1629,9 +1433,9 @@
         "dukePaa": [],
         "protectedseas": [
           "AIHSTREATY36",
-          "AIHSTREATY28",
-          "AIHSTREATY29",
           "AIHSTREATY7",
+          "AIHSTREATY29",
+          "AIHSTREATY28",
           "AIIDN100",
           "AIHSTREATY9"
         ],
@@ -1728,10 +1532,10 @@
         "protectedseas": [
           "AIIDN100",
           "AIHSTREATY28",
-          "AIHSTREATY7",
-          "AIHSTREATY36",
+          "AIHSTREATY29",
           "AIHSTREATY9",
-          "AIHSTREATY29"
+          "AIHSTREATY36",
+          "AIHSTREATY7"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -1804,11 +1608,11 @@
           "8492"
         ],
         "rfmo": [
-          "WCPFC",
-          "ACAP",
-          "APFIC",
           "IWC",
-          "SEAFDEC"
+          "SEAFDEC",
+          "APFIC",
+          "WCPFC",
+          "ACAP"
         ],
         "fao": [
           "71"
@@ -1824,12 +1628,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIIDN100",
-          "AIHSTREATY7",
-          "AIHSTREATY36",
-          "AIHSTREATY29",
           "AIHSTREATY28",
-          "AIHSTREATY9"
+          "AIHSTREATY9",
+          "AIIDN100",
+          "AIHSTREATY29",
+          "AIHSTREATY7",
+          "AIHSTREATY36"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -1902,11 +1706,11 @@
           "8492"
         ],
         "rfmo": [
-          "SEAFDEC",
           "IWC",
           "APFIC",
+          "WCPFC",
           "ACAP",
-          "WCPFC"
+          "SEAFDEC"
         ],
         "fao": [
           "71"
@@ -1922,12 +1726,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY9",
-          "AIHSTREATY7",
-          "AIHSTREATY29",
-          "AIHSTREATY36",
           "AIIDN100",
-          "AIHSTREATY28"
+          "AIHSTREATY36",
+          "AIHSTREATY28",
+          "AIHSTREATY29",
+          "AIHSTREATY9",
+          "AIHSTREATY7"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -2000,8 +1804,8 @@
           "8492"
         ],
         "rfmo": [
-          "WCPFC",
           "SEAFDEC",
+          "WCPFC",
           "APFIC",
           "ACAP",
           "IWC"
@@ -2020,12 +1824,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY9",
-          "AIHSTREATY7",
-          "AIIDN100",
           "AIHSTREATY29",
+          "AIHSTREATY36",
+          "AIHSTREATY9",
+          "AIIDN100",
           "AIHSTREATY28",
-          "AIHSTREATY36"
+          "AIHSTREATY7"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -2101,8 +1905,8 @@
           "IWC",
           "APFIC",
           "WCPFC",
-          "SEAFDEC",
-          "ACAP"
+          "ACAP",
+          "SEAFDEC"
         ],
         "fao": [
           "71"
@@ -2118,12 +1922,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY29",
+          "AIHSTREATY28",
           "AIIDN100",
-          "AIHSTREATY36",
-          "AIHSTREATY7",
           "AIHSTREATY9",
-          "AIHSTREATY28"
+          "AIHSTREATY36",
+          "AIHSTREATY29",
+          "AIHSTREATY7"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -2196,11 +2000,11 @@
           "8492"
         ],
         "rfmo": [
-          "APFIC",
-          "ACAP",
-          "WCPFC",
           "IWC",
-          "SEAFDEC"
+          "APFIC",
+          "WCPFC",
+          "SEAFDEC",
+          "ACAP"
         ],
         "fao": [
           "71"
@@ -2217,11 +2021,11 @@
         "dukePaa": [],
         "protectedseas": [
           "AIHSTREATY7",
-          "AIHSTREATY28",
-          "AIIDN100",
           "AIHSTREATY36",
+          "AIIDN100",
+          "AIHSTREATY9",
           "AIHSTREATY29",
-          "AIHSTREATY9"
+          "AIHSTREATY28"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -2294,11 +2098,11 @@
           "8492"
         ],
         "rfmo": [
-          "APFIC",
           "IWC",
           "ACAP",
-          "SEAFDEC",
-          "WCPFC"
+          "WCPFC",
+          "APFIC",
+          "SEAFDEC"
         ],
         "fao": [
           "71"
@@ -2314,12 +2118,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
+          "AIHSTREATY29",
+          "AIHSTREATY28",
           "AIIDN100",
           "AIHSTREATY9",
-          "AIHSTREATY7",
-          "AIHSTREATY28",
-          "AIHSTREATY29",
-          "AIHSTREATY36"
+          "AIHSTREATY36",
+          "AIHSTREATY7"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -2392,11 +2196,11 @@
           "8492"
         ],
         "rfmo": [
-          "SEAFDEC",
-          "APFIC",
           "IWC",
+          "SEAFDEC",
           "ACAP",
-          "WCPFC"
+          "WCPFC",
+          "APFIC"
         ],
         "fao": [
           "71"
@@ -2412,10 +2216,10 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY29",
-          "AIHSTREATY9",
           "AIIDN100",
+          "AIHSTREATY9",
           "AIHSTREATY28",
+          "AIHSTREATY29",
           "AIHSTREATY7",
           "AIHSTREATY36"
         ],
@@ -2490,11 +2294,11 @@
           "8492"
         ],
         "rfmo": [
-          "IWC",
           "SEAFDEC",
           "WCPFC",
+          "ACAP",
           "APFIC",
-          "ACAP"
+          "IWC"
         ],
         "fao": [
           "71"
@@ -2510,12 +2314,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY7",
-          "AIHSTREATY36",
           "AIHSTREATY28",
+          "AIHSTREATY7",
+          "AIIDN100",
           "AIHSTREATY29",
           "AIHSTREATY9",
-          "AIIDN100"
+          "AIHSTREATY36"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -2588,11 +2392,11 @@
           "8492"
         ],
         "rfmo": [
-          "SEAFDEC",
+          "ACAP",
           "APFIC",
           "IWC",
           "WCPFC",
-          "ACAP"
+          "SEAFDEC"
         ],
         "fao": [
           "71"
@@ -2608,12 +2412,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY29",
-          "AIIDN100",
           "AIHSTREATY36",
-          "AIHSTREATY9",
           "AIHSTREATY28",
-          "AIHSTREATY7"
+          "AIHSTREATY9",
+          "AIIDN100",
+          "AIHSTREATY7",
+          "AIHSTREATY29"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -2686,11 +2490,11 @@
           "8492"
         ],
         "rfmo": [
-          "APFIC",
-          "WCPFC",
           "SEAFDEC",
+          "WCPFC",
+          "ACAP",
           "IWC",
-          "ACAP"
+          "APFIC"
         ],
         "fao": [
           "71"
@@ -2706,12 +2510,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
+          "AIHSTREATY7",
           "AIHSTREATY29",
           "AIHSTREATY28",
           "AIHSTREATY9",
-          "AIIDN100",
           "AIHSTREATY36",
-          "AIHSTREATY7"
+          "AIIDN100"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -2784,11 +2588,11 @@
           "8492"
         ],
         "rfmo": [
+          "WCPFC",
+          "SEAFDEC",
           "ACAP",
           "IWC",
-          "SEAFDEC",
-          "APFIC",
-          "WCPFC"
+          "APFIC"
         ],
         "fao": [
           "71"
@@ -2804,12 +2608,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY29",
-          "AIIDN100",
-          "AIHSTREATY28",
-          "AIHSTREATY36",
+          "AIHSTREATY9",
           "AIHSTREATY7",
-          "AIHSTREATY9"
+          "AIIDN100",
+          "AIHSTREATY36",
+          "AIHSTREATY29",
+          "AIHSTREATY28"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -2882,11 +2686,11 @@
           "8492"
         ],
         "rfmo": [
-          "WCPFC",
-          "SEAFDEC",
-          "ACAP",
           "APFIC",
-          "IWC"
+          "IWC",
+          "WCPFC",
+          "ACAP",
+          "SEAFDEC"
         ],
         "fao": [
           "71"
@@ -2902,12 +2706,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY36",
           "AIIDN100",
-          "AIHSTREATY29",
+          "AIHSTREATY7",
           "AIHSTREATY28",
+          "AIHSTREATY36",
           "AIHSTREATY9",
-          "AIHSTREATY7"
+          "AIHSTREATY29"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -2980,11 +2784,11 @@
           "8492"
         ],
         "rfmo": [
-          "IWC",
+          "WCPFC",
           "SEAFDEC",
           "ACAP",
-          "APFIC",
-          "WCPFC"
+          "IWC",
+          "APFIC"
         ],
         "fao": [
           "71"
@@ -3000,9 +2804,9 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY28",
-          "AIHSTREATY9",
           "AIIDN100",
+          "AIHSTREATY9",
+          "AIHSTREATY28",
           "AIHSTREATY7",
           "AIHSTREATY36",
           "AIHSTREATY29"
@@ -3078,11 +2882,11 @@
           "8492"
         ],
         "rfmo": [
-          "WCPFC",
-          "IWC",
-          "SEAFDEC",
+          "ACAP",
           "APFIC",
-          "ACAP"
+          "IWC",
+          "WCPFC",
+          "SEAFDEC"
         ],
         "fao": [
           "71"
@@ -3098,11 +2902,11 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
+          "AIHSTREATY28",
+          "AIHSTREATY9",
+          "AIIDN100",
           "AIHSTREATY7",
           "AIHSTREATY36",
-          "AIIDN100",
-          "AIHSTREATY9",
-          "AIHSTREATY28",
           "AIHSTREATY29"
         ],
         "hsp": [],
@@ -3177,10 +2981,10 @@
         ],
         "rfmo": [
           "IWC",
-          "WCPFC",
+          "APFIC",
           "SEAFDEC",
-          "ACAP",
-          "APFIC"
+          "WCPFC",
+          "ACAP"
         ],
         "fao": [
           "71"
@@ -3196,12 +3000,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY29",
-          "AIHSTREATY36",
           "AIHSTREATY7",
-          "AIIDN100",
+          "AIHSTREATY36",
           "AIHSTREATY9",
-          "AIHSTREATY28"
+          "AIIDN100",
+          "AIHSTREATY28",
+          "AIHSTREATY29"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -3274,11 +3078,11 @@
           "8492"
         ],
         "rfmo": [
-          "ACAP",
-          "APFIC",
           "WCPFC",
+          "ACAP",
+          "SEAFDEC",
           "IWC",
-          "SEAFDEC"
+          "APFIC"
         ],
         "fao": [
           "71"
@@ -3294,11 +3098,11 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIIDN100",
           "AIHSTREATY7",
-          "AIHSTREATY28",
-          "AIHSTREATY9",
+          "AIIDN100",
           "AIHSTREATY29",
+          "AIHSTREATY9",
+          "AIHSTREATY28",
           "AIHSTREATY36"
         ],
         "hsp": [],
@@ -3372,11 +3176,11 @@
           "8492"
         ],
         "rfmo": [
+          "WCPFC",
           "APFIC",
-          "IWC",
-          "SEAFDEC",
           "ACAP",
-          "WCPFC"
+          "IWC",
+          "SEAFDEC"
         ],
         "fao": [
           "71"
@@ -3392,12 +3196,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY28",
-          "AIHSTREATY7",
-          "AIHSTREATY9",
-          "AIHSTREATY36",
           "AIIDN100",
-          "AIHSTREATY29"
+          "AIHSTREATY28",
+          "AIHSTREATY9",
+          "AIHSTREATY7",
+          "AIHSTREATY29",
+          "AIHSTREATY36"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -3470,11 +3274,11 @@
           "8492"
         ],
         "rfmo": [
-          "IWC",
-          "SEAFDEC",
           "APFIC",
+          "SEAFDEC",
           "ACAP",
-          "WCPFC"
+          "WCPFC",
+          "IWC"
         ],
         "fao": [
           "71"
@@ -3490,12 +3294,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY29",
-          "AIHSTREATY28",
-          "AIHSTREATY7",
           "AIHSTREATY9",
-          "AIIDN100",
-          "AIHSTREATY36"
+          "AIHSTREATY29",
+          "AIHSTREATY7",
+          "AIHSTREATY36",
+          "AIHSTREATY28",
+          "AIIDN100"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -3568,11 +3372,11 @@
           "8492"
         ],
         "rfmo": [
-          "APFIC",
           "WCPFC",
-          "SEAFDEC",
           "IWC",
-          "ACAP"
+          "SEAFDEC",
+          "ACAP",
+          "APFIC"
         ],
         "fao": [
           "71"
@@ -3589,11 +3393,11 @@
         "dukePaa": [],
         "protectedseas": [
           "AIIDN100",
-          "AIHSTREATY28",
-          "AIHSTREATY7",
+          "AIHSTREATY36",
           "AIHSTREATY29",
           "AIHSTREATY9",
-          "AIHSTREATY36"
+          "AIHSTREATY7",
+          "AIHSTREATY28"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -3666,11 +3470,11 @@
           "8492"
         ],
         "rfmo": [
+          "IWC",
+          "WCPFC",
           "APFIC",
           "ACAP",
-          "WCPFC",
-          "SEAFDEC",
-          "IWC"
+          "SEAFDEC"
         ],
         "fao": [
           "71"
@@ -3686,12 +3490,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY28",
           "AIHSTREATY7",
+          "AIIDN100",
+          "AIHSTREATY28",
           "AIHSTREATY36",
-          "AIHSTREATY29",
           "AIHSTREATY9",
-          "AIIDN100"
+          "AIHSTREATY29"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -3764,10 +3568,10 @@
           "8492"
         ],
         "rfmo": [
-          "WCPFC",
-          "ACAP",
-          "IWC",
           "SEAFDEC",
+          "IWC",
+          "ACAP",
+          "WCPFC",
           "APFIC"
         ],
         "fao": [
@@ -3785,11 +3589,11 @@
         "dukePaa": [],
         "protectedseas": [
           "AIHSTREATY36",
-          "AIIDN100",
           "AIHSTREATY29",
+          "AIIDN100",
           "AIHSTREATY7",
-          "AIHSTREATY9",
-          "AIHSTREATY28"
+          "AIHSTREATY28",
+          "AIHSTREATY9"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -3862,10 +3666,10 @@
           "8492"
         ],
         "rfmo": [
+          "ACAP",
           "APFIC",
           "SEAFDEC",
           "IWC",
-          "ACAP",
           "WCPFC"
         ],
         "fao": [
@@ -3882,12 +3686,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY28",
-          "AIHSTREATY36",
+          "AIIDN100",
           "AIHSTREATY9",
           "AIHSTREATY7",
+          "AIHSTREATY28",
           "AIHSTREATY29",
-          "AIIDN100"
+          "AIHSTREATY36"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -3960,11 +3764,11 @@
           "8492"
         ],
         "rfmo": [
+          "SEAFDEC",
           "IWC",
-          "APFIC",
           "WCPFC",
           "ACAP",
-          "SEAFDEC"
+          "APFIC"
         ],
         "fao": [
           "71"
@@ -3980,12 +3784,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY36",
-          "AIHSTREATY28",
           "AIHSTREATY7",
           "AIHSTREATY29",
-          "AIHSTREATY9",
-          "AIIDN100"
+          "AIHSTREATY36",
+          "AIIDN100",
+          "AIHSTREATY28",
+          "AIHSTREATY9"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -4058,10 +3862,10 @@
           "8492"
         ],
         "rfmo": [
+          "SEAFDEC",
           "WCPFC",
           "IWC",
           "ACAP",
-          "SEAFDEC",
           "APFIC"
         ],
         "fao": [
@@ -4078,12 +3882,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY28",
-          "AIHSTREATY9",
-          "AIHSTREATY36",
           "AIHSTREATY7",
+          "AIHSTREATY9",
+          "AIIDN100",
+          "AIHSTREATY28",
           "AIHSTREATY29",
-          "AIIDN100"
+          "AIHSTREATY36"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -4156,11 +3960,11 @@
           "8492"
         ],
         "rfmo": [
-          "WCPFC",
           "APFIC",
           "SEAFDEC",
+          "IWC",
           "ACAP",
-          "IWC"
+          "WCPFC"
         ],
         "fao": [
           "71"
@@ -4178,9 +3982,9 @@
         "protectedseas": [
           "AIHSTREATY28",
           "AIHSTREATY7",
+          "AIHSTREATY29",
           "AIHSTREATY36",
           "AIIDN100",
-          "AIHSTREATY29",
           "AIHSTREATY9"
         ],
         "hsp": [],
@@ -4254,11 +4058,11 @@
           "8492"
         ],
         "rfmo": [
+          "APFIC",
+          "SEAFDEC",
           "WCPFC",
           "ACAP",
-          "IWC",
-          "SEAFDEC",
-          "APFIC"
+          "IWC"
         ],
         "fao": [
           "71"
@@ -4274,11 +4078,11 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY28",
           "AIHSTREATY36",
-          "AIIDN100",
-          "AIHSTREATY29",
           "AIHSTREATY9",
+          "AIHSTREATY29",
+          "AIIDN100",
+          "AIHSTREATY28",
           "AIHSTREATY7"
         ],
         "hsp": [],
@@ -4352,14 +4156,14 @@
           "8492"
         ],
         "rfmo": [
+          "ACAP",
           "IWC",
           "SEAFDEC",
-          "IOTC",
-          "ACAP"
+          "IOTC"
         ],
         "fao": [
-          "57",
-          "57.2"
+          "57.2",
+          "57"
         ],
         "majorFao": [
           "57"
@@ -4372,11 +4176,11 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY36",
-          "AIIDN100",
-          "AIHSMA105",
+          "AIHSTREATY28",
           "AIHSTREATY12",
-          "AIHSTREATY28"
+          "AIHSTREATY36",
+          "AIHSMA105",
+          "AIIDN100"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -4449,14 +4253,14 @@
           "8492"
         ],
         "rfmo": [
+          "SEAFDEC",
           "ACAP",
-          "IOTC",
           "IWC",
-          "SEAFDEC"
+          "IOTC"
         ],
         "fao": [
-          "57",
-          "57.2"
+          "57.2",
+          "57"
         ],
         "majorFao": [
           "57"
@@ -4469,11 +4273,11 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY28",
-          "AIHSMA105",
           "AIHSTREATY12",
+          "AIIDN100",
+          "AIHSTREATY28",
           "AIHSTREATY36",
-          "AIIDN100"
+          "AIHSMA105"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -4548,11 +4352,11 @@
           "8492"
         ],
         "rfmo": [
-          "APFIC",
           "WCPFC",
-          "ACAP",
           "SEAFDEC",
-          "IWC"
+          "APFIC",
+          "IWC",
+          "ACAP"
         ],
         "fao": [
           "71"
@@ -4568,11 +4372,11 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY28",
-          "AIHSTREATY29",
-          "AIIDN100",
-          "AIHSTREATY36",
           "AIHSTREATY7",
+          "AIIDN100",
+          "AIHSTREATY29",
+          "AIHSTREATY28",
+          "AIHSTREATY36",
           "AIHSTREATY9"
         ],
         "hsp": [],
@@ -4649,8 +4453,8 @@
         ],
         "rfmo": [
           "SEAFDEC",
-          "WCPFC",
           "APFIC",
+          "WCPFC",
           "IWC",
           "ACAP"
         ],
@@ -4670,10 +4474,10 @@
         "protectedseas": [
           "AIHSTREATY9",
           "AIHSTREATY7",
-          "AIHSTREATY29",
-          "AIHSTREATY36",
           "AIIDN100",
-          "AIHSTREATY28"
+          "AIHSTREATY36",
+          "AIHSTREATY28",
+          "AIHSTREATY29"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -4746,11 +4550,11 @@
           "8492"
         ],
         "rfmo": [
-          "WCPFC",
-          "ACAP",
-          "APFIC",
           "SEAFDEC",
-          "IWC"
+          "APFIC",
+          "WCPFC",
+          "IWC",
+          "ACAP"
         ],
         "fao": [
           "71"
@@ -4766,12 +4570,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIIDN100",
-          "AIHSTREATY29",
-          "AIHSTREATY7",
           "AIHSTREATY9",
           "AIHSTREATY36",
-          "AIHSTREATY28"
+          "AIHSTREATY28",
+          "AIHSTREATY29",
+          "AIHSTREATY7",
+          "AIIDN100"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -4844,11 +4648,11 @@
           "8492"
         ],
         "rfmo": [
-          "WCPFC",
-          "ACAP",
           "IWC",
+          "SEAFDEC",
           "APFIC",
-          "SEAFDEC"
+          "WCPFC",
+          "ACAP"
         ],
         "fao": [
           "71"
@@ -4864,12 +4668,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY9",
           "AIHSTREATY7",
-          "AIHSTREATY28",
+          "AIHSTREATY9",
+          "AIHSTREATY29",
           "AIHSTREATY36",
-          "AIIDN100",
-          "AIHSTREATY29"
+          "AIHSTREATY28",
+          "AIIDN100"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -4942,11 +4746,11 @@
           "8492"
         ],
         "rfmo": [
+          "APFIC",
           "ACAP",
-          "SEAFDEC",
           "IOTC",
           "IWC",
-          "APFIC"
+          "SEAFDEC"
         ],
         "fao": [
           "57.1",
@@ -4963,11 +4767,11 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY29",
           "AIHSMA105",
-          "AIHSTREATY36",
-          "AIHSTREATY12",
           "AIIDN100",
+          "AIHSTREATY29",
+          "AIHSTREATY12",
+          "AIHSTREATY36",
           "AIHSTREATY28"
         ],
         "hsp": [],
@@ -5041,15 +4845,15 @@
           "8492"
         ],
         "rfmo": [
-          "IOTC",
           "SEAFDEC",
-          "ACAP",
           "APFIC",
-          "IWC"
+          "ACAP",
+          "IWC",
+          "IOTC"
         ],
         "fao": [
-          "57",
-          "57.1"
+          "57.1",
+          "57"
         ],
         "majorFao": [
           "57"
@@ -5063,9 +4867,9 @@
         "dukePaa": [],
         "protectedseas": [
           "AIHSTREATY12",
-          "AIHSTREATY28",
           "AIHSTREATY36",
           "AIHSTREATY29",
+          "AIHSTREATY28",
           "AIHSMA105",
           "AIIDN100"
         ],
@@ -5140,11 +4944,11 @@
           "8492"
         ],
         "rfmo": [
-          "WCPFC",
-          "SEAFDEC",
+          "ACAP",
           "IWC",
           "APFIC",
-          "ACAP"
+          "SEAFDEC",
+          "WCPFC"
         ],
         "fao": [
           "71"
@@ -5162,12 +4966,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY9",
-          "AIHSTREATY29",
           "AIHSTREATY28",
-          "AIHSTREATY36",
           "AIIDN100",
-          "AIHSTREATY7"
+          "AIHSTREATY29",
+          "AIHSTREATY7",
+          "AIHSTREATY36",
+          "AIHSTREATY9"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -5240,11 +5044,11 @@
           "8492"
         ],
         "rfmo": [
-          "APFIC",
           "IWC",
+          "APFIC",
           "WCPFC",
-          "ACAP",
-          "SEAFDEC"
+          "SEAFDEC",
+          "ACAP"
         ],
         "fao": [
           "71"
@@ -5262,12 +5066,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY36",
-          "AIIDN100",
-          "AIHSTREATY28",
           "AIHSTREATY9",
           "AIHSTREATY7",
-          "AIHSTREATY29"
+          "AIHSTREATY28",
+          "AIIDN100",
+          "AIHSTREATY29",
+          "AIHSTREATY36"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -5340,11 +5144,11 @@
           "8492"
         ],
         "rfmo": [
-          "APFIC",
           "WCPFC",
-          "SEAFDEC",
+          "ACAP",
+          "APFIC",
           "IWC",
-          "ACAP"
+          "SEAFDEC"
         ],
         "fao": [
           "71"
@@ -5362,12 +5166,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY7",
+          "AIHSTREATY9",
           "AIHSTREATY36",
+          "AIHSTREATY29",
           "AIHSTREATY28",
           "AIIDN100",
-          "AIHSTREATY9",
-          "AIHSTREATY29"
+          "AIHSTREATY7"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -5440,11 +5244,11 @@
           "8492"
         ],
         "rfmo": [
-          "SEAFDEC",
           "IWC",
+          "SEAFDEC",
           "APFIC",
-          "ACAP",
-          "WCPFC"
+          "WCPFC",
+          "ACAP"
         ],
         "fao": [
           "71"
@@ -5462,12 +5266,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY28",
-          "AIHSTREATY36",
-          "AIHSTREATY29",
+          "AIHSTREATY9",
           "AIHSTREATY7",
+          "AIHSTREATY36",
           "AIIDN100",
-          "AIHSTREATY9"
+          "AIHSTREATY28",
+          "AIHSTREATY29"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -5540,11 +5344,11 @@
           "8492"
         ],
         "rfmo": [
-          "APFIC",
           "WCPFC",
-          "IWC",
           "SEAFDEC",
-          "ACAP"
+          "IWC",
+          "ACAP",
+          "APFIC"
         ],
         "fao": [
           "71"
@@ -5562,11 +5366,11 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY28",
           "AIHSTREATY36",
           "AIHSTREATY9",
           "AIIDN100",
           "AIHSTREATY29",
+          "AIHSTREATY28",
           "AIHSTREATY7"
         ],
         "hsp": [],
@@ -5641,10 +5445,10 @@
         ],
         "rfmo": [
           "IWC",
-          "SEAFDEC",
           "ACAP",
+          "APFIC",
           "WCPFC",
-          "APFIC"
+          "SEAFDEC"
         ],
         "fao": [
           "71"
@@ -5664,10 +5468,10 @@
         "protectedseas": [
           "AIHSTREATY29",
           "AIHSTREATY28",
-          "AIHSTREATY7",
-          "AIIDN100",
+          "AIHSTREATY9",
           "AIHSTREATY36",
-          "AIHSTREATY9"
+          "AIIDN100",
+          "AIHSTREATY7"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -5740,11 +5544,11 @@
           "8492"
         ],
         "rfmo": [
-          "ACAP",
           "APFIC",
           "WCPFC",
+          "SEAFDEC",
           "IWC",
-          "SEAFDEC"
+          "ACAP"
         ],
         "fao": [
           "71"
@@ -5762,11 +5566,11 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY9",
-          "AIHSTREATY29",
-          "AIIDN100",
           "AIHSTREATY28",
+          "AIHSTREATY29",
           "AIHSTREATY36",
+          "AIHSTREATY9",
+          "AIIDN100",
           "AIHSTREATY7"
         ],
         "hsp": [],
@@ -5840,8 +5644,8 @@
           "8492"
         ],
         "rfmo": [
-          "WCPFC",
           "APFIC",
+          "WCPFC",
           "ACAP",
           "IWC",
           "SEAFDEC"
@@ -5862,11 +5666,11 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY9",
+          "AIHSTREATY7",
           "AIHSTREATY29",
           "AIHSTREATY28",
+          "AIHSTREATY9",
           "AIHSTREATY36",
-          "AIHSTREATY7",
           "AIIDN100"
         ],
         "hsp": [],
@@ -5941,10 +5745,10 @@
         ],
         "rfmo": [
           "IWC",
+          "WCPFC",
           "APFIC",
-          "SEAFDEC",
           "ACAP",
-          "WCPFC"
+          "SEAFDEC"
         ],
         "fao": [
           "71"
@@ -5962,12 +5766,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY29",
-          "AIHSTREATY9",
-          "AIHSTREATY36",
           "AIHSTREATY28",
+          "AIHSTREATY7",
+          "AIHSTREATY36",
+          "AIHSTREATY9",
           "AIIDN100",
-          "AIHSTREATY7"
+          "AIHSTREATY29"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -6041,10 +5845,10 @@
         ],
         "rfmo": [
           "APFIC",
-          "SEAFDEC",
           "ACAP",
           "WCPFC",
-          "IWC"
+          "IWC",
+          "SEAFDEC"
         ],
         "fao": [
           "71"
@@ -6062,12 +5866,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY28",
-          "AIHSTREATY7",
-          "AIIDN100",
-          "AIHSTREATY9",
           "AIHSTREATY29",
-          "AIHSTREATY36"
+          "AIHSTREATY36",
+          "AIHSTREATY28",
+          "AIIDN100",
+          "AIHSTREATY7",
+          "AIHSTREATY9"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -6140,10 +5944,10 @@
           "8492"
         ],
         "rfmo": [
+          "APFIC",
           "ACAP",
           "SEAFDEC",
           "WCPFC",
-          "APFIC",
           "IWC"
         ],
         "fao": [
@@ -6162,12 +5966,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY28",
-          "AIHSTREATY7",
-          "AIHSTREATY36",
           "AIIDN100",
           "AIHSTREATY9",
-          "AIHSTREATY29"
+          "AIHSTREATY29",
+          "AIHSTREATY7",
+          "AIHSTREATY36",
+          "AIHSTREATY28"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -6240,11 +6044,11 @@
           "8492"
         ],
         "rfmo": [
+          "WCPFC",
+          "ACAP",
           "APFIC",
           "IWC",
-          "WCPFC",
-          "SEAFDEC",
-          "ACAP"
+          "SEAFDEC"
         ],
         "fao": [
           "71"
@@ -6262,12 +6066,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIIDN100",
           "AIHSTREATY36",
-          "AIHSTREATY7",
-          "AIHSTREATY9",
           "AIHSTREATY28",
-          "AIHSTREATY29"
+          "AIHSTREATY29",
+          "AIHSTREATY9",
+          "AIHSTREATY7",
+          "AIIDN100"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -6341,9 +6145,9 @@
         ],
         "rfmo": [
           "APFIC",
-          "SEAFDEC",
-          "IWC",
           "ACAP",
+          "IWC",
+          "SEAFDEC",
           "WCPFC"
         ],
         "fao": [
@@ -6362,12 +6166,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY7",
           "AIHSTREATY29",
           "AIHSTREATY9",
           "AIIDN100",
+          "AIHSTREATY36",
           "AIHSTREATY28",
-          "AIHSTREATY36"
+          "AIHSTREATY7"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -6441,10 +6245,10 @@
         ],
         "rfmo": [
           "APFIC",
-          "IWC",
           "SEAFDEC",
-          "ACAP",
-          "WCPFC"
+          "IWC",
+          "WCPFC",
+          "ACAP"
         ],
         "fao": [
           "71"
@@ -6463,11 +6267,11 @@
         "dukePaa": [],
         "protectedseas": [
           "AIHSTREATY28",
-          "AIHSTREATY36",
-          "AIHSTREATY9",
-          "AIIDN100",
           "AIHSTREATY29",
-          "AIHSTREATY7"
+          "AIIDN100",
+          "AIHSTREATY9",
+          "AIHSTREATY7",
+          "AIHSTREATY36"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -6540,11 +6344,11 @@
           "8492"
         ],
         "rfmo": [
-          "ACAP",
-          "IWC",
-          "SEAFDEC",
           "WCPFC",
-          "APFIC"
+          "IWC",
+          "APFIC",
+          "ACAP",
+          "SEAFDEC"
         ],
         "fao": [
           "71"
@@ -6562,12 +6366,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY28",
           "AIHSTREATY29",
-          "AIIDN100",
           "AIHSTREATY9",
           "AIHSTREATY7",
-          "AIHSTREATY36"
+          "AIHSTREATY36",
+          "AIIDN100",
+          "AIHSTREATY28"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -6640,10 +6444,10 @@
           "8492"
         ],
         "rfmo": [
-          "SEAFDEC",
-          "APFIC",
-          "ACAP",
           "WCPFC",
+          "ACAP",
+          "APFIC",
+          "SEAFDEC",
           "IWC"
         ],
         "fao": [
@@ -6662,12 +6466,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
+          "AIHSTREATY36",
           "AIIDN100",
           "AIHSTREATY9",
-          "AIHSTREATY7",
-          "AIHSTREATY36",
           "AIHSTREATY28",
-          "AIHSTREATY29"
+          "AIHSTREATY29",
+          "AIHSTREATY7"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -6740,11 +6544,11 @@
           "8492"
         ],
         "rfmo": [
-          "IWC",
           "APFIC",
+          "IWC",
           "SEAFDEC",
-          "WCPFC",
-          "ACAP"
+          "ACAP",
+          "WCPFC"
         ],
         "fao": [
           "71"
@@ -6762,11 +6566,11 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIIDN100",
+          "AIHSTREATY29",
           "AIHSTREATY9",
           "AIHSTREATY7",
           "AIHSTREATY28",
-          "AIHSTREATY29",
+          "AIIDN100",
           "AIHSTREATY36"
         ],
         "hsp": [],
@@ -6840,11 +6644,11 @@
           "8492"
         ],
         "rfmo": [
-          "APFIC",
-          "SEAFDEC",
-          "ACAP",
           "WCPFC",
-          "IWC"
+          "ACAP",
+          "SEAFDEC",
+          "IWC",
+          "APFIC"
         ],
         "fao": [
           "71"
@@ -6862,10 +6666,10 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY36",
           "AIHSTREATY29",
-          "AIHSTREATY28",
           "AIIDN100",
+          "AIHSTREATY36",
+          "AIHSTREATY28",
           "AIHSTREATY7",
           "AIHSTREATY9"
         ],
@@ -6943,8 +6747,8 @@
           "APFIC",
           "WCPFC",
           "IWC",
-          "ACAP",
-          "SEAFDEC"
+          "SEAFDEC",
+          "ACAP"
         ],
         "fao": [
           "71"
@@ -6962,12 +6766,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY9",
+          "AIHSTREATY29",
+          "AIHSTREATY36",
           "AIIDN100",
           "AIHSTREATY7",
-          "AIHSTREATY36",
           "AIHSTREATY28",
-          "AIHSTREATY29"
+          "AIHSTREATY9"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -7040,11 +6844,11 @@
           "8492"
         ],
         "rfmo": [
-          "ACAP",
-          "IWC",
+          "APFIC",
           "SEAFDEC",
+          "IWC",
           "WCPFC",
-          "APFIC"
+          "ACAP"
         ],
         "fao": [
           "71"
@@ -7062,12 +6866,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY28",
-          "AIHSTREATY36",
-          "AIHSTREATY7",
           "AIHSTREATY29",
           "AIHSTREATY9",
-          "AIIDN100"
+          "AIIDN100",
+          "AIHSTREATY36",
+          "AIHSTREATY28",
+          "AIHSTREATY7"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -7142,9 +6946,9 @@
         "rfmo": [
           "IWC",
           "SEAFDEC",
+          "APFIC",
           "ACAP",
-          "WCPFC",
-          "APFIC"
+          "WCPFC"
         ],
         "fao": [
           "71"
@@ -7162,12 +6966,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
+          "AIHSTREATY28",
+          "AIHSTREATY9",
+          "AIIDN100",
           "AIHSTREATY7",
           "AIHSTREATY29",
-          "AIHSTREATY36",
-          "AIHSTREATY9",
-          "AIHSTREATY28",
-          "AIIDN100"
+          "AIHSTREATY36"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -7241,8 +7045,8 @@
         ],
         "rfmo": [
           "SEAFDEC",
-          "WCPFC",
           "APFIC",
+          "WCPFC",
           "ACAP",
           "IWC"
         ],
@@ -7262,12 +7066,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY28",
-          "AIHSTREATY7",
           "AIIDN100",
-          "AIHSTREATY9",
+          "AIHSTREATY28",
           "AIHSTREATY29",
-          "AIHSTREATY36"
+          "AIHSTREATY36",
+          "AIHSTREATY9",
+          "AIHSTREATY7"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -7340,11 +7144,11 @@
           "8492"
         ],
         "rfmo": [
-          "IWC",
           "SEAFDEC",
           "ACAP",
+          "APFIC",
           "WCPFC",
-          "APFIC"
+          "IWC"
         ],
         "fao": [
           "71"
@@ -7362,12 +7166,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY9",
-          "AIIDN100",
-          "AIHSTREATY36",
+          "AIHSTREATY29",
           "AIHSTREATY28",
-          "AIHSTREATY7",
-          "AIHSTREATY29"
+          "AIHSTREATY36",
+          "AIIDN100",
+          "AIHSTREATY9",
+          "AIHSTREATY7"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -7440,11 +7244,11 @@
           "8492"
         ],
         "rfmo": [
+          "APFIC",
           "SEAFDEC",
           "WCPFC",
-          "APFIC",
-          "ACAP",
-          "IWC"
+          "IWC",
+          "ACAP"
         ],
         "fao": [
           "71"
@@ -7462,12 +7266,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
+          "AIIDN100",
           "AIHSTREATY29",
           "AIHSTREATY9",
-          "AIHSTREATY7",
-          "AIHSTREATY28",
           "AIHSTREATY36",
-          "AIIDN100"
+          "AIHSTREATY28",
+          "AIHSTREATY7"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -7540,11 +7344,11 @@
           "8492"
         ],
         "rfmo": [
-          "ACAP",
+          "WCPFC",
+          "APFIC",
           "SEAFDEC",
           "IWC",
-          "WCPFC",
-          "APFIC"
+          "ACAP"
         ],
         "fao": [
           "71"
@@ -7563,10 +7367,10 @@
         "dukePaa": [],
         "protectedseas": [
           "AIHSTREATY9",
-          "AIHSTREATY7",
           "AIHSTREATY29",
-          "AIIDN100",
+          "AIHSTREATY7",
           "AIHSTREATY28",
+          "AIIDN100",
           "AIHSTREATY36"
         ],
         "hsp": [],
@@ -7640,11 +7444,11 @@
           "8492"
         ],
         "rfmo": [
+          "APFIC",
           "IWC",
-          "SEAFDEC",
-          "ACAP",
           "WCPFC",
-          "APFIC"
+          "SEAFDEC",
+          "ACAP"
         ],
         "fao": [
           "71"
@@ -7662,12 +7466,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY7",
+          "AIHSTREATY9",
+          "AIIDN100",
           "AIHSTREATY28",
           "AIHSTREATY36",
-          "AIIDN100",
-          "AIHSTREATY9",
-          "AIHSTREATY29"
+          "AIHSTREATY29",
+          "AIHSTREATY7"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -7740,11 +7544,11 @@
           "8492"
         ],
         "rfmo": [
-          "APFIC",
           "IWC",
+          "WCPFC",
+          "APFIC",
           "SEAFDEC",
-          "ACAP",
-          "WCPFC"
+          "ACAP"
         ],
         "fao": [
           "71"
@@ -7762,12 +7566,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY28",
+          "AIHSTREATY7",
           "AIHSTREATY29",
           "AIHSTREATY36",
+          "AIHSTREATY9",
           "AIIDN100",
-          "AIHSTREATY7",
-          "AIHSTREATY9"
+          "AIHSTREATY28"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -7841,10 +7645,10 @@
         ],
         "rfmo": [
           "APFIC",
+          "IWC",
           "SEAFDEC",
-          "WCPFC",
           "ACAP",
-          "IWC"
+          "WCPFC"
         ],
         "fao": [
           "71"
@@ -7862,12 +7666,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY9",
-          "AIIDN100",
-          "AIHSTREATY29",
           "AIHSTREATY28",
+          "AIHSTREATY29",
+          "AIHSTREATY7",
+          "AIHSTREATY9",
           "AIHSTREATY36",
-          "AIHSTREATY7"
+          "AIIDN100"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -7941,10 +7745,10 @@
         ],
         "rfmo": [
           "ACAP",
-          "IWC",
-          "APFIC",
+          "SEAFDEC",
           "WCPFC",
-          "SEAFDEC"
+          "IWC",
+          "APFIC"
         ],
         "fao": [
           "71"
@@ -7962,12 +7766,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
+          "AIHSTREATY9",
           "AIHSTREATY29",
-          "AIHSTREATY7",
           "AIHSTREATY36",
+          "AIHSTREATY7",
           "AIIDN100",
-          "AIHSTREATY28",
-          "AIHSTREATY9"
+          "AIHSTREATY28"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -8041,9 +7845,9 @@
         ],
         "rfmo": [
           "WCPFC",
-          "SEAFDEC",
-          "APFIC",
           "ACAP",
+          "APFIC",
+          "SEAFDEC",
           "IWC"
         ],
         "fao": [
@@ -8063,11 +7867,11 @@
         "dukePaa": [],
         "protectedseas": [
           "AIHSTREATY28",
-          "AIIDN100",
-          "AIHSTREATY36",
-          "AIHSTREATY7",
           "AIHSTREATY29",
-          "AIHSTREATY9"
+          "AIHSTREATY9",
+          "AIHSTREATY36",
+          "AIIDN100",
+          "AIHSTREATY7"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -8140,10 +7944,10 @@
           "8492"
         ],
         "rfmo": [
-          "APFIC",
-          "IWC",
-          "ACAP",
           "SEAFDEC",
+          "ACAP",
+          "IWC",
+          "APFIC",
           "WCPFC"
         ],
         "fao": [
@@ -8162,12 +7966,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY9",
           "AIHSTREATY28",
           "AIHSTREATY7",
-          "AIHSTREATY36",
           "AIHSTREATY29",
-          "AIIDN100"
+          "AIIDN100",
+          "AIHSTREATY9",
+          "AIHSTREATY36"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -8240,11 +8044,11 @@
           "8492"
         ],
         "rfmo": [
-          "APFIC",
-          "SEAFDEC",
+          "ACAP",
           "WCPFC",
+          "SEAFDEC",
           "IWC",
-          "ACAP"
+          "APFIC"
         ],
         "fao": [
           "71"
@@ -8262,12 +8066,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY28",
-          "AIHSTREATY7",
           "AIHSTREATY29",
           "AIHSTREATY9",
           "AIHSTREATY36",
-          "AIIDN100"
+          "AIIDN100",
+          "AIHSTREATY28",
+          "AIHSTREATY7"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -8340,11 +8144,11 @@
           "8492"
         ],
         "rfmo": [
-          "SEAFDEC",
-          "ACAP",
           "IWC",
+          "SEAFDEC",
+          "APFIC",
           "WCPFC",
-          "APFIC"
+          "ACAP"
         ],
         "fao": [
           "71"
@@ -8363,11 +8167,11 @@
         "dukePaa": [],
         "protectedseas": [
           "AIHSTREATY29",
+          "AIIDN100",
           "AIHSTREATY28",
-          "AIHSTREATY36",
-          "AIHSTREATY7",
           "AIHSTREATY9",
-          "AIIDN100"
+          "AIHSTREATY36",
+          "AIHSTREATY7"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -8440,11 +8244,11 @@
           "8492"
         ],
         "rfmo": [
-          "SEAFDEC",
+          "IWC",
           "ACAP",
-          "WCPFC",
           "APFIC",
-          "IWC"
+          "WCPFC",
+          "SEAFDEC"
         ],
         "fao": [
           "71"
@@ -8463,11 +8267,11 @@
         "dukePaa": [],
         "protectedseas": [
           "AIHSTREATY29",
+          "AIHSTREATY28",
+          "AIHSTREATY7",
           "AIIDN100",
           "AIHSTREATY9",
-          "AIHSTREATY7",
-          "AIHSTREATY36",
-          "AIHSTREATY28"
+          "AIHSTREATY36"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -8540,11 +8344,11 @@
           "8492"
         ],
         "rfmo": [
+          "ACAP",
+          "SEAFDEC",
           "APFIC",
           "IWC",
-          "ACAP",
-          "WCPFC",
-          "SEAFDEC"
+          "WCPFC"
         ],
         "fao": [
           "71"
@@ -8563,11 +8367,11 @@
         "dukePaa": [],
         "protectedseas": [
           "AIHSTREATY9",
-          "AIIDN100",
-          "AIHSTREATY28",
-          "AIHSTREATY29",
           "AIHSTREATY36",
-          "AIHSTREATY7"
+          "AIHSTREATY7",
+          "AIHSTREATY28",
+          "AIIDN100",
+          "AIHSTREATY29"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -8640,10 +8444,10 @@
           "8492"
         ],
         "rfmo": [
-          "APFIC",
           "SEAFDEC",
           "WCPFC",
           "ACAP",
+          "APFIC",
           "IWC"
         ],
         "fao": [
@@ -8662,12 +8466,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIIDN100",
-          "AIHSTREATY28",
-          "AIHSTREATY7",
           "AIHSTREATY9",
+          "AIIDN100",
           "AIHSTREATY29",
-          "AIHSTREATY36"
+          "AIHSTREATY36",
+          "AIHSTREATY28",
+          "AIHSTREATY7"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -8741,8 +8545,8 @@
         ],
         "rfmo": [
           "IWC",
-          "APFIC",
           "SEAFDEC",
+          "APFIC",
           "WCPFC",
           "ACAP"
         ],
@@ -8762,12 +8566,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
+          "AIHSTREATY7",
           "AIHSTREATY28",
           "AIHSTREATY9",
+          "AIHSTREATY29",
           "AIHSTREATY36",
-          "AIIDN100",
-          "AIHSTREATY7",
-          "AIHSTREATY29"
+          "AIIDN100"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -8841,10 +8645,10 @@
         ],
         "rfmo": [
           "WCPFC",
-          "SEAFDEC",
-          "IWC",
           "APFIC",
-          "ACAP"
+          "SEAFDEC",
+          "ACAP",
+          "IWC"
         ],
         "fao": [
           "71"
@@ -8863,11 +8667,11 @@
         "dukePaa": [],
         "protectedseas": [
           "AIHSTREATY7",
-          "AIIDN100",
           "AIHSTREATY9",
-          "AIHSTREATY28",
           "AIHSTREATY29",
-          "AIHSTREATY36"
+          "AIHSTREATY28",
+          "AIHSTREATY36",
+          "AIIDN100"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -8940,11 +8744,11 @@
           "8492"
         ],
         "rfmo": [
-          "IWC",
-          "WCPFC",
           "ACAP",
+          "IWC",
           "SEAFDEC",
-          "APFIC"
+          "APFIC",
+          "WCPFC"
         ],
         "fao": [
           "71"
@@ -8962,12 +8766,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIIDN100",
-          "AIHSTREATY7",
           "AIHSTREATY9",
-          "AIHSTREATY28",
+          "AIHSTREATY29",
+          "AIHSTREATY7",
           "AIHSTREATY36",
-          "AIHSTREATY29"
+          "AIHSTREATY28",
+          "AIIDN100"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -9040,11 +8844,11 @@
           "8492"
         ],
         "rfmo": [
-          "SEAFDEC",
-          "ACAP",
-          "WCPFC",
           "APFIC",
-          "IWC"
+          "IWC",
+          "ACAP",
+          "SEAFDEC",
+          "WCPFC"
         ],
         "fao": [
           "71"
@@ -9062,11 +8866,11 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY7",
           "AIHSTREATY28",
-          "AIIDN100",
-          "AIHSTREATY29",
           "AIHSTREATY9",
+          "AIHSTREATY7",
+          "AIHSTREATY29",
+          "AIIDN100",
           "AIHSTREATY36"
         ],
         "hsp": [],
@@ -9140,11 +8944,11 @@
           "8492"
         ],
         "rfmo": [
-          "SEAFDEC",
-          "WCPFC",
-          "IWC",
           "APFIC",
-          "ACAP"
+          "SEAFDEC",
+          "ACAP",
+          "IWC",
+          "WCPFC"
         ],
         "fao": [
           "71"
@@ -9162,11 +8966,11 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
+          "AIHSTREATY28",
           "AIHSTREATY9",
+          "AIIDN100",
           "AIHSTREATY36",
           "AIHSTREATY29",
-          "AIHSTREATY28",
-          "AIIDN100",
           "AIHSTREATY7"
         ],
         "hsp": [],
@@ -9240,11 +9044,11 @@
           "8492"
         ],
         "rfmo": [
-          "IWC",
           "WCPFC",
-          "ACAP",
+          "IWC",
+          "SEAFDEC",
           "APFIC",
-          "SEAFDEC"
+          "ACAP"
         ],
         "fao": [
           "71"
@@ -9262,11 +9066,11 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
+          "AIHSTREATY9",
+          "AIHSTREATY36",
           "AIHSTREATY28",
           "AIIDN100",
-          "AIHSTREATY36",
           "AIHSTREATY7",
-          "AIHSTREATY9",
           "AIHSTREATY29"
         ],
         "hsp": [],
@@ -9340,11 +9144,11 @@
           "8492"
         ],
         "rfmo": [
-          "APFIC",
+          "IWC",
+          "SEAFDEC",
           "ACAP",
           "WCPFC",
-          "IWC",
-          "SEAFDEC"
+          "APFIC"
         ],
         "fao": [
           "71"
@@ -9362,12 +9166,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY29",
-          "AIHSTREATY7",
-          "AIIDN100",
-          "AIHSTREATY9",
           "AIHSTREATY28",
-          "AIHSTREATY36"
+          "AIHSTREATY9",
+          "AIHSTREATY36",
+          "AIHSTREATY7",
+          "AIHSTREATY29",
+          "AIIDN100"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -9440,11 +9244,11 @@
           "8492"
         ],
         "rfmo": [
-          "APFIC",
+          "IWC",
           "ACAP",
           "WCPFC",
-          "IWC",
-          "SEAFDEC"
+          "SEAFDEC",
+          "APFIC"
         ],
         "fao": [
           "71"
@@ -9462,12 +9266,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY36",
-          "AIHSTREATY7",
           "AIHSTREATY29",
+          "AIHSTREATY28",
+          "AIHSTREATY36",
           "AIHSTREATY9",
-          "AIIDN100",
-          "AIHSTREATY28"
+          "AIHSTREATY7",
+          "AIIDN100"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -9541,10 +9345,10 @@
         ],
         "rfmo": [
           "APFIC",
+          "SEAFDEC",
           "WCPFC",
-          "IWC",
           "ACAP",
-          "SEAFDEC"
+          "IWC"
         ],
         "fao": [
           "71"
@@ -9563,11 +9367,11 @@
         "dukePaa": [],
         "protectedseas": [
           "AIHSTREATY29",
+          "AIHSTREATY7",
+          "AIHSTREATY9",
           "AIIDN100",
           "AIHSTREATY28",
-          "AIHSTREATY36",
-          "AIHSTREATY9",
-          "AIHSTREATY7"
+          "AIHSTREATY36"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -9641,10 +9445,10 @@
         ],
         "rfmo": [
           "ACAP",
-          "IWC",
-          "APFIC",
           "SEAFDEC",
-          "WCPFC"
+          "WCPFC",
+          "IWC",
+          "APFIC"
         ],
         "fao": [
           "71"
@@ -9662,11 +9466,11 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY9",
+          "AIHSTREATY7",
           "AIHSTREATY36",
+          "AIHSTREATY9",
           "AIIDN100",
           "AIHSTREATY28",
-          "AIHSTREATY7",
           "AIHSTREATY29"
         ],
         "hsp": [],
@@ -9741,10 +9545,10 @@
         ],
         "rfmo": [
           "SEAFDEC",
-          "IWC",
+          "APFIC",
           "ACAP",
-          "WCPFC",
-          "APFIC"
+          "IWC",
+          "WCPFC"
         ],
         "fao": [
           "71"
@@ -9762,9 +9566,9 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY9",
-          "AIHSTREATY36",
           "AIHSTREATY29",
+          "AIHSTREATY36",
+          "AIHSTREATY9",
           "AIHSTREATY7",
           "AIIDN100",
           "AIHSTREATY28"
@@ -9840,11 +9644,11 @@
           "8492"
         ],
         "rfmo": [
-          "ACAP",
           "APFIC",
           "SEAFDEC",
-          "IWC",
-          "WCPFC"
+          "ACAP",
+          "WCPFC",
+          "IWC"
         ],
         "fao": [
           "71"
@@ -9862,11 +9666,11 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY28",
-          "AIHSTREATY29",
           "AIHSTREATY7",
-          "AIHSTREATY9",
+          "AIHSTREATY28",
           "AIIDN100",
+          "AIHSTREATY9",
+          "AIHSTREATY29",
           "AIHSTREATY36"
         ],
         "hsp": [],
@@ -9918,6 +9722,206 @@
           ]
         },
         "medianDistanceKilometers": 0.476,
+        "medianSpeedKnots": 0.023,
+        "type": "fishing-fishing",
+        "potentialRisk": false,
+        "mainVesselPublicAuthorizationStatus": "pending_info",
+        "encounteredVesselPublicAuthorizationStatus": "pending_info"
+      }
+    },
+    {
+      "start": "2026-11-23T04:40:00.000Z",
+      "end": "2026-11-23T07:00:00.000Z",
+      "id": "2220951dea842af634b35ff48e8eb84c.1",
+      "type": "encounter",
+      "position": {
+        "lat": -7.1534,
+        "lon": 134.3441
+      },
+      "regions": {
+        "mpa": [],
+        "eez": [
+          "8492"
+        ],
+        "rfmo": [
+          "ACAP",
+          "WCPFC",
+          "IWC",
+          "APFIC",
+          "SEAFDEC"
+        ],
+        "fao": [
+          "71"
+        ],
+        "majorFao": [
+          "71"
+        ],
+        "eez12Nm": [
+          "8492"
+        ],
+        "highSeas": [],
+        "mpaNoTakePartial": [],
+        "mpaNoTake": [],
+        "ebsa": [],
+        "imma": [],
+        "dukePaa": [],
+        "protectedseas": [
+          "AIHSTREATY28",
+          "AIHSTREATY7",
+          "AIIDN100",
+          "AIHSTREATY29",
+          "AIHSTREATY9",
+          "AIHSTREATY36"
+        ],
+        "hsp": [],
+        "fraGfcmFao": []
+      },
+      "boundingBox": [
+        134.34412339772655,
+        -7.15340807778954,
+        134.34412339772655,
+        -7.15340807778954
+      ],
+      "distances": {
+        "startDistanceFromShoreKm": 14,
+        "endDistanceFromShoreKm": 14,
+        "startDistanceFromPortKm": 63.51512890625,
+        "endDistanceFromPortKm": 63.51512890625
+      },
+      "vessel": {
+        "id": "573b5f7ff-ff4d-2248-5ff0-4b2b0e45731d",
+        "name": "KM INTI NELAYAN 18",
+        "ssvid": "525700067",
+        "flag": "IDN",
+        "type": "fishing",
+        "publicAuthorizations": [
+          {
+            "hasPubliclyListedAuthorization": "pending",
+            "rfmo": "WCPFC"
+          }
+        ],
+        "nextPort": {
+          "id": null,
+          "flag": null,
+          "name": null,
+          "portVisitEventId": null
+        }
+      },
+      "encounter": {
+        "vessel": {
+          "id": "92665dacf-f6d6-d24b-2601-3490e453f4d7",
+          "flag": "IDN",
+          "name": "HASIL LAUT 70",
+          "type": "fishing",
+          "ssvid": "525101989",
+          "publicAuthorizations": [
+            {
+              "hasPubliclyListedAuthorization": "pending",
+              "rfmo": "WCPFC"
+            }
+          ]
+        },
+        "medianDistanceKilometers": 0.488,
+        "medianSpeedKnots": 0.023,
+        "type": "fishing-fishing",
+        "potentialRisk": false,
+        "mainVesselPublicAuthorizationStatus": "pending_info",
+        "encounteredVesselPublicAuthorizationStatus": "pending_info"
+      }
+    },
+    {
+      "start": "2026-11-23T04:40:00.000Z",
+      "end": "2026-11-23T07:00:00.000Z",
+      "id": "2220951dea842af634b35ff48e8eb84c.2",
+      "type": "encounter",
+      "position": {
+        "lat": -7.1534,
+        "lon": 134.3441
+      },
+      "regions": {
+        "mpa": [],
+        "eez": [
+          "8492"
+        ],
+        "rfmo": [
+          "APFIC",
+          "SEAFDEC",
+          "ACAP",
+          "IWC",
+          "WCPFC"
+        ],
+        "fao": [
+          "71"
+        ],
+        "majorFao": [
+          "71"
+        ],
+        "eez12Nm": [
+          "8492"
+        ],
+        "highSeas": [],
+        "mpaNoTakePartial": [],
+        "mpaNoTake": [],
+        "ebsa": [],
+        "imma": [],
+        "dukePaa": [],
+        "protectedseas": [
+          "AIHSTREATY7",
+          "AIHSTREATY28",
+          "AIHSTREATY9",
+          "AIHSTREATY36",
+          "AIHSTREATY29",
+          "AIIDN100"
+        ],
+        "hsp": [],
+        "fraGfcmFao": []
+      },
+      "boundingBox": [
+        134.34412339772655,
+        -7.15340807778954,
+        134.34412339772655,
+        -7.15340807778954
+      ],
+      "distances": {
+        "startDistanceFromShoreKm": 14,
+        "endDistanceFromShoreKm": 14,
+        "startDistanceFromPortKm": 63.51512890625,
+        "endDistanceFromPortKm": 63.51512890625
+      },
+      "vessel": {
+        "id": "92665dacf-f6d6-d24b-2601-3490e453f4d7",
+        "name": "HASIL LAUT 70",
+        "ssvid": "525101989",
+        "flag": "IDN",
+        "type": "fishing",
+        "publicAuthorizations": [
+          {
+            "hasPubliclyListedAuthorization": "pending",
+            "rfmo": "WCPFC"
+          }
+        ],
+        "nextPort": {
+          "id": null,
+          "flag": null,
+          "name": null,
+          "portVisitEventId": null
+        }
+      },
+      "encounter": {
+        "vessel": {
+          "id": "573b5f7ff-ff4d-2248-5ff0-4b2b0e45731d",
+          "flag": "IDN",
+          "name": "KM INTI NELAYAN 18",
+          "type": "fishing",
+          "ssvid": "525700067",
+          "publicAuthorizations": [
+            {
+              "hasPubliclyListedAuthorization": "pending",
+              "rfmo": "WCPFC"
+            }
+          ]
+        },
+        "medianDistanceKilometers": 0.488,
         "medianSpeedKnots": 0.023,
         "type": "fishing-fishing",
         "potentialRisk": false,

@@ -8,24 +8,24 @@
       "public-global-encounters-events:v5.0"
     ],
     "dateRange": {
-      "from": "2026-11-17",
-      "to": "2026-12-21"
+      "from": "2026-11-18",
+      "to": "2026-12-22"
     },
     "region": {
       "dataset": "public-eez-areas",
       "id": 8492
     }
   },
-  "total": 31926,
+  "total": 31339,
   "entries": [
     {
       "start": "2022-11-16T03:13:49.000Z",
-      "end": "2026-12-20T23:58:04.000Z",
-      "id": "ba9607fc1a89d3dcc17dbfaac7f581dd",
+      "end": "2026-12-21T23:36:12.000Z",
+      "id": "5d0a38fc0ebf12b06a29a15457813d3c",
       "type": "loitering",
       "position": {
-        "lat": 5.0234,
-        "lon": 105.951
+        "lat": 5.0226,
+        "lon": 105.9505
       },
       "regions": {
         "mpa": [],
@@ -33,10 +33,10 @@
           "8492"
         ],
         "rfmo": [
-          "SEAFDEC",
           "WCPFC",
           "IWC",
           "ACAP",
+          "SEAFDEC",
           "APFIC"
         ],
         "fao": [
@@ -53,12 +53,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY9",
-          "AIHSTREATY28",
-          "AIIDN100",
           "AIHSTREATY7",
+          "AIHSTREATY28",
           "AIHSTREATY36",
-          "AIHSTREATY29"
+          "AIHSTREATY29",
+          "AIIDN100",
+          "AIHSTREATY9"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -66,8 +66,8 @@
       "boundingBox": [
         105.95097000000001,
         5.023498333333333,
-        105.951045,
-        5.02328
+        105.95,
+        5.0216666666666665
       ],
       "distances": {
         "startDistanceFromShoreKm": 180,
@@ -89,16 +89,16 @@
         }
       },
       "loitering": {
-        "totalTimeHours": 35900.73750000003,
-        "totalDistanceKm": 1768.9355255488758,
-        "averageSpeedKnots": 0.026605268816403575,
-        "averageDistanceFromShoreKm": 179.9999999999998
+        "totalTimeHours": 35924.3730555555,
+        "totalDistanceKm": 1770.9104398349562,
+        "averageSpeedKnots": 0.026617448238300683,
+        "averageDistanceFromShoreKm": 180.00000000000026
       }
     },
     {
       "start": "2022-12-30T09:42:01.000Z",
-      "end": "2026-12-20T22:39:29.000Z",
-      "id": "1f1ae098619a1e555a5a96f9dd5c2896",
+      "end": "2026-12-21T23:48:29.000Z",
+      "id": "ae88f198f4eb70a04d8057f49618d8dc",
       "type": "loitering",
       "position": {
         "lat": -1.2617,
@@ -110,11 +110,11 @@
           "8492"
         ],
         "rfmo": [
+          "SEAFDEC",
           "ACAP",
           "IWC",
-          "SEAFDEC",
-          "WCPFC",
-          "APFIC"
+          "APFIC",
+          "WCPFC"
         ],
         "fao": [
           "71"
@@ -130,12 +130,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY9",
+          "AIHSTREATY28",
           "AIHSTREATY7",
           "AIHSTREATY36",
-          "AIHSTREATY28",
+          "AIIDN100",
           "AIHSTREATY29",
-          "AIIDN100"
+          "AIHSTREATY9"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -166,16 +166,16 @@
         }
       },
       "loitering": {
-        "totalTimeHours": 34836.95777777778,
-        "totalDistanceKm": 534.2517487244609,
-        "averageSpeedKnots": 0.008280656087194412,
-        "averageDistanceFromShoreKm": 46.99999999999995
+        "totalTimeHours": 34862.107777777754,
+        "totalDistanceKm": 534.5398994690546,
+        "averageSpeedKnots": 0.00827914529083166,
+        "averageDistanceFromShoreKm": 46.999999999999986
       }
     },
     {
       "start": "2024-05-04T06:00:06.000Z",
-      "end": "2026-12-20T23:14:49.000Z",
-      "id": "2d4879811e052640a0904401deeaa8e5",
+      "end": "2026-12-21T23:59:47.000Z",
+      "id": "b0093ec1762246a80a6c32bfdae0b021",
       "type": "loitering",
       "position": {
         "lat": 5.2202,
@@ -188,9 +188,9 @@
         ],
         "rfmo": [
           "IWC",
-          "WCPFC",
           "ACAP",
           "APFIC",
+          "WCPFC",
           "SEAFDEC"
         ],
         "fao": [
@@ -207,11 +207,11 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
+          "AIHSTREATY7",
           "AIIDN100",
           "AIHSTREATY36",
           "AIHSTREATY29",
           "AIHSTREATY28",
-          "AIHSTREATY7",
           "AIHSTREATY9"
         ],
         "hsp": [],
@@ -243,10 +243,10 @@
         }
       },
       "loitering": {
-        "totalTimeHours": 23057.245277777783,
-        "totalDistanceKm": 1221.2620664176281,
-        "averageSpeedKnots": 0.028599633374249665,
-        "averageDistanceFromShoreKm": 209.5613316985568
+        "totalTimeHours": 23081.994722222218,
+        "totalDistanceKm": 1221.2620664176316,
+        "averageSpeedKnots": 0.028568967695401556,
+        "averageDistanceFromShoreKm": 209.56072981610026
       }
     },
     {
@@ -265,10 +265,10 @@
         ],
         "rfmo": [
           "IWC",
-          "ACAP",
           "WCPFC",
           "APFIC",
-          "SEAFDEC"
+          "SEAFDEC",
+          "ACAP"
         ],
         "fao": [
           "71"
@@ -285,11 +285,11 @@
         "dukePaa": [],
         "protectedseas": [
           "AIHSTREATY36",
-          "AIHSTREATY29",
-          "AIHSTREATY9",
-          "AIIDN100",
           "AIHSTREATY28",
-          "AIHSTREATY7"
+          "AIIDN100",
+          "AIHSTREATY7",
+          "AIHSTREATY29",
+          "AIHSTREATY9"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -320,16 +320,16 @@
         }
       },
       "loitering": {
-        "totalTimeHours": 5039.9575,
-        "totalDistanceKm": 109.2466791004398,
-        "averageSpeedKnots": 0.011704163702814293,
-        "averageDistanceFromShoreKm": 82.99999999999997
+        "totalTimeHours": 5039.957499999999,
+        "totalDistanceKm": 109.24667910043986,
+        "averageSpeedKnots": 0.011704163702814303,
+        "averageDistanceFromShoreKm": 83
       }
     },
     {
       "start": "2026-07-07T19:28:40.000Z",
-      "end": "2026-12-20T23:34:36.000Z",
-      "id": "ba04ecf2fdc470aada3e8b948dfc0394",
+      "end": "2026-12-21T21:52:36.000Z",
+      "id": "95d180f2c7bc96cfc60d0efdf885b93d",
       "type": "loitering",
       "position": {
         "lat": 4.4112,
@@ -341,11 +341,11 @@
           "8492"
         ],
         "rfmo": [
-          "APFIC",
           "ACAP",
-          "IWC",
           "WCPFC",
-          "SEAFDEC"
+          "SEAFDEC",
+          "IWC",
+          "APFIC"
         ],
         "fao": [
           "71"
@@ -361,12 +361,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
+          "AIHSTREATY28",
           "AIHSTREATY29",
+          "AIHSTREATY36",
           "AIHSTREATY7",
           "AIIDN100",
-          "AIHSTREATY9",
-          "AIHSTREATY36",
-          "AIHSTREATY28"
+          "AIHSTREATY9"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -374,8 +374,8 @@
       "boundingBox": [
         106.64162,
         4.4112,
-        106.64157833333333,
-        4.411261666666666
+        106.64161666666666,
+        4.411251666666667
       ],
       "distances": {
         "startDistanceFromShoreKm": 114,
@@ -397,20 +397,20 @@
         }
       },
       "loitering": {
-        "totalTimeHours": 3988.098888888888,
-        "totalDistanceKm": 6.254550335462675,
-        "averageSpeedKnots": 0.0008468162651629376,
-        "averageDistanceFromShoreKm": 114.00000000000003
+        "totalTimeHours": 4010.398888888888,
+        "totalDistanceKm": 6.254550335462681,
+        "averageSpeedKnots": 0.0008421075059506183,
+        "averageDistanceFromShoreKm": 114.00000000000004
       }
     },
     {
       "start": "2026-08-03T22:01:59.000Z",
-      "end": "2026-12-20T23:53:00.000Z",
-      "id": "0f6f7e14c2f4655b79ca373bc8796cdf",
+      "end": "2026-12-21T23:59:00.000Z",
+      "id": "21eac10ac9bd4c33996fae76f3a33062",
       "type": "loitering",
       "position": {
-        "lat": -5.1192,
-        "lon": 106.2925
+        "lat": -5.12,
+        "lon": 106.2926
       },
       "regions": {
         "mpa": [],
@@ -418,10 +418,10 @@
           "8492"
         ],
         "rfmo": [
-          "ACAP",
-          "IWC",
           "APFIC",
+          "ACAP",
           "WCPFC",
+          "IWC",
           "SEAFDEC"
         ],
         "fao": [
@@ -438,11 +438,11 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY28",
           "AIHSTREATY9",
-          "AIHSTREATY29",
-          "AIHSTREATY36",
           "AIHSTREATY7",
+          "AIHSTREATY29",
+          "AIHSTREATY28",
+          "AIHSTREATY36",
           "AIIDN100"
         ],
         "hsp": [],
@@ -451,14 +451,14 @@
       "boundingBox": [
         106.255,
         -5.058333333333334,
-        106.33,
-        -5.18
+        106.33029333333333,
+        -5.181686666666667
       ],
       "distances": {
         "startDistanceFromShoreKm": 41,
-        "endDistanceFromShoreKm": 43,
+        "endDistanceFromShoreKm": 42,
         "startDistanceFromPortKm": 15.1033759765625,
-        "endDistanceFromPortKm": 1.1119493408203125
+        "endDistanceFromPortKm": 2.223898681640625
       },
       "vessel": {
         "id": "e92cc6e19-906d-f29d-2e6d-74cd5339f285",
@@ -474,16 +474,16 @@
         }
       },
       "loitering": {
-        "totalTimeHours": 3337.8502777777776,
-        "totalDistanceKm": 386.03927738136565,
-        "averageSpeedKnots": 0.06244873702423063,
-        "averageDistanceFromShoreKm": 40.95833314826562
+        "totalTimeHours": 3361.9502777777775,
+        "totalDistanceKm": 387.81607413145673,
+        "averageSpeedKnots": 0.062286444002730354,
+        "averageDistanceFromShoreKm": 40.96695722548664
       }
     },
     {
       "start": "2026-08-29T08:02:20.000Z",
-      "end": "2026-12-20T22:43:50.000Z",
-      "id": "4e8e3f387a68bff45a33dd6935963c87",
+      "end": "2026-12-21T23:19:41.000Z",
+      "id": "de8b9ae59f5d380de52577ec1919bc44",
       "type": "loitering",
       "position": {
         "lat": -5.3304,
@@ -495,11 +495,11 @@
           "8492"
         ],
         "rfmo": [
-          "SEAFDEC",
-          "WCPFC",
           "IWC",
+          "WCPFC",
           "APFIC",
-          "ACAP"
+          "ACAP",
+          "SEAFDEC"
         ],
         "fao": [
           "71"
@@ -516,10 +516,10 @@
         "dukePaa": [],
         "protectedseas": [
           "AIIDN100",
-          "AIHSTREATY28",
-          "AIHSTREATY9",
           "AIHSTREATY7",
+          "AIHSTREATY9",
           "AIHSTREATY29",
+          "AIHSTREATY28",
           "AIHSTREATY36"
         ],
         "hsp": [],
@@ -528,8 +528,8 @@
       "boundingBox": [
         106.391895,
         -5.511783333333334,
-        106.22052333333333,
-        -5.148971666666666
+        106.22051666666667,
+        -5.14898
       ],
       "distances": {
         "startDistanceFromShoreKm": 17,
@@ -551,10 +551,10 @@
         }
       },
       "loitering": {
-        "totalTimeHours": 2726.6916666666675,
+        "totalTimeHours": 2751.2891666666665,
         "totalDistanceKm": 53.520334364167084,
-        "averageSpeedKnots": 0.0105984365656148,
-        "averageDistanceFromShoreKm": 40.400787751826186
+        "averageSpeedKnots": 0.010503682787429228,
+        "averageDistanceFromShoreKm": 40.406144921640646
       }
     },
     {
@@ -573,10 +573,10 @@
         ],
         "rfmo": [
           "SEAFDEC",
-          "APFIC",
-          "WCPFC",
           "ACAP",
-          "IWC"
+          "IWC",
+          "WCPFC",
+          "APFIC"
         ],
         "fao": [
           "71"
@@ -592,12 +592,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY28",
-          "AIIDN100",
-          "AIHSTREATY36",
-          "AIHSTREATY29",
+          "AIHSTREATY7",
           "AIHSTREATY9",
-          "AIHSTREATY7"
+          "AIHSTREATY28",
+          "AIHSTREATY29",
+          "AIIDN100",
+          "AIHSTREATY36"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -628,10 +628,10 @@
         }
       },
       "loitering": {
-        "totalTimeHours": 2288.691944444445,
-        "totalDistanceKm": 118.44991862316843,
+        "totalTimeHours": 2288.6919444444443,
+        "totalDistanceKm": 118.44991862316839,
         "averageSpeedKnots": 0.02794514988555249,
-        "averageDistanceFromShoreKm": 100.00035216045644
+        "averageDistanceFromShoreKm": 100.00035216045647
       }
     },
     {
@@ -649,10 +649,10 @@
           "8492"
         ],
         "rfmo": [
-          "ACAP",
-          "IWC",
-          "WCPFC",
           "SEAFDEC",
+          "WCPFC",
+          "IWC",
+          "ACAP",
           "APFIC"
         ],
         "fao": [
@@ -669,12 +669,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY36",
-          "AIIDN100",
-          "AIHSTREATY7",
           "AIHSTREATY28",
+          "AIIDN100",
+          "AIHSTREATY29",
           "AIHSTREATY9",
-          "AIHSTREATY29"
+          "AIHSTREATY36",
+          "AIHSTREATY7"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -705,8 +705,8 @@
         }
       },
       "loitering": {
-        "totalTimeHours": 1799.0088888888888,
-        "totalDistanceKm": 145.8920064367489,
+        "totalTimeHours": 1799.008888888889,
+        "totalDistanceKm": 145.89200643674891,
         "averageSpeedKnots": 0.04378821134896246,
         "averageDistanceFromShoreKm": 83.44790731250063
       }
@@ -726,11 +726,11 @@
           "8492"
         ],
         "rfmo": [
-          "APFIC",
-          "WCPFC",
-          "SEAFDEC",
+          "ACAP",
           "IWC",
-          "ACAP"
+          "SEAFDEC",
+          "WCPFC",
+          "APFIC"
         ],
         "fao": [
           "71"
@@ -746,12 +746,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY29",
-          "AIIDN100",
           "AIHSTREATY9",
-          "AIHSTREATY7",
           "AIHSTREATY36",
-          "AIHSTREATY28"
+          "AIHSTREATY29",
+          "AIHSTREATY28",
+          "AIHSTREATY7",
+          "AIIDN100"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -782,20 +782,20 @@
         }
       },
       "loitering": {
-        "totalTimeHours": 1583.996388888889,
+        "totalTimeHours": 1583.9963888888888,
         "totalDistanceKm": 153.43330543466442,
-        "averageSpeedKnots": 0.0523027436977058,
-        "averageDistanceFromShoreKm": 166.81233028434508
+        "averageSpeedKnots": 0.05230274369770581,
+        "averageDistanceFromShoreKm": 166.8123302843451
       }
     },
     {
       "start": "2026-09-24T08:59:23.000Z",
-      "end": "2026-12-20T23:59:30.000Z",
-      "id": "0f8436a677c338831da783d09fa4aed3",
+      "end": "2026-12-21T23:59:05.000Z",
+      "id": "e91c0c1ef5fdf46656c213eee00446d3",
       "type": "loitering",
       "position": {
-        "lat": 0.3998,
-        "lon": 105.405
+        "lat": 0.4019,
+        "lon": 105.4051
       },
       "regions": {
         "mpa": [],
@@ -803,11 +803,11 @@
           "8492"
         ],
         "rfmo": [
+          "SEAFDEC",
+          "WCPFC",
           "ACAP",
           "IWC",
-          "SEAFDEC",
-          "APFIC",
-          "WCPFC"
+          "APFIC"
         ],
         "fao": [
           "71"
@@ -823,12 +823,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY29",
-          "AIHSTREATY7",
-          "AIHSTREATY28",
-          "AIIDN100",
           "AIHSTREATY9",
-          "AIHSTREATY36"
+          "AIHSTREATY36",
+          "AIHSTREATY7",
+          "AIHSTREATY29",
+          "AIIDN100",
+          "AIHSTREATY28"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -836,14 +836,14 @@
       "boundingBox": [
         105.40678166666666,
         0.400695,
-        105.40320666666666,
-        0.39891666666666664
+        105.40346,
+        0.40303333333333335
       ],
       "distances": {
         "startDistanceFromShoreKm": 77,
-        "endDistanceFromShoreKm": 78,
+        "endDistanceFromShoreKm": 77,
         "startDistanceFromPortKm": 144.652296875,
-        "endDistanceFromPortKm": 145.51734375
+        "endDistanceFromPortKm": 144.652296875
       },
       "vessel": {
         "id": "7bb409c40-00fa-0bb3-7763-4a43a44f8303",
@@ -859,10 +859,10 @@
         }
       },
       "loitering": {
-        "totalTimeHours": 2103.0019444444447,
-        "totalDistanceKm": 596.7497310804695,
-        "averageSpeedKnots": 0.15321863021025137,
-        "averageDistanceFromShoreKm": 77.47727122022543
+        "totalTimeHours": 2126.9950000000003,
+        "totalDistanceKm": 603.0589456112555,
+        "averageSpeedKnots": 0.15309193513272598,
+        "averageDistanceFromShoreKm": 77.47738018478918
       }
     },
     {
@@ -881,10 +881,10 @@
         ],
         "rfmo": [
           "SEAFDEC",
-          "IWC",
-          "WCPFC",
           "ACAP",
-          "APFIC"
+          "IWC",
+          "APFIC",
+          "WCPFC"
         ],
         "fao": [
           "71"
@@ -900,11 +900,11 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
+          "AIHSTREATY36",
+          "AIHSTREATY9",
+          "AIIDN100",
           "AIHSTREATY7",
           "AIHSTREATY28",
-          "AIIDN100",
-          "AIHSTREATY9",
-          "AIHSTREATY36",
           "AIHSTREATY29"
         ],
         "hsp": [],
@@ -936,10 +936,10 @@
         }
       },
       "loitering": {
-        "totalTimeHours": 1781.5297222222218,
-        "totalDistanceKm": 5.394064440025999,
+        "totalTimeHours": 1781.5297222222223,
+        "totalDistanceKm": 5.394064440026,
         "averageSpeedKnots": 0.001634865675458724,
-        "averageDistanceFromShoreKm": 46.993657173069415
+        "averageDistanceFromShoreKm": 46.9936571730694
       }
     },
     {
@@ -957,11 +957,11 @@
           "8492"
         ],
         "rfmo": [
-          "SEAFDEC",
+          "WCPFC",
           "APFIC",
           "ACAP",
           "IWC",
-          "WCPFC"
+          "SEAFDEC"
         ],
         "fao": [
           "71"
@@ -977,12 +977,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY36",
           "AIHSTREATY28",
+          "AIHSTREATY36",
+          "AIIDN100",
           "AIHSTREATY29",
-          "AIHSTREATY9",
           "AIHSTREATY7",
-          "AIIDN100"
+          "AIHSTREATY9"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -1013,10 +1013,10 @@
         }
       },
       "loitering": {
-        "totalTimeHours": 1400.829444444445,
-        "totalDistanceKm": 159.52412285182575,
-        "averageSpeedKnots": 0.061489381016909386,
-        "averageDistanceFromShoreKm": 104.01104075854057
+        "totalTimeHours": 1400.8294444444448,
+        "totalDistanceKm": 159.5241228518258,
+        "averageSpeedKnots": 0.061489381016909414,
+        "averageDistanceFromShoreKm": 104.01104075854062
       }
     },
     {
@@ -1034,11 +1034,11 @@
           "8492"
         ],
         "rfmo": [
-          "APFIC",
+          "ACAP",
+          "WCPFC",
           "IWC",
           "SEAFDEC",
-          "WCPFC",
-          "ACAP"
+          "APFIC"
         ],
         "fao": [
           "71"
@@ -1054,12 +1054,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY28",
-          "AIIDN100",
-          "AIHSTREATY29",
+          "AIHSTREATY9",
           "AIHSTREATY36",
+          "AIHSTREATY28",
           "AIHSTREATY7",
-          "AIHSTREATY9"
+          "AIIDN100",
+          "AIHSTREATY29"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -1091,9 +1091,9 @@
       },
       "loitering": {
         "totalTimeHours": 904.7108333333333,
-        "totalDistanceKm": 88.03107231704917,
-        "averageSpeedKnots": 0.05253941332609241,
-        "averageDistanceFromShoreKm": 81.01942856435204
+        "totalDistanceKm": 88.03107231704915,
+        "averageSpeedKnots": 0.0525394133260924,
+        "averageDistanceFromShoreKm": 81.01942856435203
       }
     },
     {
@@ -1111,10 +1111,10 @@
           "8492"
         ],
         "rfmo": [
-          "APFIC",
-          "IWC",
           "WCPFC",
           "ACAP",
+          "APFIC",
+          "IWC",
           "SEAFDEC"
         ],
         "fao": [
@@ -1132,10 +1132,10 @@
         "dukePaa": [],
         "protectedseas": [
           "AIHSTREATY28",
-          "AIHSTREATY9",
-          "AIHSTREATY7",
           "AIHSTREATY36",
+          "AIHSTREATY7",
           "AIIDN100",
+          "AIHSTREATY9",
           "AIHSTREATY29"
         ],
         "hsp": [],
@@ -1167,10 +1167,10 @@
         }
       },
       "loitering": {
-        "totalTimeHours": 1615.0233333333333,
-        "totalDistanceKm": 127.34616925014416,
-        "averageSpeedKnots": 0.04257612200482515,
-        "averageDistanceFromShoreKm": 66.39838908120517
+        "totalTimeHours": 1615.0233333333335,
+        "totalDistanceKm": 127.34616925014413,
+        "averageSpeedKnots": 0.042576122004825134,
+        "averageDistanceFromShoreKm": 66.39838908120515
       }
     },
     {
@@ -1188,11 +1188,11 @@
           "8492"
         ],
         "rfmo": [
+          "ACAP",
           "IWC",
-          "WCPFC",
-          "APFIC",
           "SEAFDEC",
-          "ACAP"
+          "APFIC",
+          "WCPFC"
         ],
         "fao": [
           "71"
@@ -1208,12 +1208,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY28",
           "AIIDN100",
-          "AIHSTREATY9",
-          "AIHSTREATY7",
+          "AIHSTREATY28",
           "AIHSTREATY36",
-          "AIHSTREATY29"
+          "AIHSTREATY29",
+          "AIHSTREATY7",
+          "AIHSTREATY9"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -1244,10 +1244,10 @@
         }
       },
       "loitering": {
-        "totalTimeHours": 1126.055,
+        "totalTimeHours": 1126.0549999999998,
         "totalDistanceKm": 108.73163973265544,
-        "averageSpeedKnots": 0.052138118142136904,
-        "averageDistanceFromShoreKm": 70.61315905745164
+        "averageSpeedKnots": 0.05213811814213691,
+        "averageDistanceFromShoreKm": 70.61315905745165
       }
     },
     {
@@ -1265,11 +1265,11 @@
           "8492"
         ],
         "rfmo": [
-          "ACAP",
-          "APFIC",
-          "WCPFC",
           "SEAFDEC",
-          "IWC"
+          "WCPFC",
+          "IWC",
+          "ACAP",
+          "APFIC"
         ],
         "fao": [
           "71"
@@ -1285,12 +1285,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
+          "AIHSTREATY29",
+          "AIHSTREATY28",
           "AIIDN100",
           "AIHSTREATY9",
           "AIHSTREATY7",
-          "AIHSTREATY36",
-          "AIHSTREATY28",
-          "AIHSTREATY29"
+          "AIHSTREATY36"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -1321,10 +1321,10 @@
         }
       },
       "loitering": {
-        "totalTimeHours": 930.9969444444445,
+        "totalTimeHours": 930.9969444444447,
         "totalDistanceKm": 76.89853539354877,
-        "averageSpeedKnots": 0.04459938092095978,
-        "averageDistanceFromShoreKm": 81
+        "averageSpeedKnots": 0.044599380920959775,
+        "averageDistanceFromShoreKm": 80.99999999999999
       }
     },
     {
@@ -1342,11 +1342,11 @@
           "8492"
         ],
         "rfmo": [
-          "ACAP",
           "APFIC",
-          "WCPFC",
           "IWC",
-          "SEAFDEC"
+          "ACAP",
+          "SEAFDEC",
+          "WCPFC"
         ],
         "fao": [
           "71"
@@ -1362,11 +1362,11 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
+          "AIHSTREATY36",
+          "AIHSTREATY9",
           "AIHSTREATY29",
           "AIHSTREATY7",
           "AIIDN100",
-          "AIHSTREATY36",
-          "AIHSTREATY9",
           "AIHSTREATY28"
         ],
         "hsp": [],
@@ -1398,10 +1398,10 @@
         }
       },
       "loitering": {
-        "totalTimeHours": 1131.9861111111113,
-        "totalDistanceKm": 115.77149987155836,
-        "averageSpeedKnots": 0.055222946985243944,
-        "averageDistanceFromShoreKm": 162.42695471707395
+        "totalTimeHours": 1131.986111111111,
+        "totalDistanceKm": 115.77149987155838,
+        "averageSpeedKnots": 0.05522294698524396,
+        "averageDistanceFromShoreKm": 162.42695471707398
       }
     },
     {
@@ -1420,9 +1420,9 @@
         ],
         "rfmo": [
           "ACAP",
-          "APFIC",
-          "IWC",
           "WCPFC",
+          "IWC",
+          "APFIC",
           "SEAFDEC"
         ],
         "fao": [
@@ -1439,12 +1439,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
+          "AIHSTREATY29",
           "AIIDN100",
           "AIHSTREATY28",
           "AIHSTREATY9",
-          "AIHSTREATY29",
-          "AIHSTREATY7",
-          "AIHSTREATY36"
+          "AIHSTREATY36",
+          "AIHSTREATY7"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -1476,19 +1476,19 @@
       },
       "loitering": {
         "totalTimeHours": 1004.8991666666667,
-        "totalDistanceKm": 81.72855232409339,
-        "averageSpeedKnots": 0.04391474222270855,
-        "averageDistanceFromShoreKm": 77.00073989271604
+        "totalDistanceKm": 81.72855232409337,
+        "averageSpeedKnots": 0.043914742222708546,
+        "averageDistanceFromShoreKm": 77.00073989271603
       }
     },
     {
       "start": "2026-10-23T10:54:04.000Z",
-      "end": "2026-12-20T23:59:23.000Z",
-      "id": "70edb5478ebe3cd340e1d58403afa979",
+      "end": "2026-12-21T23:54:19.000Z",
+      "id": "6398440df6231ecde4411381d1b7c22d",
       "type": "loitering",
       "position": {
-        "lat": 3.1241,
-        "lon": 104.8494
+        "lat": 3.124,
+        "lon": 104.8495
       },
       "regions": {
         "mpa": [],
@@ -1496,11 +1496,11 @@
           "8492"
         ],
         "rfmo": [
-          "ACAP",
-          "SEAFDEC",
-          "APFIC",
           "IWC",
-          "WCPFC"
+          "APFIC",
+          "WCPFC",
+          "SEAFDEC",
+          "ACAP"
         ],
         "fao": [
           "71"
@@ -1517,10 +1517,10 @@
         "dukePaa": [],
         "protectedseas": [
           "AIHSTREATY9",
-          "AIHSTREATY29",
           "AIIDN100",
-          "AIHSTREATY7",
           "AIHSTREATY36",
+          "AIHSTREATY29",
+          "AIHSTREATY7",
           "AIHSTREATY28"
         ],
         "hsp": [],
@@ -1529,8 +1529,8 @@
       "boundingBox": [
         104.83692666666667,
         3.120075,
-        104.86190833333333,
-        3.1280966666666665
+        104.86202333333334,
+        3.1279933333333334
       ],
       "distances": {
         "startDistanceFromShoreKm": 77,
@@ -1552,20 +1552,20 @@
         }
       },
       "loitering": {
-        "totalTimeHours": 1405.0886111111113,
-        "totalDistanceKm": 117.11298174066052,
-        "averageSpeedKnots": 0.045004956102982045,
-        "averageDistanceFromShoreKm": 78.99986685040015
+        "totalTimeHours": 1429.0041666666668,
+        "totalDistanceKm": 120.4399235385223,
+        "averageSpeedKnots": 0.04550886389226454,
+        "averageDistanceFromShoreKm": 78.9998690787678
       }
     },
     {
       "start": "2026-10-23T11:18:56.000Z",
-      "end": "2026-12-20T22:19:16.000Z",
-      "id": "1245a7abe15f20b5ebaffdce84b13bc4",
+      "end": "2026-12-21T23:59:20.000Z",
+      "id": "6e3df9e21ad689df3344f2d563293bba",
       "type": "loitering",
       "position": {
-        "lat": 3.1058,
-        "lon": 104.8658
+        "lat": 3.1064,
+        "lon": 104.8669
       },
       "regions": {
         "mpa": [],
@@ -1574,10 +1574,10 @@
         ],
         "rfmo": [
           "WCPFC",
-          "APFIC",
-          "IWC",
           "ACAP",
-          "SEAFDEC"
+          "SEAFDEC",
+          "IWC",
+          "APFIC"
         ],
         "fao": [
           "71"
@@ -1593,11 +1593,11 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY29",
-          "AIHSTREATY9",
-          "AIHSTREATY36",
-          "AIHSTREATY7",
           "AIHSTREATY28",
+          "AIHSTREATY7",
+          "AIHSTREATY9",
+          "AIHSTREATY29",
+          "AIHSTREATY36",
           "AIIDN100"
         ],
         "hsp": [],
@@ -1606,8 +1606,8 @@
       "boundingBox": [
         104.86666666666666,
         3.1066666666666665,
-        104.865,
-        3.105
+        104.8671,
+        3.1060333333333334
       ],
       "distances": {
         "startDistanceFromShoreKm": 78,
@@ -1629,10 +1629,10 @@
         }
       },
       "loitering": {
-        "totalTimeHours": 1403.0055555555557,
-        "totalDistanceKm": 124.62184291840546,
-        "averageSpeedKnots": 0.04796161474666304,
-        "averageDistanceFromShoreKm": 77.99587299183554
+        "totalTimeHours": 1428.6733333333334,
+        "totalDistanceKm": 127.68920146561649,
+        "averageSpeedKnots": 0.04825921465078662,
+        "averageDistanceFromShoreKm": 77.99594713833635
       }
     },
     {
@@ -1650,10 +1650,10 @@
           "8492"
         ],
         "rfmo": [
-          "IWC",
           "ACAP",
-          "APFIC",
+          "IWC",
           "WCPFC",
+          "APFIC",
           "SEAFDEC"
         ],
         "fao": [
@@ -1670,12 +1670,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY36",
-          "AIIDN100",
-          "AIHSTREATY9",
           "AIHSTREATY29",
+          "AIIDN100",
+          "AIHSTREATY28",
           "AIHSTREATY7",
-          "AIHSTREATY28"
+          "AIHSTREATY36",
+          "AIHSTREATY9"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -1709,17 +1709,17 @@
         "totalTimeHours": 969.7255555555556,
         "totalDistanceKm": 101.30278193433601,
         "averageSpeedKnots": 0.05640681118597433,
-        "averageDistanceFromShoreKm": 184.88352608958857
+        "averageDistanceFromShoreKm": 184.8835260895886
       }
     },
     {
       "start": "2026-10-24T02:59:26.000Z",
-      "end": "2026-12-20T23:57:24.000Z",
-      "id": "955a66eea963efb9383a2121ad768b03",
+      "end": "2026-12-21T23:59:20.000Z",
+      "id": "4abe383f8a55f35055ab84f18c1a7236",
       "type": "loitering",
       "position": {
         "lat": 3.0595,
-        "lon": 104.8622
+        "lon": 104.8626
       },
       "regions": {
         "mpa": [],
@@ -1727,11 +1727,11 @@
           "8492"
         ],
         "rfmo": [
-          "APFIC",
+          "WCPFC",
           "IWC",
           "SEAFDEC",
-          "ACAP",
-          "WCPFC"
+          "APFIC",
+          "ACAP"
         ],
         "fao": [
           "71"
@@ -1747,12 +1747,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY36",
-          "AIHSTREATY29",
           "AIIDN100",
-          "AIHSTREATY9",
           "AIHSTREATY28",
-          "AIHSTREATY7"
+          "AIHSTREATY7",
+          "AIHSTREATY36",
+          "AIHSTREATY9",
+          "AIHSTREATY29"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -1760,8 +1760,8 @@
       "boundingBox": [
         104.87403333333333,
         3.0583533333333333,
-        104.85040333333333,
-        3.060715
+        104.851145,
+        3.06065
       ],
       "distances": {
         "startDistanceFromShoreKm": 74,
@@ -1783,16 +1783,16 @@
         }
       },
       "loitering": {
-        "totalTimeHours": 1388.9661111111113,
-        "totalDistanceKm": 119.51593990789038,
-        "averageSpeedKnots": 0.04646149705052698,
-        "averageDistanceFromShoreKm": 73.81350599725681
+        "totalTimeHours": 1412.9983333333332,
+        "totalDistanceKm": 123.363243654544,
+        "averageSpeedKnots": 0.04714147294887384,
+        "averageDistanceFromShoreKm": 73.81218660608907
       }
     },
     {
       "start": "2026-10-26T03:59:35.000Z",
-      "end": "2026-12-20T23:59:00.000Z",
-      "id": "0dafa2824c2f553fc0edcd32160c4edf",
+      "end": "2026-12-21T23:59:20.000Z",
+      "id": "b10d78bf9b520f07565f21a75eabb48d",
       "type": "loitering",
       "position": {
         "lat": 3.6164,
@@ -1806,8 +1806,8 @@
         "rfmo": [
           "WCPFC",
           "SEAFDEC",
-          "IWC",
           "ACAP",
+          "IWC",
           "APFIC"
         ],
         "fao": [
@@ -1825,11 +1825,11 @@
         "dukePaa": [],
         "protectedseas": [
           "AIHSTREATY7",
-          "AIHSTREATY36",
-          "AIHSTREATY28",
-          "AIIDN100",
           "AIHSTREATY9",
-          "AIHSTREATY29"
+          "AIIDN100",
+          "AIHSTREATY28",
+          "AIHSTREATY29",
+          "AIHSTREATY36"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -1860,10 +1860,10 @@
         }
       },
       "loitering": {
-        "totalTimeHours": 1339.9902777777781,
-        "totalDistanceKm": 4.295710499428365,
-        "averageSpeedKnots": 0.0017309812976323636,
-        "averageDistanceFromShoreKm": 90.99997267046832
+        "totalTimeHours": 1363.9958333333332,
+        "totalDistanceKm": 4.392758708518595,
+        "averageSpeedKnots": 0.0017389348945498929,
+        "averageDistanceFromShoreKm": 90.99997315145266
       }
     },
     {
@@ -1881,11 +1881,11 @@
           "8492"
         ],
         "rfmo": [
-          "WCPFC",
           "SEAFDEC",
+          "WCPFC",
           "APFIC",
-          "ACAP",
-          "IWC"
+          "IWC",
+          "ACAP"
         ],
         "fao": [
           "71"
@@ -1901,12 +1901,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
+          "AIHSTREATY9",
           "AIHSTREATY29",
           "AIHSTREATY28",
-          "AIIDN100",
+          "AIHSTREATY7",
           "AIHSTREATY36",
-          "AIHSTREATY9",
-          "AIHSTREATY7"
+          "AIIDN100"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -1937,10 +1937,10 @@
         }
       },
       "loitering": {
-        "totalTimeHours": 669.0197222222223,
-        "totalDistanceKm": 56.82390458413558,
+        "totalTimeHours": 669.0197222222222,
+        "totalDistanceKm": 56.823904584135576,
         "averageSpeedKnots": 0.045861807746425995,
-        "averageDistanceFromShoreKm": 69.96018279486171
+        "averageDistanceFromShoreKm": 69.96018279486172
       }
     },
     {
@@ -1958,11 +1958,11 @@
           "8492"
         ],
         "rfmo": [
-          "SEAFDEC",
+          "IWC",
           "ACAP",
-          "WCPFC",
+          "SEAFDEC",
           "APFIC",
-          "IWC"
+          "WCPFC"
         ],
         "fao": [
           "71"
@@ -1979,11 +1979,11 @@
         "dukePaa": [],
         "protectedseas": [
           "AIHSTREATY7",
-          "AIHSTREATY28",
           "AIHSTREATY9",
+          "AIHSTREATY36",
           "AIIDN100",
           "AIHSTREATY29",
-          "AIHSTREATY36"
+          "AIHSTREATY28"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -2017,17 +2017,17 @@
         "totalTimeHours": 631.1258333333333,
         "totalDistanceKm": 41.49686029541083,
         "averageSpeedKnots": 0.035502447935330535,
-        "averageDistanceFromShoreKm": 73.0274414831755
+        "averageDistanceFromShoreKm": 73.02744148317547
       }
     },
     {
       "start": "2026-10-30T04:59:32.000Z",
-      "end": "2026-12-20T23:58:31.000Z",
-      "id": "39a37eedcf3e053d4b3ab73667a6598b",
+      "end": "2026-12-21T23:56:11.000Z",
+      "id": "b6aea19c7b683d879048d2714af9965a",
       "type": "loitering",
       "position": {
-        "lat": 5.2195,
-        "lon": 106.3977
+        "lat": 5.2197,
+        "lon": 106.3974
       },
       "regions": {
         "mpa": [],
@@ -2035,11 +2035,11 @@
           "8492"
         ],
         "rfmo": [
-          "APFIC",
           "ACAP",
-          "IWC",
           "SEAFDEC",
-          "WCPFC"
+          "WCPFC",
+          "IWC",
+          "APFIC"
         ],
         "fao": [
           "71"
@@ -2055,11 +2055,11 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
+          "AIHSTREATY9",
+          "AIIDN100",
           "AIHSTREATY29",
           "AIHSTREATY28",
           "AIHSTREATY36",
-          "AIIDN100",
-          "AIHSTREATY9",
           "AIHSTREATY7"
         ],
         "hsp": [],
@@ -2068,8 +2068,8 @@
       "boundingBox": [
         106.40219833333333,
         5.212861666666667,
-        106.39329166666667,
-        5.226086666666666
+        106.39269166666666,
+        5.2265733333333335
       ],
       "distances": {
         "startDistanceFromShoreKm": 165,
@@ -2091,19 +2091,19 @@
         }
       },
       "loitering": {
-        "totalTimeHours": 1242.9830555555554,
-        "totalDistanceKm": 108.08399616404604,
-        "averageSpeedKnots": 0.04695211959053978,
-        "averageDistanceFromShoreKm": 166.99971209177863
+        "totalTimeHours": 1266.9441666666667,
+        "totalDistanceKm": 111.61196168104918,
+        "averageSpeedKnots": 0.0475677142231777,
+        "averageDistanceFromShoreKm": 166.99971753684963
       }
     },
     {
       "start": "2026-10-30T19:59:54.000Z",
-      "end": "2026-12-20T23:47:24.000Z",
-      "id": "41d1508e9fb1fd3bf22a5fb9145873b7",
+      "end": "2026-12-21T23:08:23.000Z",
+      "id": "e421131ddd3e4e5249720fa0274cb7fe",
       "type": "loitering",
       "position": {
-        "lat": -5.1119,
+        "lat": -5.1128,
         "lon": 106.5132
       },
       "regions": {
@@ -2112,10 +2112,10 @@
           "8492"
         ],
         "rfmo": [
-          "IWC",
           "ACAP",
-          "APFIC",
           "SEAFDEC",
+          "APFIC",
+          "IWC",
           "WCPFC"
         ],
         "fao": [
@@ -2132,12 +2132,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY7",
-          "AIHSTREATY29",
+          "AIHSTREATY9",
           "AIHSTREATY36",
-          "AIHSTREATY28",
           "AIIDN100",
-          "AIHSTREATY9"
+          "AIHSTREATY28",
+          "AIHSTREATY29",
+          "AIHSTREATY7"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -2146,7 +2146,7 @@
         106.41645666666666,
         -5.517198333333333,
         106.61,
-        -4.706666666666667
+        -4.708333333333333
       ],
       "distances": {
         "startDistanceFromShoreKm": 14,
@@ -2168,10 +2168,10 @@
         }
       },
       "loitering": {
-        "totalTimeHours": 1227.7916666666665,
-        "totalDistanceKm": 197.1887425782363,
-        "averageSpeedKnots": 0.08671943784165176,
-        "averageDistanceFromShoreKm": 54.49480615854593
+        "totalTimeHours": 1251.1413888888887,
+        "totalDistanceKm": 198.4556333437753,
+        "averageSpeedKnots": 0.08564776959640846,
+        "averageDistanceFromShoreKm": 54.933477400542685
       }
     },
     {
@@ -2189,11 +2189,11 @@
           "8492"
         ],
         "rfmo": [
-          "ACAP",
           "IWC",
+          "SEAFDEC",
+          "ACAP",
           "APFIC",
-          "WCPFC",
-          "SEAFDEC"
+          "WCPFC"
         ],
         "fao": [
           "71"
@@ -2209,9 +2209,9 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
+          "AIHSTREATY36",
           "AIHSTREATY29",
           "AIIDN100",
-          "AIHSTREATY36",
           "AIHSTREATY9",
           "AIHSTREATY7",
           "AIHSTREATY28"
@@ -2245,9 +2245,9 @@
         }
       },
       "loitering": {
-        "totalTimeHours": 467.98777777777775,
+        "totalTimeHours": 467.9877777777777,
         "totalDistanceKm": 32.302945111533234,
-        "averageSpeedKnots": 0.03727062075734708,
+        "averageSpeedKnots": 0.037270620757347085,
         "averageDistanceFromShoreKm": 81.88365157863966
       }
     },
@@ -2266,11 +2266,11 @@
           "8492"
         ],
         "rfmo": [
-          "IWC",
-          "APFIC",
-          "SEAFDEC",
           "WCPFC",
-          "ACAP"
+          "IWC",
+          "ACAP",
+          "SEAFDEC",
+          "APFIC"
         ],
         "fao": [
           "71"
@@ -2286,12 +2286,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY29",
-          "AIHSTREATY7",
-          "AIHSTREATY28",
-          "AIHSTREATY36",
+          "AIHSTREATY9",
           "AIIDN100",
-          "AIHSTREATY9"
+          "AIHSTREATY7",
+          "AIHSTREATY36",
+          "AIHSTREATY29",
+          "AIHSTREATY28"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -2322,9 +2322,9 @@
         }
       },
       "loitering": {
-        "totalTimeHours": 436.7530555555556,
+        "totalTimeHours": 436.75305555555553,
         "totalDistanceKm": 188.190917488465,
-        "averageSpeedKnots": 0.23266000078056884,
+        "averageSpeedKnots": 0.23266000078056887,
         "averageDistanceFromShoreKm": 78.14745989806259
       }
     },
@@ -2343,11 +2343,11 @@
           "8492"
         ],
         "rfmo": [
-          "SEAFDEC",
           "WCPFC",
           "IWC",
           "ACAP",
-          "APFIC"
+          "APFIC",
+          "SEAFDEC"
         ],
         "fao": [
           "71"
@@ -2363,12 +2363,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY28",
-          "AIHSTREATY29",
-          "AIHSTREATY9",
           "AIHSTREATY36",
+          "AIHSTREATY9",
+          "AIIDN100",
+          "AIHSTREATY28",
           "AIHSTREATY7",
-          "AIIDN100"
+          "AIHSTREATY29"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -2399,16 +2399,16 @@
         }
       },
       "loitering": {
-        "totalTimeHours": 843.0455555555554,
-        "totalDistanceKm": 41.095091572216575,
-        "averageSpeedKnots": 0.026320729807337257,
-        "averageDistanceFromShoreKm": 75.61563043538757
+        "totalTimeHours": 843.0455555555556,
+        "totalDistanceKm": 41.09509157221656,
+        "averageSpeedKnots": 0.026320729807337247,
+        "averageDistanceFromShoreKm": 75.61563043538759
       }
     },
     {
       "start": "2026-11-04T08:59:27.000Z",
-      "end": "2026-12-20T23:53:18.000Z",
-      "id": "1d1f8b4d0ec87357055fb9792fca59e3",
+      "end": "2026-12-21T23:59:20.000Z",
+      "id": "b8c703c5f4141ecf8f96c2ae99478d1f",
       "type": "loitering",
       "position": {
         "lat": 3.2378,
@@ -2420,11 +2420,11 @@
           "8492"
         ],
         "rfmo": [
-          "APFIC",
-          "ACAP",
           "SEAFDEC",
+          "APFIC",
+          "WCPFC",
           "IWC",
-          "WCPFC"
+          "ACAP"
         ],
         "fao": [
           "71"
@@ -2440,11 +2440,11 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY28",
           "AIIDN100",
+          "AIHSTREATY28",
           "AIHSTREATY29",
-          "AIHSTREATY9",
           "AIHSTREATY36",
+          "AIHSTREATY9",
           "AIHSTREATY7"
         ],
         "hsp": [],
@@ -2476,9 +2476,9 @@
         }
       },
       "loitering": {
-        "totalTimeHours": 1118.8975000000003,
-        "totalDistanceKm": 34.73266481533963,
-        "averageSpeedKnots": 0.016761266040177816,
+        "totalTimeHours": 1142.9980555555558,
+        "totalDistanceKm": 35.14614892028413,
+        "averageSpeedKnots": 0.016603179797669433,
         "averageDistanceFromShoreKm": 80.99999999999999
       }
     },
@@ -2497,11 +2497,11 @@
           "8492"
         ],
         "rfmo": [
+          "IWC",
+          "WCPFC",
           "SEAFDEC",
           "APFIC",
-          "WCPFC",
-          "ACAP",
-          "IWC"
+          "ACAP"
         ],
         "fao": [
           "71"
@@ -2518,10 +2518,10 @@
         "dukePaa": [],
         "protectedseas": [
           "AIHSTREATY9",
+          "AIHSTREATY7",
           "AIHSTREATY29",
           "AIHSTREATY28",
           "AIIDN100",
-          "AIHSTREATY7",
           "AIHSTREATY36"
         ],
         "hsp": [],
@@ -2553,10 +2553,10 @@
         }
       },
       "loitering": {
-        "totalTimeHours": 477.10694444444437,
-        "totalDistanceKm": 16.086412439766526,
-        "averageSpeedKnots": 0.018205494472860555,
-        "averageDistanceFromShoreKm": 84.00000000000003
+        "totalTimeHours": 477.1069444444443,
+        "totalDistanceKm": 16.08641243976653,
+        "averageSpeedKnots": 0.018205494472860562,
+        "averageDistanceFromShoreKm": 84.00000000000004
       }
     },
     {
@@ -2574,10 +2574,10 @@
           "8492"
         ],
         "rfmo": [
-          "WCPFC",
           "ACAP",
           "APFIC",
           "IWC",
+          "WCPFC",
           "SEAFDEC"
         ],
         "fao": [
@@ -2594,12 +2594,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIIDN100",
-          "AIHSTREATY9",
           "AIHSTREATY28",
           "AIHSTREATY7",
-          "AIHSTREATY29",
-          "AIHSTREATY36"
+          "AIHSTREATY9",
+          "AIIDN100",
+          "AIHSTREATY36",
+          "AIHSTREATY29"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -2633,7 +2633,7 @@
         "totalTimeHours": 1025.0838888888889,
         "totalDistanceKm": 84.23215025058852,
         "averageSpeedKnots": 0.044368781024164416,
-        "averageDistanceFromShoreKm": 68.99983854851388
+        "averageDistanceFromShoreKm": 68.99983854851386
       }
     },
     {
@@ -2651,11 +2651,11 @@
           "8492"
         ],
         "rfmo": [
-          "APFIC",
           "WCPFC",
-          "SEAFDEC",
           "ACAP",
-          "IWC"
+          "IWC",
+          "APFIC",
+          "SEAFDEC"
         ],
         "fao": [
           "71"
@@ -2671,10 +2671,10 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY28",
+          "AIHSTREATY7",
           "AIHSTREATY36",
           "AIIDN100",
-          "AIHSTREATY7",
+          "AIHSTREATY28",
           "AIHSTREATY29",
           "AIHSTREATY9"
         ],
@@ -2707,88 +2707,10 @@
         }
       },
       "loitering": {
-        "totalTimeHours": 673.1005555555557,
-        "totalDistanceKm": 133.28596385752942,
+        "totalTimeHours": 673.1005555555556,
+        "totalDistanceKm": 133.2859638575294,
         "averageSpeedKnots": 0.10692111660883424,
-        "averageDistanceFromShoreKm": 59.024496771344694
-      }
-    },
-    {
-      "start": "2026-11-07T20:30:03.000Z",
-      "end": "2026-11-17T18:59:22.000Z",
-      "id": "1db1ac7cfb21d10e7d69b69192c57779",
-      "type": "loitering",
-      "position": {
-        "lat": -0.7913,
-        "lon": 140.9751
-      },
-      "regions": {
-        "mpa": [],
-        "eez": [
-          "8492"
-        ],
-        "rfmo": [
-          "ACAP",
-          "WCPFC",
-          "APFIC",
-          "IWC",
-          "SEAFDEC"
-        ],
-        "fao": [
-          "71"
-        ],
-        "majorFao": [
-          "71"
-        ],
-        "eez12Nm": [],
-        "highSeas": [],
-        "mpaNoTakePartial": [],
-        "mpaNoTake": [],
-        "ebsa": [],
-        "imma": [],
-        "dukePaa": [],
-        "protectedseas": [
-          "AIHSTREATY7",
-          "AIHSTREATY29",
-          "AIHSTREATY45",
-          "AIHSTREATY36",
-          "AIHSTREATY9",
-          "AIHSTREATY28",
-          "AIIDN100"
-        ],
-        "hsp": [],
-        "fraGfcmFao": []
-      },
-      "boundingBox": [
-        140.898298,
-        -0.762455,
-        141.051818,
-        -0.820052
-      ],
-      "distances": {
-        "startDistanceFromShoreKm": 187,
-        "endDistanceFromShoreKm": 185,
-        "startDistanceFromPortKm": 194.996046875,
-        "endDistanceFromPortKm": 192.556703125
-      },
-      "vessel": {
-        "id": "b95ae10fa-a8b8-e729-9b91-91834496d7a9",
-        "name": "KMCAKALANGBARU",
-        "ssvid": "525201981",
-        "flag": "IDN",
-        "type": "gear",
-        "nextPort": {
-          "id": null,
-          "flag": null,
-          "name": null,
-          "portVisitEventId": null
-        }
-      },
-      "loitering": {
-        "totalTimeHours": 238.48861111111108,
-        "totalDistanceKm": 150.00618674692723,
-        "averageSpeedKnots": 0.33962569833876455,
-        "averageDistanceFromShoreKm": 177.41057696287564
+        "averageDistanceFromShoreKm": 59.024496771344715
       }
     },
     {
@@ -2806,9 +2728,9 @@
           "8492"
         ],
         "rfmo": [
+          "ACAP",
           "IWC",
           "APFIC",
-          "ACAP",
           "SEAFDEC",
           "WCPFC"
         ],
@@ -2826,12 +2748,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY29",
           "AIIDN100",
-          "AIHSTREATY9",
-          "AIHSTREATY28",
+          "AIHSTREATY7",
           "AIHSTREATY36",
-          "AIHSTREATY7"
+          "AIHSTREATY28",
+          "AIHSTREATY9",
+          "AIHSTREATY29"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -2863,7 +2785,7 @@
       },
       "loitering": {
         "totalTimeHours": 370.16583333333335,
-        "totalDistanceKm": 389.49715122313063,
+        "totalDistanceKm": 389.4971512231306,
         "averageSpeedKnots": 0.5681551828695305,
         "averageDistanceFromShoreKm": 136.1962894165899
       }
@@ -2883,10 +2805,10 @@
           "8492"
         ],
         "rfmo": [
-          "APFIC",
+          "ACAP",
           "WCPFC",
           "SEAFDEC",
-          "ACAP",
+          "APFIC",
           "IWC"
         ],
         "fao": [
@@ -2906,9 +2828,9 @@
           "AIHSTREATY29",
           "AIHSTREATY36",
           "AIHSTREATY28",
-          "AIIDN100",
           "AIHSTREATY7",
-          "AIHSTREATY9"
+          "AIHSTREATY9",
+          "AIIDN100"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -2939,9 +2861,9 @@
         }
       },
       "loitering": {
-        "totalTimeHours": 219.99972222222223,
-        "totalDistanceKm": 14.772707444686437,
-        "averageSpeedKnots": 0.036257427098759024,
+        "totalTimeHours": 219.99972222222226,
+        "totalDistanceKm": 14.772707444686434,
+        "averageSpeedKnots": 0.03625742709875901,
         "averageDistanceFromShoreKm": 42
       }
     },
@@ -2960,11 +2882,11 @@
           "8492"
         ],
         "rfmo": [
+          "WCPFC",
           "APFIC",
           "ACAP",
           "SEAFDEC",
-          "IWC",
-          "WCPFC"
+          "IWC"
         ],
         "fao": [
           "71"
@@ -2980,12 +2902,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
+          "AIHSTREATY29",
+          "AIHSTREATY36",
+          "AIIDN100",
           "AIHSTREATY9",
           "AIHSTREATY28",
-          "AIIDN100",
-          "AIHSTREATY29",
-          "AIHSTREATY7",
-          "AIHSTREATY36"
+          "AIHSTREATY7"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -3037,11 +2959,11 @@
           "8492"
         ],
         "rfmo": [
+          "APFIC",
           "WCPFC",
           "IWC",
-          "SEAFDEC",
           "ACAP",
-          "APFIC"
+          "SEAFDEC"
         ],
         "fao": [
           "71"
@@ -3057,12 +2979,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY7",
-          "AIHSTREATY29",
           "AIHSTREATY36",
           "AIIDN100",
+          "AIHSTREATY7",
+          "AIHSTREATY28",
           "AIHSTREATY9",
-          "AIHSTREATY28"
+          "AIHSTREATY29"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -3096,17 +3018,17 @@
         "totalTimeHours": 293.9236111111111,
         "totalDistanceKm": 269.9939454595048,
         "averageSpeedKnots": 0.4959964502055687,
-        "averageDistanceFromShoreKm": 144.03612661016777
+        "averageDistanceFromShoreKm": 144.0361266101678
       }
     },
     {
       "start": "2026-11-10T04:59:04.000Z",
-      "end": "2026-12-20T23:57:24.000Z",
-      "id": "0302617b82c673bd3ea5da315d6cca17",
+      "end": "2026-12-21T23:59:20.000Z",
+      "id": "b5715f86b1764f7d94952d0b595354f8",
       "type": "loitering",
       "position": {
-        "lat": 3.3481,
-        "lon": 104.8939
+        "lat": 3.348,
+        "lon": 104.8941
       },
       "regions": {
         "mpa": [],
@@ -3114,11 +3036,11 @@
           "8492"
         ],
         "rfmo": [
-          "ACAP",
           "SEAFDEC",
-          "WCPFC",
+          "ACAP",
           "IWC",
-          "APFIC"
+          "APFIC",
+          "WCPFC"
         ],
         "fao": [
           "71"
@@ -3134,12 +3056,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY9",
-          "AIHSTREATY28",
-          "AIHSTREATY36",
-          "AIHSTREATY29",
+          "AIIDN100",
           "AIHSTREATY7",
-          "AIIDN100"
+          "AIHSTREATY9",
+          "AIHSTREATY36",
+          "AIHSTREATY28",
+          "AIHSTREATY29"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -3147,8 +3069,8 @@
       "boundingBox": [
         104.88098833333333,
         3.3445533333333333,
-        104.90683666666666,
-        3.351585
+        104.90727166666667,
+        3.351375
       ],
       "distances": {
         "startDistanceFromShoreKm": 82,
@@ -3170,10 +3092,10 @@
         }
       },
       "loitering": {
-        "totalTimeHours": 978.9722222222222,
-        "totalDistanceKm": 75.86355534694879,
-        "averageSpeedKnots": 0.041842906176582415,
-        "averageDistanceFromShoreKm": 80.97667948850689
+        "totalTimeHours": 1003.0044444444444,
+        "totalDistanceKm": 82.90875582226232,
+        "averageSpeedKnots": 0.04463304925540586,
+        "averageDistanceFromShoreKm": 80.97723825344322
       }
     },
     {
@@ -3191,11 +3113,11 @@
           "8492"
         ],
         "rfmo": [
+          "APFIC",
           "ACAP",
-          "IWC",
           "SEAFDEC",
           "WCPFC",
-          "APFIC"
+          "IWC"
         ],
         "fao": [
           "71"
@@ -3211,12 +3133,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY9",
-          "AIHSTREATY28",
           "AIHSTREATY29",
-          "AIIDN100",
           "AIHSTREATY36",
-          "AIHSTREATY7"
+          "AIHSTREATY28",
+          "AIHSTREATY7",
+          "AIHSTREATY9",
+          "AIIDN100"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -3247,10 +3169,10 @@
         }
       },
       "loitering": {
-        "totalTimeHours": 214.31861111111112,
-        "totalDistanceKm": 148.21017789654485,
-        "averageSpeedKnots": 0.37340244732704675,
-        "averageDistanceFromShoreKm": 136.13168523184044
+        "totalTimeHours": 214.31861111111107,
+        "totalDistanceKm": 148.21017789654482,
+        "averageSpeedKnots": 0.3734024473270468,
+        "averageDistanceFromShoreKm": 136.1316852318405
       }
     },
     {
@@ -3268,11 +3190,11 @@
           "8492"
         ],
         "rfmo": [
-          "WCPFC",
           "SEAFDEC",
           "IWC",
+          "ACAP",
           "APFIC",
-          "ACAP"
+          "WCPFC"
         ],
         "fao": [
           "71"
@@ -3288,12 +3210,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY9",
-          "AIIDN100",
-          "AIHSTREATY7",
           "AIHSTREATY29",
+          "AIHSTREATY9",
           "AIHSTREATY36",
-          "AIHSTREATY28"
+          "AIHSTREATY28",
+          "AIIDN100",
+          "AIHSTREATY7"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -3332,12 +3254,12 @@
     },
     {
       "start": "2026-11-11T03:55:05.000Z",
-      "end": "2026-12-20T23:57:16.000Z",
-      "id": "3a36b2bf6c7f8fb97989dcbd9364f953",
+      "end": "2026-12-21T23:59:20.000Z",
+      "id": "4ec37bef2a0faf3b6a71acc4cd194f53",
       "type": "loitering",
       "position": {
-        "lat": 3.3322,
-        "lon": 104.9448
+        "lat": 3.3323,
+        "lon": 104.9449
       },
       "regions": {
         "mpa": [],
@@ -3346,10 +3268,10 @@
         ],
         "rfmo": [
           "ACAP",
-          "APFIC",
           "WCPFC",
-          "IWC",
-          "SEAFDEC"
+          "APFIC",
+          "SEAFDEC",
+          "IWC"
         ],
         "fao": [
           "71"
@@ -3365,12 +3287,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY9",
-          "AIHSTREATY29",
-          "AIHSTREATY28",
           "AIHSTREATY7",
-          "AIHSTREATY36",
-          "AIIDN100"
+          "AIHSTREATY29",
+          "AIHSTREATY9",
+          "AIHSTREATY28",
+          "AIIDN100",
+          "AIHSTREATY36"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -3378,8 +3300,8 @@
       "boundingBox": [
         104.94277166666667,
         3.3200316666666665,
-        104.94690333333334,
-        3.3444233333333333
+        104.94696833333333,
+        3.3444783333333334
       ],
       "distances": {
         "startDistanceFromShoreKm": 75,
@@ -3401,10 +3323,10 @@
         }
       },
       "loitering": {
-        "totalTimeHours": 956.036388888889,
-        "totalDistanceKm": 101.71223919904061,
-        "averageSpeedKnots": 0.05744573761890643,
-        "averageDistanceFromShoreKm": 76.01413038297002
+        "totalTimeHours": 980.0708333333336,
+        "totalDistanceKm": 106.70406632568202,
+        "averageSpeedKnots": 0.05878716579391057,
+        "averageDistanceFromShoreKm": 76.01378386117494
       }
     },
     {
@@ -3423,10 +3345,10 @@
         ],
         "rfmo": [
           "IWC",
-          "WCPFC",
           "APFIC",
           "SEAFDEC",
-          "ACAP"
+          "ACAP",
+          "WCPFC"
         ],
         "fao": [
           "71"
@@ -3479,8 +3401,8 @@
       },
       "loitering": {
         "totalTimeHours": 202.00055555555554,
-        "totalDistanceKm": 29.32394042836639,
-        "averageSpeedKnots": 0.07838424550308773,
+        "totalDistanceKm": 29.323940428366395,
+        "averageSpeedKnots": 0.07838424550308774,
         "averageDistanceFromShoreKm": 43.199211505787424
       }
     },
@@ -3499,11 +3421,11 @@
           "8492"
         ],
         "rfmo": [
-          "SEAFDEC",
-          "APFIC",
           "IWC",
+          "APFIC",
           "WCPFC",
-          "ACAP"
+          "ACAP",
+          "SEAFDEC"
         ],
         "fao": [
           "71"
@@ -3519,12 +3441,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
+          "AIHSTREATY36",
           "AIHSTREATY9",
-          "AIHSTREATY7",
-          "AIHSTREATY29",
           "AIHSTREATY28",
           "AIIDN100",
-          "AIHSTREATY36"
+          "AIHSTREATY7",
+          "AIHSTREATY29"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -3558,84 +3480,7 @@
         "totalTimeHours": 218.43944444444446,
         "totalDistanceKm": 94.07907131599946,
         "averageSpeedKnots": 0.2325524803867998,
-        "averageDistanceFromShoreKm": 58.2505698265387
-      }
-    },
-    {
-      "start": "2026-11-11T16:16:47.000Z",
-      "end": "2026-11-17T09:23:05.000Z",
-      "id": "bc7d0630a3ff6c27a7e961b16f63d41a",
-      "type": "loitering",
-      "position": {
-        "lat": -3.3672,
-        "lon": 109.7281
-      },
-      "regions": {
-        "mpa": [],
-        "eez": [
-          "8492"
-        ],
-        "rfmo": [
-          "SEAFDEC",
-          "WCPFC",
-          "APFIC",
-          "ACAP",
-          "IWC"
-        ],
-        "fao": [
-          "71"
-        ],
-        "majorFao": [
-          "71"
-        ],
-        "eez12Nm": [],
-        "highSeas": [],
-        "mpaNoTakePartial": [],
-        "mpaNoTake": [],
-        "ebsa": [],
-        "imma": [],
-        "dukePaa": [],
-        "protectedseas": [
-          "AIHSTREATY7",
-          "AIIDN100",
-          "AIHSTREATY28",
-          "AIHSTREATY9",
-          "AIHSTREATY36",
-          "AIHSTREATY29"
-        ],
-        "hsp": [],
-        "fraGfcmFao": []
-      },
-      "boundingBox": [
-        109.673193,
-        -3.146415,
-        109.783052,
-        -3.587987
-      ],
-      "distances": {
-        "startDistanceFromShoreKm": 58,
-        "endDistanceFromShoreKm": 85,
-        "startDistanceFromPortKm": 77.2242265625,
-        "endDistanceFromPortKm": 121.397515625
-      },
-      "vessel": {
-        "id": "c6eaa1aa1-145d-4a1e-1277-7e20bfaf8bca",
-        "name": "SUMBER BARU 10-88%",
-        "ssvid": "254101644",
-        "flag": "MCO",
-        "type": "gear",
-        "nextPort": {
-          "id": null,
-          "flag": null,
-          "name": null,
-          "portVisitEventId": null
-        }
-      },
-      "loitering": {
-        "totalTimeHours": 137.105,
-        "totalDistanceKm": 91.47939096088145,
-        "averageSpeedKnots": 0.36027073794036657,
-        "averageDistanceFromShoreKm": 74.3614921435189
+        "averageDistanceFromShoreKm": 58.25056982653869
       }
     },
     {
@@ -3653,11 +3498,11 @@
           "8492"
         ],
         "rfmo": [
-          "WCPFC",
-          "SEAFDEC",
-          "IWC",
           "ACAP",
-          "APFIC"
+          "IWC",
+          "APFIC",
+          "SEAFDEC",
+          "WCPFC"
         ],
         "fao": [
           "71"
@@ -3673,12 +3518,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY28",
           "AIIDN100",
+          "AIHSTREATY7",
           "AIHSTREATY29",
-          "AIHSTREATY36",
           "AIHSTREATY9",
-          "AIHSTREATY7"
+          "AIHSTREATY28",
+          "AIHSTREATY36"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -3730,15 +3575,15 @@
           "8492"
         ],
         "rfmo": [
-          "IWC",
           "APFIC",
-          "SEAFDEC",
           "IOTC",
-          "ACAP"
+          "IWC",
+          "ACAP",
+          "SEAFDEC"
         ],
         "fao": [
-          "57.1",
-          "57"
+          "57",
+          "57.1"
         ],
         "majorFao": [
           "57"
@@ -3751,12 +3596,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY29",
-          "AIHSTREATY12",
           "AIIDN100",
+          "AIHSTREATY29",
           "AIHSTREATY36",
-          "AIHSTREATY28",
-          "AIHSMA105"
+          "AIHSTREATY12",
+          "AIHSMA105",
+          "AIHSTREATY28"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -3788,8 +3633,8 @@
       },
       "loitering": {
         "totalTimeHours": 167.00416666666666,
-        "totalDistanceKm": 101.98353236616828,
-        "averageSpeedKnots": 0.32973250452768865,
+        "totalDistanceKm": 101.98353236616829,
+        "averageSpeedKnots": 0.3297325045276887,
         "averageDistanceFromShoreKm": 64.99787235139483
       }
     },
@@ -3808,11 +3653,11 @@
           "8492"
         ],
         "rfmo": [
-          "WCPFC",
           "IWC",
-          "SEAFDEC",
+          "ACAP",
           "APFIC",
-          "ACAP"
+          "WCPFC",
+          "SEAFDEC"
         ],
         "fao": [
           "71"
@@ -3828,12 +3673,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY7",
+          "AIHSTREATY36",
+          "AIHSTREATY28",
           "AIHSTREATY9",
           "AIHSTREATY29",
           "AIIDN100",
-          "AIHSTREATY28",
-          "AIHSTREATY36"
+          "AIHSTREATY7"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -3871,83 +3716,6 @@
       }
     },
     {
-      "start": "2026-11-12T14:35:03.000Z",
-      "end": "2026-11-17T04:56:09.000Z",
-      "id": "c97444dcd7c9befefa2c33e99723f7bf",
-      "type": "loitering",
-      "position": {
-        "lat": -8.3684,
-        "lon": 134.4612
-      },
-      "regions": {
-        "mpa": [],
-        "eez": [
-          "8492"
-        ],
-        "rfmo": [
-          "IWC",
-          "WCPFC",
-          "ACAP",
-          "SEAFDEC",
-          "APFIC"
-        ],
-        "fao": [
-          "71"
-        ],
-        "majorFao": [
-          "71"
-        ],
-        "eez12Nm": [],
-        "highSeas": [],
-        "mpaNoTakePartial": [],
-        "mpaNoTake": [],
-        "ebsa": [],
-        "imma": [],
-        "dukePaa": [],
-        "protectedseas": [
-          "AIIDN100",
-          "AIHSTREATY7",
-          "AIHSTREATY29",
-          "AIHSTREATY36",
-          "AIHSTREATY28",
-          "AIHSTREATY9"
-        ],
-        "hsp": [],
-        "fraGfcmFao": []
-      },
-      "boundingBox": [
-        134.4699,
-        -8.3973,
-        134.4524,
-        -8.3396
-      ],
-      "distances": {
-        "startDistanceFromShoreKm": 143,
-        "endDistanceFromShoreKm": 137,
-        "startDistanceFromPortKm": 186.96728125,
-        "endDistanceFromPortKm": 180.569296875
-      },
-      "vessel": {
-        "id": "2923e683f-f140-20b7-c35d-1966c94ae253",
-        "name": "BSJ01-I-38%",
-        "ssvid": "260201096",
-        "flag": null,
-        "type": "gear",
-        "nextPort": {
-          "id": null,
-          "flag": null,
-          "name": null,
-          "portVisitEventId": null
-        }
-      },
-      "loitering": {
-        "totalTimeHours": 110.35166666666669,
-        "totalDistanceKm": 19.670314638912952,
-        "averageSpeedKnots": 0.09624793658512115,
-        "averageDistanceFromShoreKm": 139.0499251943144
-      }
-    },
-    {
       "start": "2026-11-12T15:21:15.000Z",
       "end": "2026-11-18T07:59:10.000Z",
       "id": "58f23d5cf906f4c95e1895f07e0f4d03",
@@ -3962,11 +3730,11 @@
           "8492"
         ],
         "rfmo": [
-          "SEAFDEC",
           "APFIC",
-          "WCPFC",
+          "ACAP",
+          "SEAFDEC",
           "IWC",
-          "ACAP"
+          "WCPFC"
         ],
         "fao": [
           "71"
@@ -3983,11 +3751,11 @@
         "dukePaa": [],
         "protectedseas": [
           "AIIDN100",
-          "AIHSTREATY29",
-          "AIHSTREATY28",
+          "AIHSTREATY9",
           "AIHSTREATY36",
+          "AIHSTREATY29",
           "AIHSTREATY7",
-          "AIHSTREATY9"
+          "AIHSTREATY28"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -4039,9 +3807,9 @@
           "8492"
         ],
         "rfmo": [
-          "ACAP",
           "SEAFDEC",
           "APFIC",
+          "ACAP",
           "IWC",
           "WCPFC"
         ],
@@ -4059,12 +3827,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY7",
-          "AIHSTREATY29",
-          "AIHSTREATY28",
-          "AIIDN100",
           "AIHSTREATY36",
-          "AIHSTREATY9"
+          "AIHSTREATY29",
+          "AIHSTREATY7",
+          "AIHSTREATY28",
+          "AIHSTREATY9",
+          "AIIDN100"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -4095,10 +3863,10 @@
         }
       },
       "loitering": {
-        "totalTimeHours": 143.52416666666667,
+        "totalTimeHours": 143.52416666666664,
         "totalDistanceKm": 159.04653973104885,
-        "averageSpeedKnots": 0.5983540137412691,
-        "averageDistanceFromShoreKm": 86.19054207439896
+        "averageSpeedKnots": 0.5983540137412693,
+        "averageDistanceFromShoreKm": 86.19054207439898
       }
     },
     {
@@ -4116,11 +3884,11 @@
           "8492"
         ],
         "rfmo": [
-          "WCPFC",
+          "ACAP",
           "APFIC",
           "SEAFDEC",
-          "IWC",
-          "ACAP"
+          "WCPFC",
+          "IWC"
         ],
         "fao": [
           "71"
@@ -4136,12 +3904,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY36",
-          "AIHSTREATY28",
           "AIHSTREATY9",
           "AIHSTREATY29",
           "AIIDN100",
-          "AIHSTREATY7"
+          "AIHSTREATY7",
+          "AIHSTREATY28",
+          "AIHSTREATY36"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -4179,160 +3947,6 @@
       }
     },
     {
-      "start": "2026-11-13T00:55:58.000Z",
-      "end": "2026-11-17T19:59:38.000Z",
-      "id": "b4919639b4df369c2f6f88978456c416",
-      "type": "loitering",
-      "position": {
-        "lat": 3.2829,
-        "lon": 104.9065
-      },
-      "regions": {
-        "mpa": [],
-        "eez": [
-          "8492"
-        ],
-        "rfmo": [
-          "IWC",
-          "APFIC",
-          "WCPFC",
-          "ACAP",
-          "SEAFDEC"
-        ],
-        "fao": [
-          "71"
-        ],
-        "majorFao": [
-          "71"
-        ],
-        "eez12Nm": [],
-        "highSeas": [],
-        "mpaNoTakePartial": [],
-        "mpaNoTake": [],
-        "ebsa": [],
-        "imma": [],
-        "dukePaa": [],
-        "protectedseas": [
-          "AIHSTREATY9",
-          "AIHSTREATY7",
-          "AIHSTREATY28",
-          "AIHSTREATY36",
-          "AIIDN100",
-          "AIHSTREATY29"
-        ],
-        "hsp": [],
-        "fraGfcmFao": []
-      },
-      "boundingBox": [
-        104.90616666666666,
-        3.2832166666666667,
-        104.90682,
-        3.2825516666666665
-      ],
-      "distances": {
-        "startDistanceFromShoreKm": 78,
-        "endDistanceFromShoreKm": 78,
-        "startDistanceFromPortKm": 131.07015625,
-        "endDistanceFromPortKm": 131.07015625
-      },
-      "vessel": {
-        "id": "9d5ae4789-9e8c-ca02-3538-2ac96f6cee38",
-        "name": "STAR PIONE",
-        "ssvid": "314001143",
-        "flag": "BRB",
-        "type": "other_non_fishing",
-        "nextPort": {
-          "id": null,
-          "flag": null,
-          "name": null,
-          "portVisitEventId": null
-        }
-      },
-      "loitering": {
-        "totalTimeHours": 115.0611111111111,
-        "totalDistanceKm": 11.9119318954594,
-        "averageSpeedKnots": 0.05590010914324835,
-        "averageDistanceFromShoreKm": 77.96810398562937
-      }
-    },
-    {
-      "start": "2026-11-13T01:26:18.000Z",
-      "end": "2026-11-17T16:23:59.000Z",
-      "id": "53b5e7b4acd5a3d4388ea3b9beea9b87",
-      "type": "loitering",
-      "position": {
-        "lat": -7.2253,
-        "lon": 135.7497
-      },
-      "regions": {
-        "mpa": [],
-        "eez": [
-          "8492"
-        ],
-        "rfmo": [
-          "APFIC",
-          "ACAP",
-          "WCPFC",
-          "SEAFDEC",
-          "IWC"
-        ],
-        "fao": [
-          "71"
-        ],
-        "majorFao": [
-          "71"
-        ],
-        "eez12Nm": [],
-        "highSeas": [],
-        "mpaNoTakePartial": [],
-        "mpaNoTake": [],
-        "ebsa": [],
-        "imma": [],
-        "dukePaa": [],
-        "protectedseas": [
-          "AIHSTREATY9",
-          "AIHSTREATY29",
-          "AIHSTREATY28",
-          "AIHSTREATY7",
-          "AIHSTREATY36",
-          "AIIDN100"
-        ],
-        "hsp": [],
-        "fraGfcmFao": []
-      },
-      "boundingBox": [
-        136.00016,
-        -7.39958,
-        135.499307,
-        -7.051023
-      ],
-      "distances": {
-        "startDistanceFromShoreKm": 152,
-        "endDistanceFromShoreKm": 87,
-        "startDistanceFromPortKm": 157.2205,
-        "endDistanceFromPortKm": 90.1153515625
-      },
-      "vessel": {
-        "id": "d7da01236-6d5e-4754-497c-e27fa577c19c",
-        "name": "XH044-85%",
-        "ssvid": "202506044",
-        "flag": "AND",
-        "type": "gear",
-        "nextPort": {
-          "id": null,
-          "flag": null,
-          "name": null,
-          "portVisitEventId": null
-        }
-      },
-      "loitering": {
-        "totalTimeHours": 110.96138888888888,
-        "totalDistanceKm": 89.17428428902402,
-        "averageSpeedKnots": 0.43393708367663447,
-        "averageDistanceFromShoreKm": 104.55486186073945
-      }
-    },
-    {
       "start": "2026-11-13T03:54:36.000Z",
       "end": "2026-11-22T07:20:08.000Z",
       "id": "98a2fbbcfbdad4e653b3b0463cb66161",
@@ -4348,10 +3962,10 @@
         ],
         "rfmo": [
           "SEAFDEC",
+          "IWC",
           "APFIC",
           "ACAP",
-          "WCPFC",
-          "IWC"
+          "WCPFC"
         ],
         "fao": [
           "71"
@@ -4367,11 +3981,11 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIIDN100",
-          "AIHSTREATY36",
-          "AIHSTREATY28",
           "AIHSTREATY29",
+          "AIIDN100",
           "AIHSTREATY7",
+          "AIHSTREATY28",
+          "AIHSTREATY36",
           "AIHSTREATY9"
         ],
         "hsp": [],
@@ -4403,10 +4017,10 @@
         }
       },
       "loitering": {
-        "totalTimeHours": 219.42555555555552,
+        "totalTimeHours": 219.42555555555555,
         "totalDistanceKm": 93.0473927412651,
-        "averageSpeedKnots": 0.22896864782799797,
-        "averageDistanceFromShoreKm": 64.82462860167556
+        "averageSpeedKnots": 0.22896864782799795,
+        "averageDistanceFromShoreKm": 64.82462860167554
       }
     },
     {
@@ -4424,11 +4038,11 @@
           "8492"
         ],
         "rfmo": [
-          "ACAP",
           "SEAFDEC",
+          "ACAP",
+          "WCPFC",
           "IWC",
-          "APFIC",
-          "WCPFC"
+          "APFIC"
         ],
         "fao": [
           "71"
@@ -4444,12 +4058,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY29",
           "AIHSTREATY28",
           "AIHSTREATY7",
+          "AIHSTREATY36",
+          "AIHSTREATY29",
           "AIIDN100",
-          "AIHSTREATY9",
-          "AIHSTREATY36"
+          "AIHSTREATY9"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -4487,83 +4101,6 @@
       }
     },
     {
-      "start": "2026-11-13T04:20:45.000Z",
-      "end": "2026-11-17T05:32:19.000Z",
-      "id": "70609379148b1f0bdc675f672d26ca91",
-      "type": "loitering",
-      "position": {
-        "lat": -8.3612,
-        "lon": 134.4378
-      },
-      "regions": {
-        "mpa": [],
-        "eez": [
-          "8492"
-        ],
-        "rfmo": [
-          "IWC",
-          "WCPFC",
-          "ACAP",
-          "SEAFDEC",
-          "APFIC"
-        ],
-        "fao": [
-          "71"
-        ],
-        "majorFao": [
-          "71"
-        ],
-        "eez12Nm": [],
-        "highSeas": [],
-        "mpaNoTakePartial": [],
-        "mpaNoTake": [],
-        "ebsa": [],
-        "imma": [],
-        "dukePaa": [],
-        "protectedseas": [
-          "AIHSTREATY28",
-          "AIHSTREATY7",
-          "AIIDN100",
-          "AIHSTREATY29",
-          "AIHSTREATY9",
-          "AIHSTREATY36"
-        ],
-        "hsp": [],
-        "fraGfcmFao": []
-      },
-      "boundingBox": [
-        134.4176,
-        -8.3752,
-        134.4579,
-        -8.3472
-      ],
-      "distances": {
-        "startDistanceFromShoreKm": 142,
-        "endDistanceFromShoreKm": 138,
-        "startDistanceFromPortKm": 185.739546875,
-        "endDistanceFromPortKm": 181.66490625
-      },
-      "vessel": {
-        "id": "6ec7eaf18-8248-a7bc-5174-2a5061159a87",
-        "name": "BSJ01-K-84%",
-        "ssvid": "260201098",
-        "flag": null,
-        "type": "gear",
-        "nextPort": {
-          "id": null,
-          "flag": null,
-          "name": null,
-          "portVisitEventId": null
-        }
-      },
-      "loitering": {
-        "totalTimeHours": 97.19277777777778,
-        "totalDistanceKm": 27.200196375307776,
-        "averageSpeedKnots": 0.15111134205629395,
-        "averageDistanceFromShoreKm": 137.88705812415856
-      }
-    },
-    {
       "start": "2026-11-13T04:58:09.000Z",
       "end": "2026-12-17T23:59:36.000Z",
       "id": "4296ac96855348a782ad3f7528dda260",
@@ -4579,10 +4116,10 @@
         ],
         "rfmo": [
           "SEAFDEC",
-          "APFIC",
           "IWC",
-          "ACAP",
-          "WCPFC"
+          "WCPFC",
+          "APFIC",
+          "ACAP"
         ],
         "fao": [
           "71"
@@ -4599,11 +4136,11 @@
         "dukePaa": [],
         "protectedseas": [
           "AIIDN100",
-          "AIHSTREATY9",
-          "AIHSTREATY7",
-          "AIHSTREATY28",
           "AIHSTREATY36",
-          "AIHSTREATY29"
+          "AIHSTREATY7",
+          "AIHSTREATY29",
+          "AIHSTREATY9",
+          "AIHSTREATY28"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -4634,162 +4171,10 @@
         }
       },
       "loitering": {
-        "totalTimeHours": 835.0241666666665,
+        "totalTimeHours": 835.0241666666666,
         "totalDistanceKm": 70.10940979123833,
-        "averageSpeedKnots": 0.04533527808442007,
-        "averageDistanceFromShoreKm": 74.00000000000003
-      }
-    },
-    {
-      "start": "2026-11-13T05:26:06.000Z",
-      "end": "2026-11-17T19:46:10.000Z",
-      "id": "2ca47a358cfe1e74d29a69c5417dafac",
-      "type": "loitering",
-      "position": {
-        "lat": 0.9439,
-        "lon": 139.8715
-      },
-      "regions": {
-        "mpa": [],
-        "eez": [
-          "8492"
-        ],
-        "rfmo": [
-          "IWC",
-          "WCPFC",
-          "ACAP",
-          "SEAFDEC"
-        ],
-        "fao": [
-          "71"
-        ],
-        "majorFao": [
-          "71"
-        ],
-        "eez12Nm": [],
-        "highSeas": [],
-        "mpaNoTakePartial": [],
-        "mpaNoTake": [],
-        "ebsa": [],
-        "imma": [],
-        "dukePaa": [],
-        "protectedseas": [
-          "AIHSTREATY9",
-          "AIHSTREATY36",
-          "AIIDN100",
-          "AIHSTREATY28",
-          "AIHSTREATY7"
-        ],
-        "hsp": [],
-        "fraGfcmFao": []
-      },
-      "boundingBox": [
-        139.757492,
-        0.916872,
-        139.985592,
-        0.97087
-      ],
-      "distances": {
-        "startDistanceFromShoreKm": 300,
-        "endDistanceFromShoreKm": 317,
-        "startDistanceFromPortKm": 366.31653125,
-        "endDistanceFromPortKm": 370.76109375
-      },
-      "vessel": {
-        "id": "0d0bc1fef-f6ea-1f09-97c7-a908b0cf01fe",
-        "name": "KM LAUT SUBUR 7",
-        "ssvid": "525900848",
-        "flag": "IDN",
-        "type": "fishing",
-        "nextPort": {
-          "id": "idn-biak",
-          "flag": "IDN",
-          "name": "BIAK",
-          "portVisitEventId": "60502d145c4b73988f1095d033aad2ab"
-        }
-      },
-      "loitering": {
-        "totalTimeHours": 110.33444444444444,
-        "totalDistanceKm": 61.13275669614103,
-        "averageSpeedKnots": 0.29917264783714476,
-        "averageDistanceFromShoreKm": 303.97649060310846
-      }
-    },
-    {
-      "start": "2026-11-13T08:45:27.000Z",
-      "end": "2026-11-17T02:58:46.000Z",
-      "id": "9ee3b9640dc28267c6d8335d8b21302f",
-      "type": "loitering",
-      "position": {
-        "lat": -3.6784,
-        "lon": 109.8914
-      },
-      "regions": {
-        "mpa": [],
-        "eez": [
-          "8492"
-        ],
-        "rfmo": [
-          "ACAP",
-          "APFIC",
-          "SEAFDEC",
-          "WCPFC",
-          "IWC"
-        ],
-        "fao": [
-          "71"
-        ],
-        "majorFao": [
-          "71"
-        ],
-        "eez12Nm": [],
-        "highSeas": [],
-        "mpaNoTakePartial": [],
-        "mpaNoTake": [],
-        "ebsa": [],
-        "imma": [],
-        "dukePaa": [],
-        "protectedseas": [
-          "AIIDN100",
-          "AIHSTREATY28",
-          "AIHSTREATY7",
-          "AIHSTREATY29",
-          "AIHSTREATY9",
-          "AIHSTREATY36"
-        ],
-        "hsp": [],
-        "fraGfcmFao": []
-      },
-      "boundingBox": [
-        109.901095,
-        -3.792935,
-        109.881615,
-        -3.563952
-      ],
-      "distances": {
-        "startDistanceFromShoreKm": 99,
-        "endDistanceFromShoreKm": 78,
-        "startDistanceFromPortKm": 143.5101875,
-        "endDistanceFromPortKm": 118.0547578125
-      },
-      "vessel": {
-        "id": "0534e3b30-0de4-d30c-a7d4-d8a0f106166d",
-        "name": "AWAS UMBALE MANDAN",
-        "ssvid": "525300422",
-        "flag": "IDN",
-        "type": "other_non_fishing",
-        "nextPort": {
-          "id": null,
-          "flag": null,
-          "name": null,
-          "portVisitEventId": null
-        }
-      },
-      "loitering": {
-        "totalTimeHours": 90.22194444444445,
-        "totalDistanceKm": 59.243173550732294,
-        "averageSpeedKnots": 0.3545562536254541,
-        "averageDistanceFromShoreKm": 91.83512642031177
+        "averageSpeedKnots": 0.04533527808442006,
+        "averageDistanceFromShoreKm": 74.00000000000001
       }
     },
     {
@@ -4807,10 +4192,10 @@
           "8492"
         ],
         "rfmo": [
-          "IWC",
-          "SEAFDEC",
-          "ACAP",
           "WCPFC",
+          "ACAP",
+          "SEAFDEC",
+          "IWC",
           "APFIC"
         ],
         "fao": [
@@ -4827,12 +4212,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY9",
-          "AIHSTREATY29",
-          "AIIDN100",
           "AIHSTREATY36",
+          "AIHSTREATY7",
+          "AIIDN100",
+          "AIHSTREATY9",
           "AIHSTREATY28",
-          "AIHSTREATY7"
+          "AIHSTREATY29"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -4884,8 +4269,8 @@
           "8492"
         ],
         "rfmo": [
-          "ACAP",
           "IWC",
+          "ACAP",
           "APFIC",
           "WCPFC",
           "SEAFDEC"
@@ -4904,12 +4289,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY7",
           "AIHSTREATY29",
+          "AIHSTREATY28",
           "AIHSTREATY36",
           "AIIDN100",
           "AIHSTREATY9",
-          "AIHSTREATY28"
+          "AIHSTREATY7"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -4961,11 +4346,11 @@
           "8492"
         ],
         "rfmo": [
-          "APFIC",
           "ACAP",
+          "IWC",
           "WCPFC",
-          "SEAFDEC",
-          "IWC"
+          "APFIC",
+          "SEAFDEC"
         ],
         "fao": [
           "71"
@@ -4981,12 +4366,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY9",
-          "AIHSTREATY28",
+          "AIHSTREATY7",
           "AIHSTREATY36",
-          "AIIDN100",
+          "AIHSTREATY9",
           "AIHSTREATY29",
-          "AIHSTREATY7"
+          "AIHSTREATY28",
+          "AIIDN100"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -5038,10 +4423,10 @@
           "8492"
         ],
         "rfmo": [
-          "IWC",
-          "APFIC",
-          "SEAFDEC",
           "WCPFC",
+          "IWC",
+          "SEAFDEC",
+          "APFIC",
           "ACAP"
         ],
         "fao": [
@@ -5058,11 +4443,11 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY7",
-          "AIHSTREATY9",
           "AIHSTREATY28",
           "AIHSTREATY29",
+          "AIHSTREATY7",
           "AIHSTREATY36",
+          "AIHSTREATY9",
           "AIIDN100"
         ],
         "hsp": [],
@@ -5117,8 +4502,8 @@
         "rfmo": [
           "SEAFDEC",
           "IWC",
-          "ACAP",
-          "WCPFC"
+          "WCPFC",
+          "ACAP"
         ],
         "fao": [
           "71"
@@ -5134,11 +4519,11 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY7",
-          "AIIDN100",
           "AIHSTREATY36",
           "AIHSTREATY9",
           "AIHSTREATY28",
+          "AIHSTREATY7",
+          "AIIDN100",
           "AIHSTREATY45"
         ],
         "hsp": [],
@@ -5177,13 +4562,13 @@
       }
     },
     {
-      "start": "2026-11-13T20:05:09.000Z",
-      "end": "2026-11-17T15:19:57.000Z",
-      "id": "8d2f9e71e4cf65ac2e5965ce5ec90314",
+      "start": "2026-11-14T00:51:20.000Z",
+      "end": "2026-11-19T01:22:24.000Z",
+      "id": "a0038195db4be648b2196d71e420c662",
       "type": "loitering",
       "position": {
-        "lat": -9.595,
-        "lon": 139.6009
+        "lat": -8.2633,
+        "lon": 136.8631
       },
       "regions": {
         "mpa": [],
@@ -5191,87 +4576,10 @@
           "8492"
         ],
         "rfmo": [
-          "SEAFDEC",
-          "ACAP",
-          "APFIC",
-          "IWC",
-          "WCPFC"
-        ],
-        "fao": [
-          "71"
-        ],
-        "majorFao": [
-          "71"
-        ],
-        "eez12Nm": [],
-        "highSeas": [],
-        "mpaNoTakePartial": [],
-        "mpaNoTake": [],
-        "ebsa": [],
-        "imma": [],
-        "dukePaa": [],
-        "protectedseas": [
-          "AIHSTREATY28",
-          "AIHSTREATY7",
-          "AIHSTREATY36",
-          "AIHSTREATY9",
-          "AIIDN100",
-          "AIHSTREATY29"
-        ],
-        "hsp": [],
-        "fraGfcmFao": []
-      },
-      "boundingBox": [
-        139.43049833333333,
-        -9.63189,
-        139.771277,
-        -9.558102
-      ],
-      "distances": {
-        "startDistanceFromShoreKm": 149,
-        "endDistanceFromShoreKm": 124,
-        "startDistanceFromPortKm": 164.7159375,
-        "endDistanceFromPortKm": 136.92059375
-      },
-      "vessel": {
-        "id": "9848e0653-35e8-a333-0209-6ecfb2536461",
-        "name": "DSS2-1-83%",
-        "ssvid": "525101703",
-        "flag": "IDN",
-        "type": "gear",
-        "nextPort": {
-          "id": null,
-          "flag": null,
-          "name": null,
-          "portVisitEventId": null
-        }
-      },
-      "loitering": {
-        "totalTimeHours": 91.24666666666667,
-        "totalDistanceKm": 75.11793800311965,
-        "averageSpeedKnots": 0.4445142290459892,
-        "averageDistanceFromShoreKm": 127.69737401529953
-      }
-    },
-    {
-      "start": "2026-11-13T23:59:21.000Z",
-      "end": "2026-11-17T18:26:14.000Z",
-      "id": "43e1abc09a91dafffd00a91f8a8e52ff",
-      "type": "loitering",
-      "position": {
-        "lat": -8.2808,
-        "lon": 134.493
-      },
-      "regions": {
-        "mpa": [],
-        "eez": [
-          "8492"
-        ],
-        "rfmo": [
-          "ACAP",
           "WCPFC",
-          "APFIC",
+          "ACAP",
           "SEAFDEC",
+          "APFIC",
           "IWC"
         ],
         "fao": [
@@ -5288,166 +4596,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY36",
+          "AIHSTREATY29",
           "AIIDN100",
           "AIHSTREATY28",
           "AIHSTREATY9",
-          "AIHSTREATY7",
-          "AIHSTREATY29"
-        ],
-        "hsp": [],
-        "fraGfcmFao": []
-      },
-      "boundingBox": [
-        134.4382,
-        -8.3339,
-        134.5477,
-        -8.2276
-      ],
-      "distances": {
-        "startDistanceFromShoreKm": 137,
-        "endDistanceFromShoreKm": 125,
-        "startDistanceFromPortKm": 180.95915625,
-        "endDistanceFromPortKm": 166.9993125
-      },
-      "vessel": {
-        "id": "0d265e165-545c-b394-96bb-9c047e7b7cee",
-        "name": "BSJ01-M-83%",
-        "ssvid": "260201100",
-        "flag": null,
-        "type": "gear",
-        "nextPort": {
-          "id": null,
-          "flag": null,
-          "name": null,
-          "portVisitEventId": null
-        }
-      },
-      "loitering": {
-        "totalTimeHours": 90.44805555555556,
-        "totalDistanceKm": 36.41792441853828,
-        "averageSpeedKnots": 0.21740772575755218,
-        "averageDistanceFromShoreKm": 136.9506135962356
-      }
-    },
-    {
-      "start": "2026-11-13T23:59:21.000Z",
-      "end": "2026-11-17T05:07:15.000Z",
-      "id": "77635e27e62f1c8ff22017596dcd9eb1",
-      "type": "loitering",
-      "position": {
-        "lat": -8.3402,
-        "lon": 134.4477
-      },
-      "regions": {
-        "mpa": [],
-        "eez": [
-          "8492"
-        ],
-        "rfmo": [
-          "IWC",
-          "APFIC",
-          "WCPFC",
-          "ACAP",
-          "SEAFDEC"
-        ],
-        "fao": [
-          "71"
-        ],
-        "majorFao": [
-          "71"
-        ],
-        "eez12Nm": [],
-        "highSeas": [],
-        "mpaNoTakePartial": [],
-        "mpaNoTake": [],
-        "ebsa": [],
-        "imma": [],
-        "dukePaa": [],
-        "protectedseas": [
           "AIHSTREATY36",
-          "AIHSTREATY28",
-          "AIHSTREATY9",
-          "AIHSTREATY7",
-          "AIHSTREATY29",
-          "AIIDN100"
-        ],
-        "hsp": [],
-        "fraGfcmFao": []
-      },
-      "boundingBox": [
-        134.438,
-        -8.3337,
-        134.4575,
-        -8.3466
-      ],
-      "distances": {
-        "startDistanceFromShoreKm": 137,
-        "endDistanceFromShoreKm": 138,
-        "startDistanceFromPortKm": 180.95915625,
-        "endDistanceFromPortKm": 181.66490625
-      },
-      "vessel": {
-        "id": "e49bd0bf6-6301-a84a-f207-d3dff634eb19",
-        "name": "BSJ01-J-80%",
-        "ssvid": "260201097",
-        "flag": null,
-        "type": "gear",
-        "nextPort": {
-          "id": null,
-          "flag": null,
-          "name": null,
-          "portVisitEventId": null
-        }
-      },
-      "loitering": {
-        "totalTimeHours": 77.13166666666666,
-        "totalDistanceKm": 60.26140301454197,
-        "averageSpeedKnots": 0.42185727276072327,
-        "averageDistanceFromShoreKm": 137.2578930375273
-      }
-    },
-    {
-      "start": "2026-11-14T00:51:20.000Z",
-      "end": "2026-11-19T01:22:24.000Z",
-      "id": "a0038195db4be648b2196d71e420c662",
-      "type": "loitering",
-      "position": {
-        "lat": -8.2633,
-        "lon": 136.8631
-      },
-      "regions": {
-        "mpa": [],
-        "eez": [
-          "8492"
-        ],
-        "rfmo": [
-          "SEAFDEC",
-          "IWC",
-          "WCPFC",
-          "ACAP",
-          "APFIC"
-        ],
-        "fao": [
-          "71"
-        ],
-        "majorFao": [
-          "71"
-        ],
-        "eez12Nm": [],
-        "highSeas": [],
-        "mpaNoTakePartial": [],
-        "mpaNoTake": [],
-        "ebsa": [],
-        "imma": [],
-        "dukePaa": [],
-        "protectedseas": [
-          "AIHSTREATY9",
-          "AIHSTREATY29",
-          "AIHSTREATY7",
-          "AIIDN100",
-          "AIHSTREATY28",
-          "AIHSTREATY36"
+          "AIHSTREATY7"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -5485,237 +4639,6 @@
       }
     },
     {
-      "start": "2026-11-14T01:53:16.000Z",
-      "end": "2026-11-17T08:38:36.000Z",
-      "id": "bbf08b37ee2cf876af7831cce81acd37",
-      "type": "loitering",
-      "position": {
-        "lat": -3.7042,
-        "lon": 109.8377
-      },
-      "regions": {
-        "mpa": [],
-        "eez": [
-          "8492"
-        ],
-        "rfmo": [
-          "APFIC",
-          "SEAFDEC",
-          "IWC",
-          "ACAP",
-          "WCPFC"
-        ],
-        "fao": [
-          "71"
-        ],
-        "majorFao": [
-          "71"
-        ],
-        "eez12Nm": [],
-        "highSeas": [],
-        "mpaNoTakePartial": [],
-        "mpaNoTake": [],
-        "ebsa": [],
-        "imma": [],
-        "dukePaa": [],
-        "protectedseas": [
-          "AIHSTREATY36",
-          "AIHSTREATY29",
-          "AIHSTREATY9",
-          "AIHSTREATY7",
-          "AIIDN100",
-          "AIHSTREATY28"
-        ],
-        "hsp": [],
-        "fraGfcmFao": []
-      },
-      "boundingBox": [
-        109.771435,
-        -3.801708,
-        109.904013,
-        -3.6067679999999998
-      ],
-      "distances": {
-        "startDistanceFromShoreKm": 107,
-        "endDistanceFromShoreKm": 80,
-        "startDistanceFromPortKm": 145.780375,
-        "endDistanceFromPortKm": 122.3950234375
-      },
-      "vessel": {
-        "id": "d94dadd3d-d6ac-a71b-549a-e58650e5d07c",
-        "name": "UMBALE BINATUR-52%",
-        "ssvid": "254102158",
-        "flag": "MCO",
-        "type": "gear",
-        "nextPort": {
-          "id": null,
-          "flag": null,
-          "name": null,
-          "portVisitEventId": null
-        }
-      },
-      "loitering": {
-        "totalTimeHours": 78.75555555555556,
-        "totalDistanceKm": 86.71915854494306,
-        "averageSpeedKnots": 0.594556146750392,
-        "averageDistanceFromShoreKm": 98.96294773781054
-      }
-    },
-    {
-      "start": "2026-11-14T02:59:23.000Z",
-      "end": "2026-11-17T09:52:37.000Z",
-      "id": "0c025aa7ac586713cbc54f940f7449e3",
-      "type": "loitering",
-      "position": {
-        "lat": -3.5772,
-        "lon": 109.6742
-      },
-      "regions": {
-        "mpa": [],
-        "eez": [
-          "8492"
-        ],
-        "rfmo": [
-          "ACAP",
-          "SEAFDEC",
-          "IWC",
-          "WCPFC",
-          "APFIC"
-        ],
-        "fao": [
-          "71"
-        ],
-        "majorFao": [
-          "71"
-        ],
-        "eez12Nm": [],
-        "highSeas": [],
-        "mpaNoTakePartial": [],
-        "mpaNoTake": [],
-        "ebsa": [],
-        "imma": [],
-        "dukePaa": [],
-        "protectedseas": [
-          "AIHSTREATY7",
-          "AIHSTREATY36",
-          "AIHSTREATY9",
-          "AIHSTREATY28",
-          "AIIDN100",
-          "AIHSTREATY29"
-        ],
-        "hsp": [],
-        "fraGfcmFao": []
-      },
-      "boundingBox": [
-        109.662983,
-        -3.559732,
-        109.685362,
-        -3.594607
-      ],
-      "distances": {
-        "startDistanceFromShoreKm": 90,
-        "endDistanceFromShoreKm": 92,
-        "startDistanceFromPortKm": 120.82334375,
-        "endDistanceFromPortKm": 124.5932421875
-      },
-      "vessel": {
-        "id": "47f4ad89f-f0f0-0a8a-5968-5d8bc3835f6a",
-        "name": "HSD-NET-86%",
-        "ssvid": "525000221",
-        "flag": "IDN",
-        "type": "insufficient_data",
-        "nextPort": {
-          "id": null,
-          "flag": null,
-          "name": null,
-          "portVisitEventId": null
-        }
-      },
-      "loitering": {
-        "totalTimeHours": 78.88722222222222,
-        "totalDistanceKm": 45.25657556386226,
-        "averageSpeedKnots": 0.3097662104006976,
-        "averageDistanceFromShoreKm": 88.7174629150171
-      }
-    },
-    {
-      "start": "2026-11-14T03:21:57.000Z",
-      "end": "2026-11-17T19:03:47.000Z",
-      "id": "c05c78eec71b2661597be133e9a08d04",
-      "type": "loitering",
-      "position": {
-        "lat": -8.3809,
-        "lon": 134.7727
-      },
-      "regions": {
-        "mpa": [],
-        "eez": [
-          "8492"
-        ],
-        "rfmo": [
-          "ACAP",
-          "APFIC",
-          "IWC",
-          "SEAFDEC",
-          "WCPFC"
-        ],
-        "fao": [
-          "71"
-        ],
-        "majorFao": [
-          "71"
-        ],
-        "eez12Nm": [],
-        "highSeas": [],
-        "mpaNoTakePartial": [],
-        "mpaNoTake": [],
-        "ebsa": [],
-        "imma": [],
-        "dukePaa": [],
-        "protectedseas": [
-          "AIHSTREATY9",
-          "AIHSTREATY29",
-          "AIHSTREATY28",
-          "AIHSTREATY7",
-          "AIIDN100",
-          "AIHSTREATY36"
-        ],
-        "hsp": [],
-        "fraGfcmFao": []
-      },
-      "boundingBox": [
-        134.7668,
-        -8.4219,
-        134.7786,
-        -8.3399
-      ],
-      "distances": {
-        "startDistanceFromShoreKm": 149,
-        "endDistanceFromShoreKm": 140,
-        "startDistanceFromPortKm": 187.932359375,
-        "endDistanceFromPortKm": 177.942609375
-      },
-      "vessel": {
-        "id": "6b9dce8c5-5a89-4887-f56a-5341ed6e8e59",
-        "name": "BUOY JSS-K-80%",
-        "ssvid": "260201062",
-        "flag": null,
-        "type": "gear",
-        "nextPort": {
-          "id": null,
-          "flag": null,
-          "name": null,
-          "portVisitEventId": null
-        }
-      },
-      "loitering": {
-        "totalTimeHours": 87.69722222222222,
-        "totalDistanceKm": 39.84037217150312,
-        "averageSpeedKnots": 0.24529944576465829,
-        "averageDistanceFromShoreKm": 143.12300818236554
-      }
-    },
-    {
       "start": "2026-11-14T03:48:22.000Z",
       "end": "2026-11-18T15:47:55.000Z",
       "id": "0ecae1701dfb7d3798fc4d94a81742a1",
@@ -5730,10 +4653,10 @@
           "8492"
         ],
         "rfmo": [
-          "SEAFDEC",
-          "IWC",
           "WCPFC",
+          "SEAFDEC",
           "APFIC",
+          "IWC",
           "ACAP"
         ],
         "fao": [
@@ -5751,11 +4674,11 @@
         "dukePaa": [],
         "protectedseas": [
           "AIHSTREATY28",
-          "AIHSTREATY36",
-          "AIIDN100",
+          "AIHSTREATY9",
           "AIHSTREATY29",
           "AIHSTREATY7",
-          "AIHSTREATY9"
+          "AIIDN100",
+          "AIHSTREATY36"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -5794,11 +4717,11 @@
     },
     {
       "start": "2026-11-14T03:58:38.000Z",
-      "end": "2026-12-20T23:59:55.000Z",
-      "id": "8c620b9dc97dd36f507a83577bc9b3ed",
+      "end": "2026-12-21T23:59:20.000Z",
+      "id": "fce08dc94fae959bb23d9e43fd4533af",
       "type": "loitering",
       "position": {
-        "lat": 3.0065,
+        "lat": 3.0064,
         "lon": 104.8969
       },
       "regions": {
@@ -5807,9 +4730,9 @@
           "8492"
         ],
         "rfmo": [
-          "SEAFDEC",
           "IWC",
           "APFIC",
+          "SEAFDEC",
           "WCPFC",
           "ACAP"
         ],
@@ -5828,11 +4751,11 @@
         "dukePaa": [],
         "protectedseas": [
           "AIIDN100",
-          "AIHSTREATY9",
-          "AIHSTREATY36",
           "AIHSTREATY28",
+          "AIHSTREATY36",
+          "AIHSTREATY7",
           "AIHSTREATY29",
-          "AIHSTREATY7"
+          "AIHSTREATY9"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -5840,8 +4763,8 @@
       "boundingBox": [
         104.89858333333333,
         3.0067666666666666,
-        104.89513333333333,
-        3.0061666666666667
+        104.8952,
+        3.006
       ],
       "distances": {
         "startDistanceFromShoreKm": 71,
@@ -5863,248 +4786,16 @@
         }
       },
       "loitering": {
-        "totalTimeHours": 884.0213888888885,
-        "totalDistanceKm": 73.88889756732611,
-        "averageSpeedKnots": 0.04513104936461596,
-        "averageDistanceFromShoreKm": 71.00587508770228
-      }
-    },
-    {
-      "start": "2026-11-14T05:27:41.000Z",
-      "end": "2026-11-17T02:13:35.000Z",
-      "id": "14174266a38eb9f7e53b62a3b116888d",
-      "type": "loitering",
-      "position": {
-        "lat": -4.5931,
-        "lon": 106.6505
-      },
-      "regions": {
-        "mpa": [],
-        "eez": [
-          "8492"
-        ],
-        "rfmo": [
-          "IWC",
-          "ACAP",
-          "WCPFC",
-          "SEAFDEC",
-          "APFIC"
-        ],
-        "fao": [
-          "71"
-        ],
-        "majorFao": [
-          "71"
-        ],
-        "eez12Nm": [],
-        "highSeas": [],
-        "mpaNoTakePartial": [],
-        "mpaNoTake": [],
-        "ebsa": [],
-        "imma": [],
-        "dukePaa": [],
-        "protectedseas": [
-          "AIHSTREATY9",
-          "AIHSTREATY7",
-          "AIHSTREATY28",
-          "AIHSTREATY36",
-          "AIIDN100",
-          "AIHSTREATY29"
-        ],
-        "hsp": [],
-        "fraGfcmFao": []
-      },
-      "boundingBox": [
-        106.63833333333334,
-        -4.605,
-        106.662665,
-        -4.581123333333333
-      ],
-      "distances": {
-        "startDistanceFromShoreKm": 80,
-        "endDistanceFromShoreKm": 84,
-        "startDistanceFromPortKm": 70.58440625,
-        "endDistanceFromPortKm": 74.1356328125
-      },
-      "vessel": {
-        "id": "26a1ffa0e-e9cc-5e70-40a6-801d180066f0",
-        "name": "DSV LSM PROVIDER",
-        "ssvid": "525001065",
-        "flag": "IDN",
-        "type": "other_non_fishing",
-        "nextPort": {
-          "id": "idn-pabelokan",
-          "flag": "IDN",
-          "name": null,
-          "portVisitEventId": "090aa25260faa84d564367b9fdbaf46a"
-        }
-      },
-      "loitering": {
-        "totalTimeHours": 68.765,
-        "totalDistanceKm": 7.674131908604852,
-        "averageSpeedKnots": 0.060258848755440214,
-        "averageDistanceFromShoreKm": 83.91377309014173
-      }
-    },
-    {
-      "start": "2026-11-14T05:59:01.000Z",
-      "end": "2026-11-17T00:59:29.000Z",
-      "id": "067f0edcb50bdd44063d79c86f372a19",
-      "type": "loitering",
-      "position": {
-        "lat": 6.1466,
-        "lon": 97.1371
-      },
-      "regions": {
-        "mpa": [],
-        "eez": [
-          "8492"
-        ],
-        "rfmo": [
-          "IOTC",
-          "APFIC",
-          "ACAP",
-          "SEAFDEC",
-          "IWC"
-        ],
-        "fao": [
-          "57.1",
-          "57"
-        ],
-        "majorFao": [
-          "57"
-        ],
-        "eez12Nm": [],
-        "highSeas": [],
-        "mpaNoTakePartial": [],
-        "mpaNoTake": [],
-        "ebsa": [],
-        "imma": [],
-        "dukePaa": [],
-        "protectedseas": [
-          "AIHSMA105",
-          "AIHSTREATY28",
-          "AIHSTREATY12",
-          "AIIDN100",
-          "AIHSTREATY36",
-          "AIHSTREATY29"
-        ],
-        "hsp": [],
-        "fraGfcmFao": []
-      },
-      "boundingBox": [
-        96.85461833333333,
-        6.1505366666666665,
-        97.41964666666667,
-        6.14264
-      ],
-      "distances": {
-        "startDistanceFromShoreKm": 97,
-        "endDistanceFromShoreKm": 99,
-        "startDistanceFromPortKm": 102.9207578125,
-        "endDistanceFromPortKm": 102.5921171875
-      },
-      "vessel": {
-        "id": "e68176421-1930-4b5b-8e06-26e85ec6332b",
-        "name": "HMO LEADER",
-        "ssvid": "620999630",
-        "flag": "COM",
-        "type": "cargo",
-        "nextPort": {
-          "id": "are-fujairah",
-          "flag": "ARE",
-          "name": "FUJAIRAH",
-          "portVisitEventId": "cfd4584d7f7d282c682ff8d7db3463a7"
-        }
-      },
-      "loitering": {
-        "totalTimeHours": 67.00777777777778,
-        "totalDistanceKm": 128.4512274535722,
-        "averageSpeedKnots": 1.0350755759400305,
-        "averageDistanceFromShoreKm": 112.40672717663612
-      }
-    },
-    {
-      "start": "2026-11-14T06:56:45.000Z",
-      "end": "2026-11-17T00:46:05.000Z",
-      "id": "b75127e009931dda44d21f4e999c67a9",
-      "type": "loitering",
-      "position": {
-        "lat": -5.181,
-        "lon": 106.332
-      },
-      "regions": {
-        "mpa": [],
-        "eez": [
-          "8492"
-        ],
-        "rfmo": [
-          "APFIC",
-          "ACAP",
-          "IWC",
-          "WCPFC",
-          "SEAFDEC"
-        ],
-        "fao": [
-          "71"
-        ],
-        "majorFao": [
-          "71"
-        ],
-        "eez12Nm": [],
-        "highSeas": [],
-        "mpaNoTakePartial": [],
-        "mpaNoTake": [],
-        "ebsa": [],
-        "imma": [],
-        "dukePaa": [],
-        "protectedseas": [
-          "AIHSTREATY9",
-          "AIIDN100",
-          "AIHSTREATY29",
-          "AIHSTREATY7",
-          "AIHSTREATY36",
-          "AIHSTREATY28"
-        ],
-        "hsp": [],
-        "fraGfcmFao": []
-      },
-      "boundingBox": [
-        106.33019,
-        -5.181665,
-        106.33373333333333,
-        -5.1802616666666665
-      ],
-      "distances": {
-        "startDistanceFromShoreKm": 42,
-        "endDistanceFromShoreKm": 42,
-        "startDistanceFromPortKm": 2.223898681640625,
-        "endDistanceFromPortKm": 2.223898681640625
-      },
-      "vessel": {
-        "id": "9e0e0e25e-e6e4-3a2f-fd03-fd033348cfe1",
-        "name": "SV.PATRA MARINE 3801",
-        "ssvid": "525015905",
-        "flag": "IDN",
-        "type": "other_non_fishing",
-        "nextPort": {
-          "id": null,
-          "flag": null,
-          "name": null,
-          "portVisitEventId": null
-        }
-      },
-      "loitering": {
-        "totalTimeHours": 65.82222222222222,
-        "totalDistanceKm": 1.678323095466594,
-        "averageSpeedKnots": 0.01376772073623652,
-        "averageDistanceFromShoreKm": 42.00350976172553
+        "totalTimeHours": 908.0116666666663,
+        "totalDistanceKm": 77.99392712884581,
+        "averageSpeedKnots": 0.046379747229514566,
+        "averageDistanceFromShoreKm": 71.00571986394124
       }
     },
     {
       "start": "2026-11-14T07:59:59.000Z",
-      "end": "2026-12-20T23:58:45.000Z",
-      "id": "fb2f757c2444f352c9ac22dcc0524fcd",
+      "end": "2026-12-21T23:59:20.000Z",
+      "id": "a1f7f6d7b6c4ca36b2260ddc5a5df301",
       "type": "loitering",
       "position": {
         "lat": 3.2423,
@@ -6116,11 +4807,11 @@
           "8492"
         ],
         "rfmo": [
-          "SEAFDEC",
-          "ACAP",
+          "APFIC",
           "WCPFC",
           "IWC",
-          "APFIC"
+          "SEAFDEC",
+          "ACAP"
         ],
         "fao": [
           "71"
@@ -6137,11 +4828,11 @@
         "dukePaa": [],
         "protectedseas": [
           "AIHSTREATY9",
-          "AIHSTREATY29",
-          "AIHSTREATY7",
-          "AIHSTREATY36",
           "AIIDN100",
-          "AIHSTREATY28"
+          "AIHSTREATY36",
+          "AIHSTREATY28",
+          "AIHSTREATY29",
+          "AIHSTREATY7"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -6149,8 +4840,8 @@
       "boundingBox": [
         104.88939333333333,
         3.2432183333333335,
-        104.88778833333333,
-        3.2413783333333335
+        104.88785333333334,
+        3.241295
       ],
       "distances": {
         "startDistanceFromShoreKm": 79,
@@ -6172,87 +4863,10 @@
         }
       },
       "loitering": {
-        "totalTimeHours": 879.9794444444444,
-        "totalDistanceKm": 73.70547384435919,
-        "averageSpeedKnots": 0.045225797381341186,
-        "averageDistanceFromShoreKm": 78.95056693777985
-      }
-    },
-    {
-      "start": "2026-11-14T08:10:12.000Z",
-      "end": "2026-11-17T02:34:11.000Z",
-      "id": "70dc60ed8e148e16495c32236c98c07a",
-      "type": "loitering",
-      "position": {
-        "lat": -4.34,
-        "lon": 109.9455
-      },
-      "regions": {
-        "mpa": [],
-        "eez": [
-          "8492"
-        ],
-        "rfmo": [
-          "ACAP",
-          "IWC",
-          "WCPFC",
-          "APFIC",
-          "SEAFDEC"
-        ],
-        "fao": [
-          "71"
-        ],
-        "majorFao": [
-          "71"
-        ],
-        "eez12Nm": [],
-        "highSeas": [],
-        "mpaNoTakePartial": [],
-        "mpaNoTake": [],
-        "ebsa": [],
-        "imma": [],
-        "dukePaa": [],
-        "protectedseas": [
-          "AIHSTREATY29",
-          "AIHSTREATY36",
-          "AIHSTREATY9",
-          "AIIDN100",
-          "AIHSTREATY7",
-          "AIHSTREATY28"
-        ],
-        "hsp": [],
-        "fraGfcmFao": []
-      },
-      "boundingBox": [
-        109.93538666666667,
-        -4.349456666666667,
-        109.95558666666666,
-        -4.330616666666667
-      ],
-      "distances": {
-        "startDistanceFromShoreKm": 154,
-        "endDistanceFromShoreKm": 153,
-        "startDistanceFromPortKm": 179.970890625,
-        "endDistanceFromPortKm": 180.364140625
-      },
-      "vessel": {
-        "id": "27f4eb7fe-eb88-fb09-98f0-db4442c397af",
-        "name": "SAMUDRA JAYA",
-        "ssvid": "525900507",
-        "flag": "IDN",
-        "type": "fishing",
-        "nextPort": {
-          "id": null,
-          "flag": null,
-          "name": null,
-          "portVisitEventId": null
-        }
-      },
-      "loitering": {
-        "totalTimeHours": 66.39972222222222,
-        "totalDistanceKm": 10.101798270435637,
-        "averageSpeedKnots": 0.08214695063036717,
-        "averageDistanceFromShoreKm": 153.02961859780203
+        "totalTimeHours": 903.9891666666666,
+        "totalDistanceKm": 78.34939787090809,
+        "averageSpeedKnots": 0.046798448462663594,
+        "averageDistanceFromShoreKm": 78.95187986733282
       }
     },
     {
@@ -6272,9 +4886,9 @@
         "rfmo": [
           "SEAFDEC",
           "APFIC",
-          "IWC",
           "ACAP",
-          "WCPFC"
+          "WCPFC",
+          "IWC"
         ],
         "fao": [
           "71"
@@ -6291,11 +4905,11 @@
         "dukePaa": [],
         "protectedseas": [
           "AIHSTREATY28",
-          "AIHSTREATY36",
-          "AIHSTREATY29",
           "AIHSTREATY9",
-          "AIHSTREATY7",
-          "AIIDN100"
+          "AIHSTREATY36",
+          "AIIDN100",
+          "AIHSTREATY29",
+          "AIHSTREATY7"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -6347,11 +4961,11 @@
           "8492"
         ],
         "rfmo": [
-          "APFIC",
-          "ACAP",
-          "WCPFC",
           "IWC",
-          "SEAFDEC"
+          "WCPFC",
+          "SEAFDEC",
+          "ACAP",
+          "APFIC"
         ],
         "fao": [
           "71"
@@ -6368,11 +4982,11 @@
         "dukePaa": [],
         "protectedseas": [
           "AIHSTREATY28",
+          "AIHSTREATY29",
           "AIHSTREATY7",
-          "AIHSTREATY9",
           "AIIDN100",
-          "AIHSTREATY36",
-          "AIHSTREATY29"
+          "AIHSTREATY9",
+          "AIHSTREATY36"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -6403,10 +5017,10 @@
         }
       },
       "loitering": {
-        "totalTimeHours": 598.9961111111112,
+        "totalTimeHours": 598.9961111111113,
         "totalDistanceKm": 45.17354722668746,
-        "averageSpeedKnots": 0.040721072656102364,
-        "averageDistanceFromShoreKm": 72.37715380821642
+        "averageSpeedKnots": 0.04072107265610236,
+        "averageDistanceFromShoreKm": 72.37715380821639
       }
     },
     {
@@ -6424,11 +5038,11 @@
           "8492"
         ],
         "rfmo": [
-          "APFIC",
-          "WCPFC",
-          "IWC",
+          "SEAFDEC",
           "ACAP",
-          "SEAFDEC"
+          "IWC",
+          "APFIC",
+          "WCPFC"
         ],
         "fao": [
           "71"
@@ -6445,11 +5059,11 @@
         "dukePaa": [],
         "protectedseas": [
           "AIHSTREATY36",
-          "AIHSTREATY28",
+          "AIHSTREATY29",
+          "AIIDN100",
           "AIHSTREATY9",
           "AIHSTREATY7",
-          "AIHSTREATY29",
-          "AIIDN100"
+          "AIHSTREATY28"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -6501,15 +5115,15 @@
           "8492"
         ],
         "rfmo": [
-          "IWC",
           "SEAFDEC",
-          "ACAP",
+          "IOTC",
           "CCSBT",
-          "IOTC"
+          "ACAP",
+          "IWC"
         ],
         "fao": [
-          "57",
-          "57.2"
+          "57.2",
+          "57"
         ],
         "majorFao": [
           "57"
@@ -6524,12 +5138,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY28",
-          "AIIDN100",
-          "AIHSEBSA198",
-          "AIHSMA105",
           "AIHSTREATY12",
-          "AIHSTREATY36"
+          "AIHSEBSA198",
+          "AIIDN100",
+          "AIHSTREATY36",
+          "AIHSMA105",
+          "AIHSTREATY28"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -6567,13 +5181,13 @@
       }
     },
     {
-      "start": "2026-11-14T11:39:42.000Z",
-      "end": "2026-11-17T20:58:42.000Z",
-      "id": "9edd216f5547a3f3527a313a68489a4d",
+      "start": "2026-11-14T14:14:09.000Z",
+      "end": "2026-11-24T23:13:58.000Z",
+      "id": "f338b7dd4593d1dc8a4c5ff06e2e9c16",
       "type": "loitering",
       "position": {
-        "lat": -8.703,
-        "lon": 139.512
+        "lat": -7.2566,
+        "lon": 135.7948
       },
       "regions": {
         "mpa": [],
@@ -6582,8 +5196,8 @@
         ],
         "rfmo": [
           "APFIC",
-          "SEAFDEC",
           "IWC",
+          "SEAFDEC",
           "WCPFC",
           "ACAP"
         ],
@@ -6601,320 +5215,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY7",
           "AIIDN100",
           "AIHSTREATY28",
-          "AIHSTREATY9",
           "AIHSTREATY36",
-          "AIHSTREATY29"
-        ],
-        "hsp": [],
-        "fraGfcmFao": []
-      },
-      "boundingBox": [
-        139.479827,
-        -8.725675,
-        139.54424,
-        -8.680250000000001
-      ],
-      "distances": {
-        "startDistanceFromShoreKm": 63,
-        "endDistanceFromShoreKm": 60,
-        "startDistanceFromPortKm": 100.9795703125,
-        "endDistanceFromPortKm": 92.3595859375
-      },
-      "vessel": {
-        "id": "9a75f51b1-1c21-786e-cfc6-eff2e3fbf711",
-        "name": "KMN TIRTA JAYA INDAH",
-        "ssvid": "525101882",
-        "flag": "IDN",
-        "type": "fishing",
-        "nextPort": {
-          "id": null,
-          "flag": null,
-          "name": null,
-          "portVisitEventId": null
-        }
-      },
-      "loitering": {
-        "totalTimeHours": 81.31666666666666,
-        "totalDistanceKm": 38.97853052681924,
-        "averageSpeedKnots": 0.25882421906123376,
-        "averageDistanceFromShoreKm": 60.38483987945848
-      }
-    },
-    {
-      "start": "2026-11-14T12:55:54.000Z",
-      "end": "2026-11-17T05:21:37.000Z",
-      "id": "823eea04014f0e8660ce9e5e3a46df78",
-      "type": "loitering",
-      "position": {
-        "lat": -3.8364,
-        "lon": 109.7519
-      },
-      "regions": {
-        "mpa": [],
-        "eez": [
-          "8492"
-        ],
-        "rfmo": [
-          "ACAP",
-          "IWC",
-          "WCPFC",
-          "SEAFDEC",
-          "APFIC"
-        ],
-        "fao": [
-          "71"
-        ],
-        "majorFao": [
-          "71"
-        ],
-        "eez12Nm": [],
-        "highSeas": [],
-        "mpaNoTakePartial": [],
-        "mpaNoTake": [],
-        "ebsa": [],
-        "imma": [],
-        "dukePaa": [],
-        "protectedseas": [
-          "AIHSTREATY28",
-          "AIHSTREATY9",
-          "AIHSTREATY7",
-          "AIHSTREATY29",
-          "AIIDN100",
-          "AIHSTREATY36"
-        ],
-        "hsp": [],
-        "fraGfcmFao": []
-      },
-      "boundingBox": [
-        109.739868,
-        -3.824595,
-        109.763955,
-        -3.84823
-      ],
-      "distances": {
-        "startDistanceFromShoreKm": 111,
-        "endDistanceFromShoreKm": 111,
-        "startDistanceFromPortKm": 148.617484375,
-        "endDistanceFromPortKm": 150.33534375
-      },
-      "vessel": {
-        "id": "813a07890-0934-f0ed-6e34-22587773942c",
-        "name": "UMBAL SELAT MANDIRI",
-        "ssvid": "525100593",
-        "flag": "IDN",
-        "type": "insufficient_data",
-        "nextPort": {
-          "id": null,
-          "flag": null,
-          "name": null,
-          "portVisitEventId": null
-        }
-      },
-      "loitering": {
-        "totalTimeHours": 64.42861111111111,
-        "totalDistanceKm": 27.988317578236877,
-        "averageSpeedKnots": 0.23456166806988923,
-        "averageDistanceFromShoreKm": 111.79975918014118
-      }
-    },
-    {
-      "start": "2026-11-14T12:58:21.000Z",
-      "end": "2026-11-17T07:59:20.000Z",
-      "id": "ad24ab597688461778b33bb5514084a4",
-      "type": "loitering",
-      "position": {
-        "lat": 4.4567,
-        "lon": 106.7129
-      },
-      "regions": {
-        "mpa": [],
-        "eez": [
-          "8492"
-        ],
-        "rfmo": [
-          "APFIC",
-          "IWC",
-          "ACAP",
-          "SEAFDEC",
-          "WCPFC"
-        ],
-        "fao": [
-          "71"
-        ],
-        "majorFao": [
-          "71"
-        ],
-        "eez12Nm": [],
-        "highSeas": [],
-        "mpaNoTakePartial": [],
-        "mpaNoTake": [],
-        "ebsa": [],
-        "imma": [],
-        "dukePaa": [],
-        "protectedseas": [
-          "AIHSTREATY29",
-          "AIHSTREATY9",
-          "AIHSTREATY28",
-          "AIIDN100",
-          "AIHSTREATY7",
-          "AIHSTREATY36"
-        ],
-        "hsp": [],
-        "fraGfcmFao": []
-      },
-      "boundingBox": [
-        106.71217333333334,
-        4.454976666666667,
-        106.713555,
-        4.458493333333333
-      ],
-      "distances": {
-        "startDistanceFromShoreKm": 112,
-        "endDistanceFromShoreKm": 112,
-        "startDistanceFromPortKm": 131.080484375,
-        "endDistanceFromPortKm": 131.080484375
-      },
-      "vessel": {
-        "id": "233d9e34a-aedb-4498-e591-f3c6feef5fea",
-        "name": "LOGINDO SERVEWELL S",
-        "ssvid": "525016528",
-        "flag": "IDN",
-        "type": "other_non_fishing",
-        "nextPort": {
-          "id": "idn-idn-358",
-          "flag": "IDN",
-          "name": "IDN-358",
-          "portVisitEventId": "621e6468fad835dcdfde37c5eee13503"
-        }
-      },
-      "loitering": {
-        "totalTimeHours": 67.0163888888889,
-        "totalDistanceKm": 117.4248226489323,
-        "averageSpeedKnots": 0.9461018854506642,
-        "averageDistanceFromShoreKm": 113.71070164584926
-      }
-    },
-    {
-      "start": "2026-11-14T13:10:51.000Z",
-      "end": "2026-11-17T15:38:49.000Z",
-      "id": "cf6decc1558c600066ffc38ca12f6789",
-      "type": "loitering",
-      "position": {
-        "lat": -8.456,
-        "lon": 136.8117
-      },
-      "regions": {
-        "mpa": [],
-        "eez": [
-          "8492"
-        ],
-        "rfmo": [
-          "WCPFC",
-          "ACAP",
-          "SEAFDEC",
-          "IWC",
-          "APFIC"
-        ],
-        "fao": [
-          "71"
-        ],
-        "majorFao": [
-          "71"
-        ],
-        "eez12Nm": [],
-        "highSeas": [],
-        "mpaNoTakePartial": [],
-        "mpaNoTake": [],
-        "ebsa": [],
-        "imma": [],
-        "dukePaa": [],
-        "protectedseas": [
-          "AIHSTREATY28",
-          "AIHSTREATY9",
           "AIHSTREATY29",
           "AIHSTREATY7",
-          "AIIDN100",
-          "AIHSTREATY36"
-        ],
-        "hsp": [],
-        "fraGfcmFao": []
-      },
-      "boundingBox": [
-        136.557768,
-        -8.480863,
-        137.06567333333334,
-        -8.431081666666667
-      ],
-      "distances": {
-        "startDistanceFromShoreKm": 117,
-        "endDistanceFromShoreKm": 61,
-        "startDistanceFromPortKm": 177.6993125,
-        "endDistanceFromPortKm": 127.551234375
-      },
-      "vessel": {
-        "id": "090da829a-a1ca-c720-c802-cbb5786043ca",
-        "name": null,
-        "ssvid": "994171350",
-        "flag": null,
-        "type": "gear",
-        "nextPort": {
-          "id": null,
-          "flag": null,
-          "name": null,
-          "portVisitEventId": null
-        }
-      },
-      "loitering": {
-        "totalTimeHours": 74.46611111111112,
-        "totalDistanceKm": 110.19297355544741,
-        "averageSpeedKnots": 0.7990137376114773,
-        "averageDistanceFromShoreKm": 104.17649976873781
-      }
-    },
-    {
-      "start": "2026-11-14T14:14:09.000Z",
-      "end": "2026-11-24T23:13:58.000Z",
-      "id": "f338b7dd4593d1dc8a4c5ff06e2e9c16",
-      "type": "loitering",
-      "position": {
-        "lat": -7.2566,
-        "lon": 135.7948
-      },
-      "regions": {
-        "mpa": [],
-        "eez": [
-          "8492"
-        ],
-        "rfmo": [
-          "ACAP",
-          "IWC",
-          "SEAFDEC",
-          "WCPFC",
-          "APFIC"
-        ],
-        "fao": [
-          "71"
-        ],
-        "majorFao": [
-          "71"
-        ],
-        "eez12Nm": [],
-        "highSeas": [],
-        "mpaNoTakePartial": [],
-        "mpaNoTake": [],
-        "ebsa": [],
-        "imma": [],
-        "dukePaa": [],
-        "protectedseas": [
-          "AIHSTREATY7",
-          "AIHSTREATY9",
-          "AIHSTREATY29",
-          "AIHSTREATY36",
-          "AIHSTREATY28",
-          "AIIDN100"
+          "AIHSTREATY9"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -6945,20 +5251,20 @@
         }
       },
       "loitering": {
-        "totalTimeHours": 248.9969444444444,
-        "totalDistanceKm": 189.25986488126165,
+        "totalTimeHours": 248.99694444444444,
+        "totalDistanceKm": 189.25986488126168,
         "averageSpeedKnots": 0.4104152839777078,
-        "averageDistanceFromShoreKm": 136.0309935774936
+        "averageDistanceFromShoreKm": 136.03099357749355
       }
     },
     {
-      "start": "2026-11-14T16:13:30.000Z",
-      "end": "2026-11-17T01:03:55.000Z",
-      "id": "0edf4e0ff8a826e0708555ba6d687c28",
+      "start": "2026-11-14T20:59:48.000Z",
+      "end": "2026-11-18T20:59:21.000Z",
+      "id": "35d665818d28b265be86315ecfec8c9a",
       "type": "loitering",
       "position": {
-        "lat": -5.7342,
-        "lon": 107.8467
+        "lat": 2.2886,
+        "lon": 105.3155
       },
       "regions": {
         "mpa": [],
@@ -6966,9 +5272,9 @@
           "8492"
         ],
         "rfmo": [
-          "ACAP",
           "APFIC",
           "SEAFDEC",
+          "ACAP",
           "IWC",
           "WCPFC"
         ],
@@ -6987,246 +5293,11 @@
         "dukePaa": [],
         "protectedseas": [
           "AIHSTREATY29",
+          "AIHSTREATY7",
+          "AIHSTREATY28",
+          "AIIDN100",
           "AIHSTREATY9",
-          "AIHSTREATY7",
-          "AIHSTREATY36",
-          "AIHSTREATY28",
-          "AIIDN100"
-        ],
-        "hsp": [],
-        "fraGfcmFao": []
-      },
-      "boundingBox": [
-        107.85333333333334,
-        -5.735,
-        107.84,
-        -5.733333333333333
-      ],
-      "distances": {
-        "startDistanceFromShoreKm": 49,
-        "endDistanceFromShoreKm": 49,
-        "startDistanceFromPortKm": 19.40333984375,
-        "endDistanceFromPortKm": 19.870724609375
-      },
-      "vessel": {
-        "id": "9451c431a-a70c-305c-197a-6214b8f24f54",
-        "name": "MT QUEEN QADARIAH",
-        "ssvid": "525301823",
-        "flag": "IDN",
-        "type": "other_non_fishing",
-        "nextPort": {
-          "id": "idn-suralaya",
-          "flag": "IDN",
-          "name": null,
-          "portVisitEventId": "1190f9a7fff9b534076622f3070ac4ec"
-        }
-      },
-      "loitering": {
-        "totalTimeHours": 56.84027777777778,
-        "totalDistanceKm": 4.508745890814237,
-        "averageSpeedKnots": 0.042831036616608247,
-        "averageDistanceFromShoreKm": 49
-      }
-    },
-    {
-      "start": "2026-11-14T17:48:02.000Z",
-      "end": "2026-11-17T11:01:04.000Z",
-      "id": "057ab0586810f9931a1e2172cb09acb7",
-      "type": "loitering",
-      "position": {
-        "lat": -7.8137,
-        "lon": 103.3988
-      },
-      "regions": {
-        "mpa": [],
-        "eez": [
-          "8492"
-        ],
-        "rfmo": [
-          "IOTC",
-          "ACAP",
-          "SEAFDEC",
-          "IWC"
-        ],
-        "fao": [
-          "57",
-          "57.2"
-        ],
-        "majorFao": [
-          "57"
-        ],
-        "eez12Nm": [],
-        "highSeas": [],
-        "mpaNoTakePartial": [],
-        "mpaNoTake": [],
-        "ebsa": [
-          "NEIO_9"
-        ],
-        "imma": [],
-        "dukePaa": [],
-        "protectedseas": [
-          "AIIDN100",
-          "AIHSTREATY28",
-          "AIHSTREATY12",
-          "AIHSEBSA198",
-          "AIHSMA105",
           "AIHSTREATY36"
-        ],
-        "hsp": [],
-        "fraGfcmFao": []
-      },
-      "boundingBox": [
-        103.31444666666667,
-        -7.860998333333334,
-        103.48315333333333,
-        -7.7663166666666665
-      ],
-      "distances": {
-        "startDistanceFromShoreKm": 240,
-        "endDistanceFromShoreKm": 219,
-        "startDistanceFromPortKm": 291.23390625,
-        "endDistanceFromPortKm": 272.62996875
-      },
-      "vessel": {
-        "id": "5e078e2fe-e9a3-f42b-8a25-a1b31a16c5c8",
-        "name": "SHL 9 WARAWIRI",
-        "ssvid": "525181026",
-        "flag": "IDN",
-        "type": "insufficient_data",
-        "nextPort": {
-          "id": null,
-          "flag": null,
-          "name": null,
-          "portVisitEventId": null
-        }
-      },
-      "loitering": {
-        "totalTimeHours": 65.21722222222223,
-        "totalDistanceKm": 51.676642105980264,
-        "averageSpeedKnots": 0.4278494780074025,
-        "averageDistanceFromShoreKm": 235.40197667843273
-      }
-    },
-    {
-      "start": "2026-11-14T18:51:00.000Z",
-      "end": "2026-11-17T15:18:49.000Z",
-      "id": "ca502a22f64dc847aecc752a3c251bfd",
-      "type": "loitering",
-      "position": {
-        "lat": 2.4144,
-        "lon": 105.3535
-      },
-      "regions": {
-        "mpa": [],
-        "eez": [
-          "8492"
-        ],
-        "rfmo": [
-          "ACAP",
-          "APFIC",
-          "SEAFDEC",
-          "WCPFC",
-          "IWC"
-        ],
-        "fao": [
-          "71"
-        ],
-        "majorFao": [
-          "71"
-        ],
-        "eez12Nm": [
-          "8492"
-        ],
-        "highSeas": [],
-        "mpaNoTakePartial": [],
-        "mpaNoTake": [],
-        "ebsa": [],
-        "imma": [],
-        "dukePaa": [],
-        "protectedseas": [
-          "AIHSTREATY9",
-          "AIHSTREATY7",
-          "AIIDN100",
-          "AIHSTREATY28",
-          "AIHSTREATY29",
-          "AIHSTREATY36"
-        ],
-        "hsp": [],
-        "fraGfcmFao": []
-      },
-      "boundingBox": [
-        105.35057333333333,
-        2.411156666666667,
-        105.35641333333334,
-        2.4176633333333335
-      ],
-      "distances": {
-        "startDistanceFromShoreKm": 62,
-        "endDistanceFromShoreKm": 62,
-        "startDistanceFromPortKm": 128.1234609375,
-        "endDistanceFromPortKm": 128.1234609375
-      },
-      "vessel": {
-        "id": "75695c91a-abd6-9f48-4328-5a1c6863c7a0",
-        "name": "KM   T  J   R",
-        "ssvid": "525168168",
-        "flag": "IDN",
-        "type": "fishing",
-        "nextPort": {
-          "id": null,
-          "flag": null,
-          "name": null,
-          "portVisitEventId": null
-        }
-      },
-      "loitering": {
-        "totalTimeHours": 68.4636111111111,
-        "totalDistanceKm": 15.202471867205238,
-        "averageSpeedKnots": 0.11989840998482625,
-        "averageDistanceFromShoreKm": 62.26461471406
-      }
-    },
-    {
-      "start": "2026-11-14T20:59:48.000Z",
-      "end": "2026-11-18T20:59:21.000Z",
-      "id": "35d665818d28b265be86315ecfec8c9a",
-      "type": "loitering",
-      "position": {
-        "lat": 2.2886,
-        "lon": 105.3155
-      },
-      "regions": {
-        "mpa": [],
-        "eez": [
-          "8492"
-        ],
-        "rfmo": [
-          "WCPFC",
-          "SEAFDEC",
-          "IWC",
-          "APFIC",
-          "ACAP"
-        ],
-        "fao": [
-          "71"
-        ],
-        "majorFao": [
-          "71"
-        ],
-        "eez12Nm": [],
-        "highSeas": [],
-        "mpaNoTakePartial": [],
-        "mpaNoTake": [],
-        "ebsa": [],
-        "imma": [],
-        "dukePaa": [],
-        "protectedseas": [
-          "AIIDN100",
-          "AIHSTREATY36",
-          "AIHSTREATY7",
-          "AIHSTREATY29",
-          "AIHSTREATY28",
-          "AIHSTREATY9"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -7278,11 +5349,11 @@
           "8492"
         ],
         "rfmo": [
-          "IWC",
-          "ACAP",
-          "SEAFDEC",
           "APFIC",
-          "WCPFC"
+          "WCPFC",
+          "ACAP",
+          "IWC",
+          "SEAFDEC"
         ],
         "fao": [
           "71"
@@ -7300,12 +5371,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY9",
+          "AIHSTREATY28",
           "AIHSTREATY29",
           "AIHSTREATY7",
+          "AIHSTREATY36",
           "AIIDN100",
-          "AIHSTREATY28",
-          "AIHSTREATY36"
+          "AIHSTREATY9"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -7359,9 +5430,9 @@
         "rfmo": [
           "WCPFC",
           "SEAFDEC",
+          "IWC",
           "ACAP",
-          "APFIC",
-          "IWC"
+          "APFIC"
         ],
         "fao": [
           "71"
@@ -7378,10 +5449,10 @@
         "dukePaa": [],
         "protectedseas": [
           "AIHSTREATY9",
-          "AIHSTREATY29",
-          "AIIDN100",
-          "AIHSTREATY28",
           "AIHSTREATY36",
+          "AIIDN100",
+          "AIHSTREATY29",
+          "AIHSTREATY28",
           "AIHSTREATY7"
         ],
         "hsp": [],
@@ -7420,13 +5491,13 @@
       }
     },
     {
-      "start": "2026-11-14T22:22:23.000Z",
-      "end": "2026-11-17T16:49:18.000Z",
-      "id": "320cb03b18942af25e9781bd9a3d5836",
+      "start": "2026-11-14T23:58:51.000Z",
+      "end": "2026-11-20T23:07:10.000Z",
+      "id": "059e5fc45c50f6ade6d76e1f32632ed0",
       "type": "loitering",
       "position": {
-        "lat": 1.563,
-        "lon": 105.4481
+        "lat": -3.9885,
+        "lon": 110.2657
       },
       "regions": {
         "mpa": [],
@@ -7434,86 +5505,9 @@
           "8492"
         ],
         "rfmo": [
-          "IWC",
-          "APFIC",
-          "ACAP",
-          "SEAFDEC",
-          "WCPFC"
-        ],
-        "fao": [
-          "71"
-        ],
-        "majorFao": [
-          "71"
-        ],
-        "eez12Nm": [],
-        "highSeas": [],
-        "mpaNoTakePartial": [],
-        "mpaNoTake": [],
-        "ebsa": [],
-        "imma": [],
-        "dukePaa": [],
-        "protectedseas": [
-          "AIHSTREATY7",
-          "AIHSTREATY36",
-          "AIHSTREATY28",
-          "AIHSTREATY29",
-          "AIIDN100",
-          "AIHSTREATY9"
-        ],
-        "hsp": [],
-        "fraGfcmFao": []
-      },
-      "boundingBox": [
-        105.36414666666667,
-        1.8035666666666668,
-        105.532087,
-        1.3224770000000001
-      ],
-      "distances": {
-        "startDistanceFromShoreKm": 104,
-        "endDistanceFromShoreKm": 81,
-        "startDistanceFromPortKm": 94.893609375,
-        "endDistanceFromPortKm": 106.0780859375
-      },
-      "vessel": {
-        "id": "d0761c142-231f-a38d-793f-8293833372c3",
-        "name": null,
-        "ssvid": "525111000",
-        "flag": "IDN",
-        "type": "fishing",
-        "nextPort": {
-          "id": null,
-          "flag": null,
-          "name": null,
-          "portVisitEventId": null
-        }
-      },
-      "loitering": {
-        "totalTimeHours": 66.44861111111112,
-        "totalDistanceKm": 80.69600021060495,
-        "averageSpeedKnots": 0.6557300987453558,
-        "averageDistanceFromShoreKm": 80.68271469287741
-      }
-    },
-    {
-      "start": "2026-11-14T22:58:15.000Z",
-      "end": "2026-11-17T14:38:42.000Z",
-      "id": "2265b9828fee5331cee0934cc107395f",
-      "type": "loitering",
-      "position": {
-        "lat": -3.8913,
-        "lon": 109.9106
-      },
-      "regions": {
-        "mpa": [],
-        "eez": [
-          "8492"
-        ],
-        "rfmo": [
-          "APFIC",
-          "ACAP",
           "WCPFC",
+          "ACAP",
+          "APFIC",
           "SEAFDEC",
           "IWC"
         ],
@@ -7531,168 +5525,12 @@
         "imma": [],
         "dukePaa": [],
         "protectedseas": [
-          "AIHSTREATY29",
-          "AIHSTREATY28",
-          "AIHSTREATY9",
-          "AIHSTREATY7",
-          "AIIDN100",
-          "AIHSTREATY36"
-        ],
-        "hsp": [],
-        "fraGfcmFao": []
-      },
-      "boundingBox": [
-        109.896443,
-        -3.868623,
-        109.924712,
-        -3.91407
-      ],
-      "distances": {
-        "startDistanceFromShoreKm": 106,
-        "endDistanceFromShoreKm": 110,
-        "startDistanceFromPortKm": 151.326953125,
-        "endDistanceFromPortKm": 156.8005625
-      },
-      "vessel": {
-        "id": "98c5cb3ef-fbc6-534c-3121-0e5bb8f1b40e",
-        "name": "UMBALE BANG DJ-30%",
-        "ssvid": "254101502",
-        "flag": "MCO",
-        "type": "inactive",
-        "nextPort": {
-          "id": null,
-          "flag": null,
-          "name": null,
-          "portVisitEventId": null
-        }
-      },
-      "loitering": {
-        "totalTimeHours": 63.67416666666667,
-        "totalDistanceKm": 34.854304596422054,
-        "averageSpeedKnots": 0.29556443188456094,
-        "averageDistanceFromShoreKm": 108.82004540664737
-      }
-    },
-    {
-      "start": "2026-11-14T22:59:50.000Z",
-      "end": "2026-11-17T12:21:45.000Z",
-      "id": "943c0ef8b292ae365e835c92fcf94007",
-      "type": "loitering",
-      "position": {
-        "lat": 2.4281,
-        "lon": 105.3364
-      },
-      "regions": {
-        "mpa": [],
-        "eez": [
-          "8492"
-        ],
-        "rfmo": [
-          "IWC",
-          "APFIC",
-          "ACAP",
-          "SEAFDEC",
-          "WCPFC"
-        ],
-        "fao": [
-          "71"
-        ],
-        "majorFao": [
-          "71"
-        ],
-        "eez12Nm": [
-          "8492"
-        ],
-        "highSeas": [],
-        "mpaNoTakePartial": [],
-        "mpaNoTake": [],
-        "ebsa": [],
-        "imma": [],
-        "dukePaa": [],
-        "protectedseas": [
-          "AIHSTREATY29",
-          "AIHSTREATY28",
-          "AIHSTREATY9",
-          "AIIDN100",
-          "AIHSTREATY7",
-          "AIHSTREATY36"
-        ],
-        "hsp": [],
-        "fraGfcmFao": []
-      },
-      "boundingBox": [
-        105.302055,
-        2.495907,
-        105.370823,
-        2.360283
-      ],
-      "distances": {
-        "startDistanceFromShoreKm": 59,
-        "endDistanceFromShoreKm": 64,
-        "startDistanceFromPortKm": 130.8244765625,
-        "endDistanceFromPortKm": 125.9177890625
-      },
-      "vessel": {
-        "id": "da31753e6-65bd-0650-4172-e670512e46fd",
-        "name": null,
-        "ssvid": "525202133",
-        "flag": "IDN",
-        "type": "inactive",
-        "nextPort": {
-          "id": null,
-          "flag": null,
-          "name": null,
-          "portVisitEventId": null
-        }
-      },
-      "loitering": {
-        "totalTimeHours": 61.36527777777778,
-        "totalDistanceKm": 44.925505746093684,
-        "averageSpeedKnots": 0.3953022516110402,
-        "averageDistanceFromShoreKm": 62.90013422374784
-      }
-    },
-    {
-      "start": "2026-11-14T23:58:51.000Z",
-      "end": "2026-11-20T23:07:10.000Z",
-      "id": "059e5fc45c50f6ade6d76e1f32632ed0",
-      "type": "loitering",
-      "position": {
-        "lat": -3.9885,
-        "lon": 110.2657
-      },
-      "regions": {
-        "mpa": [],
-        "eez": [
-          "8492"
-        ],
-        "rfmo": [
-          "IWC",
-          "SEAFDEC",
-          "ACAP",
-          "WCPFC",
-          "APFIC"
-        ],
-        "fao": [
-          "71"
-        ],
-        "majorFao": [
-          "71"
-        ],
-        "eez12Nm": [],
-        "highSeas": [],
-        "mpaNoTakePartial": [],
-        "mpaNoTake": [],
-        "ebsa": [],
-        "imma": [],
-        "dukePaa": [],
-        "protectedseas": [
           "AIHSTREATY36",
           "AIHSTREATY9",
-          "AIHSTREATY29",
           "AIHSTREATY7",
-          "AIIDN100",
-          "AIHSTREATY28"
+          "AIHSTREATY29",
+          "AIHSTREATY28",
+          "AIIDN100"
         ],
         "hsp": [],
         "fraGfcmFao": []
@@ -7727,6 +5565,2169 @@
         "totalDistanceKm": 130.9778338059108,
         "averageSpeedKnots": 0.49408312625372935,
         "averageDistanceFromShoreKm": 112.04674453216256
+      }
+    },
+    {
+      "start": "2026-11-15T00:00:00.000Z",
+      "end": "2026-11-22T09:58:32.000Z",
+      "id": "3274028d9cd7198edc01d11ab2f74f6c",
+      "type": "loitering",
+      "position": {
+        "lat": 5.2313,
+        "lon": 105.5852
+      },
+      "regions": {
+        "mpa": [],
+        "eez": [
+          "8492"
+        ],
+        "rfmo": [
+          "APFIC",
+          "WCPFC",
+          "IWC",
+          "SEAFDEC",
+          "ACAP"
+        ],
+        "fao": [
+          "71"
+        ],
+        "majorFao": [
+          "71"
+        ],
+        "eez12Nm": [],
+        "highSeas": [],
+        "mpaNoTakePartial": [],
+        "mpaNoTake": [],
+        "ebsa": [],
+        "imma": [],
+        "dukePaa": [],
+        "protectedseas": [
+          "AIHSTREATY28",
+          "AIIDN100",
+          "AIHSTREATY29",
+          "AIHSTREATY9",
+          "AIHSTREATY36",
+          "AIHSTREATY7"
+        ],
+        "hsp": [],
+        "fraGfcmFao": []
+      },
+      "boundingBox": [
+        105.57333333333334,
+        5.238333333333333,
+        105.59706,
+        5.22432
+      ],
+      "distances": {
+        "startDistanceFromShoreKm": 211,
+        "endDistanceFromShoreKm": 210,
+        "startDistanceFromPortKm": 94.1827890625,
+        "endDistanceFromPortKm": 96.364796875
+      },
+      "vessel": {
+        "id": "4aec38512-26b2-2931-448d-35579e1653a5",
+        "name": "SK CARINA",
+        "ssvid": "525018475",
+        "flag": "IDN",
+        "type": "other_non_fishing",
+        "nextPort": {
+          "id": "idn-idn-358",
+          "flag": "IDN",
+          "name": "IDN-358",
+          "portVisitEventId": "75dad7ef59f392ae1fab0c48341a48ac"
+        }
+      },
+      "loitering": {
+        "totalTimeHours": 177.97555555555556,
+        "totalDistanceKm": 143.23872619519753,
+        "averageSpeedKnots": 0.4345693681696963,
+        "averageDistanceFromShoreKm": 210.16829165441246
+      }
+    },
+    {
+      "start": "2026-11-15T00:59:55.000Z",
+      "end": "2026-11-18T12:56:15.000Z",
+      "id": "f5bbe784fa9c39daed66f85f35ae286a",
+      "type": "loitering",
+      "position": {
+        "lat": 2.1577,
+        "lon": 105.2741
+      },
+      "regions": {
+        "mpa": [],
+        "eez": [
+          "8492"
+        ],
+        "rfmo": [
+          "SEAFDEC",
+          "WCPFC",
+          "APFIC",
+          "IWC",
+          "ACAP"
+        ],
+        "fao": [
+          "71"
+        ],
+        "majorFao": [
+          "71"
+        ],
+        "eez12Nm": [],
+        "highSeas": [],
+        "mpaNoTakePartial": [],
+        "mpaNoTake": [],
+        "ebsa": [],
+        "imma": [],
+        "dukePaa": [],
+        "protectedseas": [
+          "AIIDN100",
+          "AIHSTREATY9",
+          "AIHSTREATY36",
+          "AIHSTREATY7",
+          "AIHSTREATY28",
+          "AIHSTREATY29"
+        ],
+        "hsp": [],
+        "fraGfcmFao": []
+      },
+      "boundingBox": [
+        105.252727,
+        2.366488,
+        105.2955,
+        1.9488233333333334
+      ],
+      "distances": {
+        "startDistanceFromShoreKm": 73,
+        "endDistanceFromShoreKm": 100,
+        "startDistanceFromPortKm": 116.376546875,
+        "endDistanceFromPortKm": 92.54225
+      },
+      "vessel": {
+        "id": "693f10a54-4806-a15d-54e4-d041ceab4375",
+        "name": "REZEKI BARU",
+        "ssvid": "525777770",
+        "flag": "IDN",
+        "type": "gear",
+        "nextPort": {
+          "id": "idn-tanjungbalaikarimun",
+          "flag": "IDN",
+          "name": "TANJUNG BALAI KARIMUN",
+          "portVisitEventId": "2b3caa0c1739860689a9f53e72eb81cb"
+        }
+      },
+      "loitering": {
+        "totalTimeHours": 83.93888888888888,
+        "totalDistanceKm": 71.1425517197754,
+        "averageSpeedKnots": 0.45764133079176744,
+        "averageDistanceFromShoreKm": 87.70050311042249
+      }
+    },
+    {
+      "start": "2026-11-15T01:43:29.000Z",
+      "end": "2026-11-21T02:08:29.000Z",
+      "id": "88297e9cc55b11efa5ad7c41eb9709c3",
+      "type": "loitering",
+      "position": {
+        "lat": -9.1858,
+        "lon": 137.5013
+      },
+      "regions": {
+        "mpa": [],
+        "eez": [
+          "8492"
+        ],
+        "rfmo": [
+          "ACAP",
+          "SEAFDEC",
+          "APFIC",
+          "WCPFC",
+          "IWC"
+        ],
+        "fao": [
+          "71"
+        ],
+        "majorFao": [
+          "71"
+        ],
+        "eez12Nm": [],
+        "highSeas": [],
+        "mpaNoTakePartial": [],
+        "mpaNoTake": [],
+        "ebsa": [],
+        "imma": [],
+        "dukePaa": [],
+        "protectedseas": [
+          "AIHSTREATY36",
+          "AIHSTREATY29",
+          "AIIDN100",
+          "AIHSTREATY7",
+          "AIHSTREATY28",
+          "AIHSTREATY9"
+        ],
+        "hsp": [],
+        "fraGfcmFao": []
+      },
+      "boundingBox": [
+        137.420752,
+        -9.323217,
+        137.581788,
+        -9.048462
+      ],
+      "distances": {
+        "startDistanceFromShoreKm": 102,
+        "endDistanceFromShoreKm": 69,
+        "startDistanceFromPortKm": 187.91059375,
+        "endDistanceFromPortKm": 152.918640625
+      },
+      "vessel": {
+        "id": "60e3b84fd-d558-d688-e8d4-a5548d330cb2",
+        "name": "994113605         9V",
+        "ssvid": "994113605",
+        "flag": null,
+        "type": "gear",
+        "nextPort": {
+          "id": null,
+          "flag": null,
+          "name": null,
+          "portVisitEventId": null
+        }
+      },
+      "loitering": {
+        "totalTimeHours": 144.41666666666669,
+        "totalDistanceKm": 110.52945892063116,
+        "averageSpeedKnots": 0.41325654928891886,
+        "averageDistanceFromShoreKm": 78.46398501751673
+      }
+    },
+    {
+      "start": "2026-11-15T01:54:16.000Z",
+      "end": "2026-11-18T21:59:06.000Z",
+      "id": "5f8f85f9d8bfe1b02328523e2c814b70",
+      "type": "loitering",
+      "position": {
+        "lat": 2.4088,
+        "lon": 105.3364
+      },
+      "regions": {
+        "mpa": [],
+        "eez": [
+          "8492"
+        ],
+        "rfmo": [
+          "ACAP",
+          "WCPFC",
+          "IWC",
+          "APFIC",
+          "SEAFDEC"
+        ],
+        "fao": [
+          "71"
+        ],
+        "majorFao": [
+          "71"
+        ],
+        "eez12Nm": [
+          "8492"
+        ],
+        "highSeas": [],
+        "mpaNoTakePartial": [],
+        "mpaNoTake": [],
+        "ebsa": [],
+        "imma": [],
+        "dukePaa": [],
+        "protectedseas": [
+          "AIIDN100",
+          "AIHSTREATY28",
+          "AIHSTREATY36",
+          "AIHSTREATY29",
+          "AIHSTREATY9",
+          "AIHSTREATY7"
+        ],
+        "hsp": [],
+        "fraGfcmFao": []
+      },
+      "boundingBox": [
+        105.34173333333334,
+        2.497585,
+        105.331087,
+        2.320113
+      ],
+      "distances": {
+        "startDistanceFromShoreKm": 56,
+        "endDistanceFromShoreKm": 71,
+        "startDistanceFromPortKm": 128.0616015625,
+        "endDistanceFromPortKm": 119.6386640625
+      },
+      "vessel": {
+        "id": "9a836d0aa-aae6-5158-097f-971ee181273d",
+        "name": null,
+        "ssvid": "525202123",
+        "flag": "IDN",
+        "type": "insufficient_data",
+        "nextPort": {
+          "id": "idn-tanjungbalaikarimun",
+          "flag": "IDN",
+          "name": "TANJUNG BALAI KARIMUN",
+          "portVisitEventId": "d4a8c3947ffb5db8ceab76b34c2b9c8f"
+        }
+      },
+      "loitering": {
+        "totalTimeHours": 92.08055555555555,
+        "totalDistanceKm": 33.60424335100803,
+        "averageSpeedKnots": 0.19705397858303653,
+        "averageDistanceFromShoreKm": 56.99514430421358
+      }
+    },
+    {
+      "start": "2026-11-15T02:55:59.000Z",
+      "end": "2026-11-20T20:49:35.000Z",
+      "id": "812699cbb8149296656be3b6fcdaa7d6",
+      "type": "loitering",
+      "position": {
+        "lat": -9.1899,
+        "lon": 137.4609
+      },
+      "regions": {
+        "mpa": [],
+        "eez": [
+          "8492"
+        ],
+        "rfmo": [
+          "ACAP",
+          "SEAFDEC",
+          "IWC",
+          "APFIC",
+          "WCPFC"
+        ],
+        "fao": [
+          "71"
+        ],
+        "majorFao": [
+          "71"
+        ],
+        "eez12Nm": [],
+        "highSeas": [],
+        "mpaNoTakePartial": [],
+        "mpaNoTake": [],
+        "ebsa": [],
+        "imma": [],
+        "dukePaa": [],
+        "protectedseas": [
+          "AIHSTREATY29",
+          "AIHSTREATY28",
+          "AIIDN100",
+          "AIHSTREATY7",
+          "AIHSTREATY9",
+          "AIHSTREATY36"
+        ],
+        "hsp": [],
+        "fraGfcmFao": []
+      },
+      "boundingBox": [
+        137.35857,
+        -9.370707,
+        137.563323,
+        -9.009117
+      ],
+      "distances": {
+        "startDistanceFromShoreKm": 110,
+        "endDistanceFromShoreKm": 65,
+        "startDistanceFromPortKm": 195.7275625,
+        "endDistanceFromPortKm": 149.30521875
+      },
+      "vessel": {
+        "id": "d1d580a16-6360-2e85-7a7a-39c6b04ac6bc",
+        "name": "994113606         9V",
+        "ssvid": "994113606",
+        "flag": null,
+        "type": "gear",
+        "nextPort": {
+          "id": null,
+          "flag": null,
+          "name": null,
+          "portVisitEventId": null
+        }
+      },
+      "loitering": {
+        "totalTimeHours": 137.89333333333332,
+        "totalDistanceKm": 141.22432108361144,
+        "averageSpeedKnots": 0.5530001424954911,
+        "averageDistanceFromShoreKm": 76.9726834397089
+      }
+    },
+    {
+      "start": "2026-11-15T03:42:12.000Z",
+      "end": "2026-11-20T00:09:28.000Z",
+      "id": "e101c88d95ac9849e38413cf3f4b7065",
+      "type": "loitering",
+      "position": {
+        "lat": -8.8303,
+        "lon": 136.5528
+      },
+      "regions": {
+        "mpa": [],
+        "eez": [
+          "8492"
+        ],
+        "rfmo": [
+          "IWC",
+          "APFIC",
+          "WCPFC",
+          "ACAP",
+          "SEAFDEC"
+        ],
+        "fao": [
+          "71"
+        ],
+        "majorFao": [
+          "71"
+        ],
+        "eez12Nm": [],
+        "highSeas": [],
+        "mpaNoTakePartial": [],
+        "mpaNoTake": [],
+        "ebsa": [],
+        "imma": [],
+        "dukePaa": [],
+        "protectedseas": [
+          "AIHSTREATY7",
+          "AIHSTREATY28",
+          "AIHSTREATY36",
+          "AIIDN100",
+          "AIHSTREATY9",
+          "AIHSTREATY29"
+        ],
+        "hsp": [],
+        "fraGfcmFao": []
+      },
+      "boundingBox": [
+        136.539338,
+        -8.86278,
+        136.566347,
+        -8.797865
+      ],
+      "distances": {
+        "startDistanceFromShoreKm": 130,
+        "endDistanceFromShoreKm": 124,
+        "startDistanceFromPortKm": 202.9106875,
+        "endDistanceFromPortKm": 195.5230625
+      },
+      "vessel": {
+        "id": "debc27aa5-5e0a-8564-3c0c-83c2df748161",
+        "name": "JX-354-95%",
+        "ssvid": "123072354",
+        "flag": null,
+        "type": "inactive",
+        "nextPort": {
+          "id": null,
+          "flag": null,
+          "name": null,
+          "portVisitEventId": null
+        }
+      },
+      "loitering": {
+        "totalTimeHours": 116.45444444444445,
+        "totalDistanceKm": 120.30962049228066,
+        "averageSpeedKnots": 0.5578318493200466,
+        "averageDistanceFromShoreKm": 130.159779951965
+      }
+    },
+    {
+      "start": "2026-11-15T03:58:21.000Z",
+      "end": "2026-11-18T16:36:36.000Z",
+      "id": "3b3731b39ee5b10464cd496b8e5b1440",
+      "type": "loitering",
+      "position": {
+        "lat": 2.2602,
+        "lon": 105.3378
+      },
+      "regions": {
+        "mpa": [],
+        "eez": [
+          "8492"
+        ],
+        "rfmo": [
+          "APFIC",
+          "SEAFDEC",
+          "IWC",
+          "WCPFC",
+          "ACAP"
+        ],
+        "fao": [
+          "71"
+        ],
+        "majorFao": [
+          "71"
+        ],
+        "eez12Nm": [
+          "8492"
+        ],
+        "highSeas": [],
+        "mpaNoTakePartial": [],
+        "mpaNoTake": [],
+        "ebsa": [],
+        "imma": [],
+        "dukePaa": [],
+        "protectedseas": [
+          "AIHSTREATY29",
+          "AIIDN100",
+          "AIHSTREATY9",
+          "AIHSTREATY7",
+          "AIHSTREATY28",
+          "AIHSTREATY36"
+        ],
+        "hsp": [],
+        "fraGfcmFao": []
+      },
+      "boundingBox": [
+        105.24016,
+        2.165955,
+        105.435427,
+        2.354535
+      ],
+      "distances": {
+        "startDistanceFromShoreKm": 84,
+        "endDistanceFromShoreKm": 61,
+        "startDistanceFromPortKm": 100.5161875,
+        "endDistanceFromPortKm": 130.222578125
+      },
+      "vessel": {
+        "id": "bfd525865-55fe-17f8-305e-f0d926ca4eab",
+        "name": "KM SINAR JAYA",
+        "ssvid": "525600602",
+        "flag": "IDN",
+        "type": "gear",
+        "nextPort": {
+          "id": null,
+          "flag": null,
+          "name": null,
+          "portVisitEventId": null
+        }
+      },
+      "loitering": {
+        "totalTimeHours": 84.6375,
+        "totalDistanceKm": 70.64457268705029,
+        "averageSpeedKnots": 0.45068696085771887,
+        "averageDistanceFromShoreKm": 61.85466927701522
+      }
+    },
+    {
+      "start": "2026-11-15T05:05:04.000Z",
+      "end": "2026-11-20T05:57:47.000Z",
+      "id": "9c4938c7824c12f7d086908e857f4882",
+      "type": "loitering",
+      "position": {
+        "lat": -9.7432,
+        "lon": 139.7527
+      },
+      "regions": {
+        "mpa": [],
+        "eez": [
+          "8492"
+        ],
+        "rfmo": [
+          "WCPFC",
+          "APFIC",
+          "SEAFDEC",
+          "IWC",
+          "ACAP"
+        ],
+        "fao": [
+          "71"
+        ],
+        "majorFao": [
+          "71"
+        ],
+        "eez12Nm": [],
+        "highSeas": [],
+        "mpaNoTakePartial": [],
+        "mpaNoTake": [],
+        "ebsa": [],
+        "imma": [],
+        "dukePaa": [],
+        "protectedseas": [
+          "AIIDN100",
+          "AIHSTREATY29",
+          "AIHSTREATY9",
+          "AIHSTREATY36",
+          "AIHSTREATY28",
+          "AIHSTREATY7"
+        ],
+        "hsp": [],
+        "fraGfcmFao": []
+      },
+      "boundingBox": [
+        139.4758,
+        -9.689872,
+        140.02954666666668,
+        -9.796603333333334
+      ],
+      "distances": {
+        "startDistanceFromShoreKm": 156,
+        "endDistanceFromShoreKm": 124,
+        "startDistanceFromPortKm": 166.551421875,
+        "endDistanceFromPortKm": 152.005015625
+      },
+      "vessel": {
+        "id": "eed937185-5736-33de-ee89-752a5c84f27b",
+        "name": "ALFA 09 JARINGJANGKR",
+        "ssvid": "525199228",
+        "flag": "IDN",
+        "type": "gear",
+        "nextPort": {
+          "id": null,
+          "flag": null,
+          "name": null,
+          "portVisitEventId": null
+        }
+      },
+      "loitering": {
+        "totalTimeHours": 120.87861111111111,
+        "totalDistanceKm": 97.30096675572398,
+        "averageSpeedKnots": 0.4346370172493076,
+        "averageDistanceFromShoreKm": 151.7997339998799
+      }
+    },
+    {
+      "start": "2026-11-15T07:03:35.000Z",
+      "end": "2026-11-18T15:57:56.000Z",
+      "id": "38ec66c18f374a02e4856b8b8659f048",
+      "type": "loitering",
+      "position": {
+        "lat": -6.8446,
+        "lon": 137.5463
+      },
+      "regions": {
+        "mpa": [],
+        "eez": [
+          "8492"
+        ],
+        "rfmo": [
+          "SEAFDEC",
+          "ACAP",
+          "APFIC",
+          "WCPFC",
+          "IWC"
+        ],
+        "fao": [
+          "71"
+        ],
+        "majorFao": [
+          "71"
+        ],
+        "eez12Nm": [],
+        "highSeas": [],
+        "mpaNoTakePartial": [],
+        "mpaNoTake": [],
+        "ebsa": [],
+        "imma": [],
+        "dukePaa": [],
+        "protectedseas": [
+          "AIIDN100",
+          "AIHSTREATY28",
+          "AIHSTREATY9",
+          "AIHSTREATY7",
+          "AIHSTREATY29",
+          "AIHSTREATY36"
+        ],
+        "hsp": [],
+        "fraGfcmFao": []
+      },
+      "boundingBox": [
+        137.362803,
+        -6.789873,
+        137.729758,
+        -6.899402
+      ],
+      "distances": {
+        "startDistanceFromShoreKm": 120,
+        "endDistanceFromShoreKm": 86,
+        "startDistanceFromPortKm": 124.307625,
+        "endDistanceFromPortKm": 96.32246875
+      },
+      "vessel": {
+        "id": "781db5ef6-67c0-b2c4-8046-7f5f53500e83",
+        "name": "994063195         7V",
+        "ssvid": "994063195",
+        "flag": null,
+        "type": "gear",
+        "nextPort": {
+          "id": null,
+          "flag": null,
+          "name": null,
+          "portVisitEventId": null
+        }
+      },
+      "loitering": {
+        "totalTimeHours": 80.90583333333333,
+        "totalDistanceKm": 133.11213951491786,
+        "averageSpeedKnots": 0.8883760588374635,
+        "averageDistanceFromShoreKm": 80.12098681168014
+      }
+    },
+    {
+      "start": "2026-11-15T07:38:37.000Z",
+      "end": "2026-11-18T09:34:20.000Z",
+      "id": "890e36cc5d0d0c5058fcc779c241a18c",
+      "type": "loitering",
+      "position": {
+        "lat": 3.1403,
+        "lon": 104.8985
+      },
+      "regions": {
+        "mpa": [],
+        "eez": [
+          "8492"
+        ],
+        "rfmo": [
+          "SEAFDEC",
+          "WCPFC",
+          "APFIC",
+          "ACAP",
+          "IWC"
+        ],
+        "fao": [
+          "71"
+        ],
+        "majorFao": [
+          "71"
+        ],
+        "eez12Nm": [],
+        "highSeas": [],
+        "mpaNoTakePartial": [],
+        "mpaNoTake": [],
+        "ebsa": [],
+        "imma": [],
+        "dukePaa": [],
+        "protectedseas": [
+          "AIHSTREATY36",
+          "AIHSTREATY28",
+          "AIHSTREATY29",
+          "AIHSTREATY9",
+          "AIIDN100",
+          "AIHSTREATY7"
+        ],
+        "hsp": [],
+        "fraGfcmFao": []
+      },
+      "boundingBox": [
+        104.8998,
+        3.14045,
+        104.8972,
+        3.1401833333333333
+      ],
+      "distances": {
+        "startDistanceFromShoreKm": 77,
+        "endDistanceFromShoreKm": 77,
+        "startDistanceFromPortKm": 122.7340703125,
+        "endDistanceFromPortKm": 122.7340703125
+      },
+      "vessel": {
+        "id": "84d3f893a-a744-f0a0-e703-83d4692dc8d1",
+        "name": "GWEN",
+        "ssvid": "613918804",
+        "flag": "CMR",
+        "type": "other_non_fishing",
+        "nextPort": {
+          "id": null,
+          "flag": null,
+          "name": null,
+          "portVisitEventId": null
+        }
+      },
+      "loitering": {
+        "totalTimeHours": 73.92861111111111,
+        "totalDistanceKm": 2.8395799908305146,
+        "averageSpeedKnots": 0.0207396096309895,
+        "averageDistanceFromShoreKm": 76.99701956621121
+      }
+    },
+    {
+      "start": "2026-11-15T07:55:09.000Z",
+      "end": "2026-11-19T00:58:06.000Z",
+      "id": "f5cd6c752a3afd6b8ce368b7e9ccdd14",
+      "type": "loitering",
+      "position": {
+        "lat": 5.0082,
+        "lon": 98.4736
+      },
+      "regions": {
+        "mpa": [],
+        "eez": [
+          "8492"
+        ],
+        "rfmo": [
+          "SEAFDEC",
+          "APFIC",
+          "IWC",
+          "IOTC",
+          "ACAP"
+        ],
+        "fao": [
+          "57",
+          "57.1"
+        ],
+        "majorFao": [
+          "57"
+        ],
+        "eez12Nm": [],
+        "highSeas": [],
+        "mpaNoTakePartial": [],
+        "mpaNoTake": [],
+        "ebsa": [],
+        "imma": [],
+        "dukePaa": [],
+        "protectedseas": [
+          "AIHSTREATY36",
+          "AIHSMA105",
+          "AIHSTREATY29",
+          "AIHSTREATY28",
+          "AIHSTREATY12",
+          "AIIDN100"
+        ],
+        "hsp": [],
+        "fraGfcmFao": []
+      },
+      "boundingBox": [
+        98.29088,
+        5.661881666666667,
+        98.65622,
+        4.35443
+      ],
+      "distances": {
+        "startDistanceFromShoreKm": 95,
+        "endDistanceFromShoreKm": 39,
+        "startDistanceFromPortKm": 97.71121875,
+        "endDistanceFromPortKm": 48.00063671875
+      },
+      "vessel": {
+        "id": "64fde2316-6f3d-a03d-935e-b08c534427c5",
+        "name": "HE PING ZHI LU",
+        "ssvid": "312869000",
+        "flag": "BLZ",
+        "type": "other_non_fishing",
+        "nextPort": {
+          "id": "sgp-singapore",
+          "flag": "SGP",
+          "name": "SINGAPORE",
+          "portVisitEventId": "ec0c82801ddaae0be7d1c15e376722f7"
+        }
+      },
+      "loitering": {
+        "totalTimeHours": 89.04916666666665,
+        "totalDistanceKm": 172.34567143188843,
+        "averageSpeedKnots": 1.0450318775484657,
+        "averageDistanceFromShoreKm": 56.04071963295891
+      }
+    },
+    {
+      "start": "2026-11-15T08:59:15.000Z",
+      "end": "2026-11-26T15:55:24.000Z",
+      "id": "377b06bbc9c54432748de59a6a329906",
+      "type": "loitering",
+      "position": {
+        "lat": 3.06,
+        "lon": 104.9182
+      },
+      "regions": {
+        "mpa": [],
+        "eez": [
+          "8492"
+        ],
+        "rfmo": [
+          "ACAP",
+          "IWC",
+          "SEAFDEC",
+          "WCPFC",
+          "APFIC"
+        ],
+        "fao": [
+          "71"
+        ],
+        "majorFao": [
+          "71"
+        ],
+        "eez12Nm": [],
+        "highSeas": [],
+        "mpaNoTakePartial": [],
+        "mpaNoTake": [],
+        "ebsa": [],
+        "imma": [],
+        "dukePaa": [],
+        "protectedseas": [
+          "AIHSTREATY36",
+          "AIIDN100",
+          "AIHSTREATY29",
+          "AIHSTREATY9",
+          "AIHSTREATY7",
+          "AIHSTREATY28"
+        ],
+        "hsp": [],
+        "fraGfcmFao": []
+      },
+      "boundingBox": [
+        104.91879833333333,
+        3.0601666666666665,
+        104.9176,
+        3.0598533333333333
+      ],
+      "distances": {
+        "startDistanceFromShoreKm": 75,
+        "endDistanceFromShoreKm": 74,
+        "startDistanceFromPortKm": 121.2936171875,
+        "endDistanceFromPortKm": 120.9009921875
+      },
+      "vessel": {
+        "id": "23813e6ae-e64b-800b-5b4a-0ba25d71b062",
+        "name": "QUAN ZHOU",
+        "ssvid": "424974215",
+        "flag": null,
+        "type": "inactive",
+        "nextPort": {
+          "id": null,
+          "flag": null,
+          "name": null,
+          "portVisitEventId": null
+        }
+      },
+      "loitering": {
+        "totalTimeHours": 270.93583333333333,
+        "totalDistanceKm": 29.841621158577347,
+        "averageSpeedKnots": 0.059472333993185744,
+        "averageDistanceFromShoreKm": 74.69658657428079
+      }
+    },
+    {
+      "start": "2026-11-15T09:02:52.000Z",
+      "end": "2026-11-21T23:55:51.000Z",
+      "id": "5871ae97e38f6488e7b9b789c0e9822f",
+      "type": "loitering",
+      "position": {
+        "lat": -10.4617,
+        "lon": 108.87
+      },
+      "regions": {
+        "mpa": [],
+        "eez": [
+          "8492"
+        ],
+        "rfmo": [
+          "SEAFDEC",
+          "IWC",
+          "ACAP",
+          "CCSBT",
+          "IOTC"
+        ],
+        "fao": [
+          "57.2",
+          "57"
+        ],
+        "majorFao": [
+          "57"
+        ],
+        "eez12Nm": [],
+        "highSeas": [],
+        "mpaNoTakePartial": [],
+        "mpaNoTake": [],
+        "ebsa": [],
+        "imma": [],
+        "dukePaa": [],
+        "protectedseas": [
+          "AIHSTREATY36",
+          "AIHSTREATY28",
+          "AIHSTREATY12",
+          "AIHSMA105",
+          "AIIDN100"
+        ],
+        "hsp": [],
+        "fraGfcmFao": []
+      },
+      "boundingBox": [
+        108.95333333333333,
+        -10.203333333333333,
+        108.78666666666666,
+        -10.72
+      ],
+      "distances": {
+        "startDistanceFromShoreKm": 268,
+        "endDistanceFromShoreKm": 322,
+        "startDistanceFromPortKm": 266.13903125,
+        "endDistanceFromPortKm": 324.14128125
+      },
+      "vessel": {
+        "id": "9fa555dd6-64a9-680d-00db-6ecdd9ea9dd7",
+        "name": null,
+        "ssvid": "525110319",
+        "flag": "IDN",
+        "type": "gear",
+        "nextPort": {
+          "id": null,
+          "flag": null,
+          "name": null,
+          "portVisitEventId": null
+        }
+      },
+      "loitering": {
+        "totalTimeHours": 158.88305555555556,
+        "totalDistanceKm": 231.4741677425999,
+        "averageSpeedKnots": 0.7866543808579082,
+        "averageDistanceFromShoreKm": 317.03762116604764
+      }
+    },
+    {
+      "start": "2026-11-15T09:07:15.000Z",
+      "end": "2026-11-18T14:53:16.000Z",
+      "id": "559b900255e1b3e16ba84feaab1b70c4",
+      "type": "loitering",
+      "position": {
+        "lat": -10.3189,
+        "lon": 139.1483
+      },
+      "regions": {
+        "mpa": [],
+        "eez": [
+          "8492"
+        ],
+        "rfmo": [
+          "SEAFDEC",
+          "ACAP",
+          "IWC",
+          "WCPFC",
+          "APFIC"
+        ],
+        "fao": [
+          "71"
+        ],
+        "majorFao": [
+          "71"
+        ],
+        "eez12Nm": [],
+        "highSeas": [],
+        "mpaNoTakePartial": [],
+        "mpaNoTake": [],
+        "ebsa": [],
+        "imma": [],
+        "dukePaa": [],
+        "protectedseas": [
+          "AIHSTREATY7",
+          "AIIDN100",
+          "AIHSTREATY9",
+          "AIHSTREATY36",
+          "AIHSTREATY29",
+          "AIHSTREATY28"
+        ],
+        "hsp": [],
+        "fraGfcmFao": []
+      },
+      "boundingBox": [
+        139.006432,
+        -10.551333,
+        139.290143,
+        -10.086387
+      ],
+      "distances": {
+        "startDistanceFromShoreKm": 240,
+        "endDistanceFromShoreKm": 192,
+        "startDistanceFromPortKm": 275.54440625,
+        "endDistanceFromPortKm": 214.428484375
+      },
+      "vessel": {
+        "id": "0378d4eb9-9e1d-1f55-619e-ddc7c3890bc2",
+        "name": "BUOY_51%",
+        "ssvid": "123077156",
+        "flag": null,
+        "type": "gear",
+        "nextPort": {
+          "id": null,
+          "flag": null,
+          "name": null,
+          "portVisitEventId": null
+        }
+      },
+      "loitering": {
+        "totalTimeHours": 77.76694444444445,
+        "totalDistanceKm": 105.74124575180683,
+        "averageSpeedKnots": 0.7341898985160725,
+        "averageDistanceFromShoreKm": 222.42492242055138
+      }
+    },
+    {
+      "start": "2026-11-15T10:12:42.000Z",
+      "end": "2026-11-19T01:25:56.000Z",
+      "id": "617df75524cec2bb90f324b74c3c966c",
+      "type": "loitering",
+      "position": {
+        "lat": -7.2524,
+        "lon": 135.4467
+      },
+      "regions": {
+        "mpa": [],
+        "eez": [
+          "8492"
+        ],
+        "rfmo": [
+          "APFIC",
+          "IWC",
+          "SEAFDEC",
+          "ACAP",
+          "WCPFC"
+        ],
+        "fao": [
+          "71"
+        ],
+        "majorFao": [
+          "71"
+        ],
+        "eez12Nm": [],
+        "highSeas": [],
+        "mpaNoTakePartial": [],
+        "mpaNoTake": [],
+        "ebsa": [],
+        "imma": [],
+        "dukePaa": [],
+        "protectedseas": [
+          "AIHSTREATY28",
+          "AIHSTREATY36",
+          "AIHSTREATY29",
+          "AIHSTREATY9",
+          "AIHSTREATY7",
+          "AIIDN100"
+        ],
+        "hsp": [],
+        "fraGfcmFao": []
+      },
+      "boundingBox": [
+        135.33312,
+        -7.28968,
+        135.560192,
+        -7.215093
+      ],
+      "distances": {
+        "startDistanceFromShoreKm": 80,
+        "endDistanceFromShoreKm": 100,
+        "startDistanceFromPortKm": 89.331296875,
+        "endDistanceFromPortKm": 105.0706796875
+      },
+      "vessel": {
+        "id": "33bb2d8b1-1b3e-bd9c-cd45-d9ccf51bea96",
+        "name": "JJXX-55-96%",
+        "ssvid": "123417455",
+        "flag": null,
+        "type": "gear",
+        "nextPort": {
+          "id": null,
+          "flag": null,
+          "name": null,
+          "portVisitEventId": null
+        }
+      },
+      "loitering": {
+        "totalTimeHours": 87.22055555555556,
+        "totalDistanceKm": 75.44928810323604,
+        "averageSpeedKnots": 0.467084349185143,
+        "averageDistanceFromShoreKm": 92.7602438463273
+      }
+    },
+    {
+      "start": "2026-11-15T10:55:38.000Z",
+      "end": "2026-12-01T02:35:24.000Z",
+      "id": "6ed63234d8e31e972d187d8d08883fea",
+      "type": "loitering",
+      "position": {
+        "lat": -0.5569,
+        "lon": 118.2081
+      },
+      "regions": {
+        "mpa": [],
+        "eez": [
+          "8492"
+        ],
+        "rfmo": [
+          "WCPFC",
+          "APFIC",
+          "SEAFDEC",
+          "IWC",
+          "ACAP"
+        ],
+        "fao": [
+          "71"
+        ],
+        "majorFao": [
+          "71"
+        ],
+        "eez12Nm": [],
+        "highSeas": [],
+        "mpaNoTakePartial": [],
+        "mpaNoTake": [],
+        "ebsa": [],
+        "imma": [],
+        "dukePaa": [],
+        "protectedseas": [
+          "AIHSTREATY36",
+          "AIHSTREATY29",
+          "AIHSTREATY7",
+          "AIIDN100",
+          "AIHSTREATY9",
+          "AIHSTREATY28"
+        ],
+        "hsp": [],
+        "fraGfcmFao": []
+      },
+      "boundingBox": [
+        118.23285666666666,
+        -0.5154833333333333,
+        118.18333333333334,
+        -0.5983333333333334
+      ],
+      "distances": {
+        "startDistanceFromShoreKm": 68,
+        "endDistanceFromShoreKm": 64,
+        "startDistanceFromPortKm": 60.17596875,
+        "endDistanceFromPortKm": 51.41173046875
+      },
+      "vessel": {
+        "id": "e6cad6cd7-72a7-8b56-d4aa-5692bed5c721",
+        "name": "MP PERKASA",
+        "ssvid": "525119186",
+        "flag": "IDN",
+        "type": "other_non_fishing",
+        "nextPort": {
+          "id": "idn-balikpapan",
+          "flag": "IDN",
+          "name": null,
+          "portVisitEventId": "9e292c4c3a74d358497ae4feeaeaf69a"
+        }
+      },
+      "loitering": {
+        "totalTimeHours": 375.66277777777793,
+        "totalDistanceKm": 89.82022446287623,
+        "averageSpeedKnots": 0.12910259987306932,
+        "averageDistanceFromShoreKm": 69.76603710743245
+      }
+    },
+    {
+      "start": "2026-11-15T11:08:34.000Z",
+      "end": "2026-11-18T22:03:19.000Z",
+      "id": "f4d468bd61bd3f160b16381b88f06872",
+      "type": "loitering",
+      "position": {
+        "lat": -3.9884,
+        "lon": 109.7079
+      },
+      "regions": {
+        "mpa": [],
+        "eez": [
+          "8492"
+        ],
+        "rfmo": [
+          "APFIC",
+          "IWC",
+          "ACAP",
+          "WCPFC",
+          "SEAFDEC"
+        ],
+        "fao": [
+          "71"
+        ],
+        "majorFao": [
+          "71"
+        ],
+        "eez12Nm": [],
+        "highSeas": [],
+        "mpaNoTakePartial": [],
+        "mpaNoTake": [],
+        "ebsa": [],
+        "imma": [],
+        "dukePaa": [],
+        "protectedseas": [
+          "AIHSTREATY9",
+          "AIHSTREATY36",
+          "AIIDN100",
+          "AIHSTREATY29",
+          "AIHSTREATY7",
+          "AIHSTREATY28"
+        ],
+        "hsp": [],
+        "fraGfcmFao": []
+      },
+      "boundingBox": [
+        109.71603,
+        -3.925237,
+        109.699822,
+        -4.051467
+      ],
+      "distances": {
+        "startDistanceFromShoreKm": 122,
+        "endDistanceFromShoreKm": 135,
+        "startDistanceFromPortKm": 159.9480625,
+        "endDistanceFromPortKm": 174.5721875
+      },
+      "vessel": {
+        "id": "cb60c618a-ae40-5b22-0c99-8f6646c3ee04",
+        "name": "BERGOS BOUY-99%",
+        "ssvid": "525204988",
+        "flag": "IDN",
+        "type": "gear",
+        "nextPort": {
+          "id": null,
+          "flag": null,
+          "name": null,
+          "portVisitEventId": null
+        }
+      },
+      "loitering": {
+        "totalTimeHours": 82.9125,
+        "totalDistanceKm": 70.99619295234844,
+        "averageSpeedKnots": 0.46235341358752696,
+        "averageDistanceFromShoreKm": 131.52226532254645
+      }
+    },
+    {
+      "start": "2026-11-15T11:57:34.000Z",
+      "end": "2026-11-18T10:58:45.000Z",
+      "id": "b4c50e399649e78e70b324cb6c646eb4",
+      "type": "loitering",
+      "position": {
+        "lat": 6.3571,
+        "lon": 97.2127
+      },
+      "regions": {
+        "mpa": [],
+        "eez": [
+          "8492"
+        ],
+        "rfmo": [
+          "IWC",
+          "APFIC",
+          "IOTC",
+          "SEAFDEC",
+          "ACAP"
+        ],
+        "fao": [
+          "57",
+          "57.1"
+        ],
+        "majorFao": [
+          "57"
+        ],
+        "eez12Nm": [],
+        "highSeas": [],
+        "mpaNoTakePartial": [],
+        "mpaNoTake": [],
+        "ebsa": [],
+        "imma": [],
+        "dukePaa": [],
+        "protectedseas": [
+          "AIHSTREATY12",
+          "AIIDN100",
+          "AIHSTREATY36",
+          "AIHSTREATY28",
+          "AIHSTREATY29",
+          "AIHSMA105"
+        ],
+        "hsp": [],
+        "fraGfcmFao": []
+      },
+      "boundingBox": [
+        97.00446,
+        6.469005,
+        97.42099333333333,
+        6.245128333333334
+      ],
+      "distances": {
+        "startDistanceFromShoreKm": 132,
+        "endDistanceFromShoreKm": 110,
+        "startDistanceFromPortKm": 135.67584375,
+        "endDistanceFromPortKm": 113.612921875
+      },
+      "vessel": {
+        "id": "0770a5d02-2ad1-ed6d-e04c-7bce33233965",
+        "name": "LINAH",
+        "ssvid": "211887090",
+        "flag": "DEU",
+        "type": "cargo",
+        "nextPort": {
+          "id": "mys-tanjungpelepas",
+          "flag": "MYS",
+          "name": "TANJUNG PELEPAS",
+          "portVisitEventId": "01baf5d47b7a6f2cbf0b752d0448540c"
+        }
+      },
+      "loitering": {
+        "totalTimeHours": 71.01972222222223,
+        "totalDistanceKm": 112.018079803588,
+        "averageSpeedKnots": 0.8516637689842674,
+        "averageDistanceFromShoreKm": 122.349902429849
+      }
+    },
+    {
+      "start": "2026-11-15T11:58:32.000Z",
+      "end": "2026-11-18T12:45:39.000Z",
+      "id": "c7d7e7186394fdacd4c144ef04879714",
+      "type": "loitering",
+      "position": {
+        "lat": -2.6851,
+        "lon": 109.3565
+      },
+      "regions": {
+        "mpa": [],
+        "eez": [
+          "8492"
+        ],
+        "rfmo": [
+          "ACAP",
+          "IWC",
+          "SEAFDEC",
+          "WCPFC",
+          "APFIC"
+        ],
+        "fao": [
+          "71"
+        ],
+        "majorFao": [
+          "71"
+        ],
+        "eez12Nm": [],
+        "highSeas": [],
+        "mpaNoTakePartial": [],
+        "mpaNoTake": [],
+        "ebsa": [],
+        "imma": [],
+        "dukePaa": [],
+        "protectedseas": [
+          "AIIDN100",
+          "AIHSTREATY7",
+          "AIHSTREATY9",
+          "AIHSTREATY28",
+          "AIHSTREATY36",
+          "AIHSTREATY29"
+        ],
+        "hsp": [],
+        "fraGfcmFao": []
+      },
+      "boundingBox": [
+        109.32348,
+        -2.515078,
+        109.389483,
+        -2.855212
+      ],
+      "distances": {
+        "startDistanceFromShoreKm": 65,
+        "endDistanceFromShoreKm": 74,
+        "startDistanceFromPortKm": 68.8836875,
+        "endDistanceFromPortKm": 73.3729296875
+      },
+      "vessel": {
+        "id": "036f7dde7-72f0-5532-d858-77f5bc044c88",
+        "name": "ANUGRAH JAYA SUBUR",
+        "ssvid": "525104290",
+        "flag": "IDN",
+        "type": "fishing",
+        "nextPort": {
+          "id": null,
+          "flag": null,
+          "name": null,
+          "portVisitEventId": null
+        }
+      },
+      "loitering": {
+        "totalTimeHours": 72.78527777777778,
+        "totalDistanceKm": 45.97201826222283,
+        "averageSpeedKnots": 0.34104292498635924,
+        "averageDistanceFromShoreKm": 69.61054172543321
+      }
+    },
+    {
+      "start": "2026-11-15T12:12:59.000Z",
+      "end": "2026-11-18T18:13:02.000Z",
+      "id": "ec642127cad99c70fa1cf4c369dabaec",
+      "type": "loitering",
+      "position": {
+        "lat": -9.2624,
+        "lon": 136.3293
+      },
+      "regions": {
+        "mpa": [],
+        "eez": [
+          "8492"
+        ],
+        "rfmo": [
+          "IWC",
+          "APFIC",
+          "WCPFC",
+          "ACAP",
+          "SEAFDEC"
+        ],
+        "fao": [
+          "71"
+        ],
+        "majorFao": [
+          "71"
+        ],
+        "eez12Nm": [],
+        "highSeas": [],
+        "mpaNoTakePartial": [],
+        "mpaNoTake": [],
+        "ebsa": [],
+        "imma": [],
+        "dukePaa": [],
+        "protectedseas": [
+          "AIHSTREATY9",
+          "AIHSTREATY28",
+          "AIHSTREATY7",
+          "AIHSTREATY29",
+          "AIIDN100",
+          "AIHSTREATY36"
+        ],
+        "hsp": [],
+        "fraGfcmFao": []
+      },
+      "boundingBox": [
+        136.435642,
+        -9.304665,
+        136.222993,
+        -9.22019
+      ],
+      "distances": {
+        "startDistanceFromShoreKm": 164,
+        "endDistanceFromShoreKm": 178,
+        "startDistanceFromPortKm": 244.017625,
+        "endDistanceFromPortKm": 254.6775
+      },
+      "vessel": {
+        "id": "af0d54162-2798-a36a-6b85-0fba54c5c0dc",
+        "name": "994167025         9V",
+        "ssvid": "994167025",
+        "flag": null,
+        "type": "gear",
+        "nextPort": {
+          "id": null,
+          "flag": null,
+          "name": null,
+          "portVisitEventId": null
+        }
+      },
+      "loitering": {
+        "totalTimeHours": 78.00083333333333,
+        "totalDistanceKm": 35.18035760712765,
+        "averageSpeedKnots": 0.24353423708687588,
+        "averageDistanceFromShoreKm": 180.65894856795128
+      }
+    },
+    {
+      "start": "2026-11-15T12:43:55.000Z",
+      "end": "2026-11-21T21:56:43.000Z",
+      "id": "ec0b3e0ba1126415332200f98988daf0",
+      "type": "loitering",
+      "position": {
+        "lat": -8.4593,
+        "lon": 136.8603
+      },
+      "regions": {
+        "mpa": [],
+        "eez": [
+          "8492"
+        ],
+        "rfmo": [
+          "WCPFC",
+          "IWC",
+          "ACAP",
+          "APFIC",
+          "SEAFDEC"
+        ],
+        "fao": [
+          "71"
+        ],
+        "majorFao": [
+          "71"
+        ],
+        "eez12Nm": [],
+        "highSeas": [],
+        "mpaNoTakePartial": [],
+        "mpaNoTake": [],
+        "ebsa": [],
+        "imma": [],
+        "dukePaa": [],
+        "protectedseas": [
+          "AIIDN100",
+          "AIHSTREATY7",
+          "AIHSTREATY9",
+          "AIHSTREATY28",
+          "AIHSTREATY29",
+          "AIHSTREATY36"
+        ],
+        "hsp": [],
+        "fraGfcmFao": []
+      },
+      "boundingBox": [
+        136.771873,
+        -8.394878,
+        136.948732,
+        -8.523623
+      ],
+      "distances": {
+        "startDistanceFromShoreKm": 93,
+        "endDistanceFromShoreKm": 75,
+        "startDistanceFromPortKm": 151.673015625,
+        "endDistanceFromPortKm": 144.111796875
+      },
+      "vessel": {
+        "id": "90ca55a6d-ddb2-c8b0-cf56-308cfd2a08ab",
+        "name": "ZH1680082         9V",
+        "ssvid": "994150082",
+        "flag": null,
+        "type": "gear",
+        "nextPort": {
+          "id": null,
+          "flag": null,
+          "name": null,
+          "portVisitEventId": null
+        }
+      },
+      "loitering": {
+        "totalTimeHours": 153.2133333333333,
+        "totalDistanceKm": 106.27909257062451,
+        "averageSpeedKnots": 0.3745504248886695,
+        "averageDistanceFromShoreKm": 86.72281611927103
+      }
+    },
+    {
+      "start": "2026-11-15T13:11:41.000Z",
+      "end": "2026-11-19T19:29:43.000Z",
+      "id": "37b9013d2267553f7d50d15ecb72dc75",
+      "type": "loitering",
+      "position": {
+        "lat": -8.2411,
+        "lon": 137.0823
+      },
+      "regions": {
+        "mpa": [],
+        "eez": [
+          "8492"
+        ],
+        "rfmo": [
+          "IWC",
+          "SEAFDEC",
+          "APFIC",
+          "WCPFC",
+          "ACAP"
+        ],
+        "fao": [
+          "71"
+        ],
+        "majorFao": [
+          "71"
+        ],
+        "eez12Nm": [],
+        "highSeas": [],
+        "mpaNoTakePartial": [],
+        "mpaNoTake": [],
+        "ebsa": [],
+        "imma": [],
+        "dukePaa": [],
+        "protectedseas": [
+          "AIHSTREATY28",
+          "AIHSTREATY36",
+          "AIHSTREATY7",
+          "AIHSTREATY29",
+          "AIIDN100",
+          "AIHSTREATY9"
+        ],
+        "hsp": [],
+        "fraGfcmFao": []
+      },
+      "boundingBox": [
+        137.12025,
+        -8.125093,
+        137.044253,
+        -8.357178
+      ],
+      "distances": {
+        "startDistanceFromShoreKm": 60,
+        "endDistanceFromShoreKm": 63,
+        "startDistanceFromPortKm": 103.6418984375,
+        "endDistanceFromPortKm": 124.06440625
+      },
+      "vessel": {
+        "id": "e88fab706-688d-06d2-32af-0b2174165fc0",
+        "name": "ZH1680087         9V",
+        "ssvid": "994150087",
+        "flag": null,
+        "type": "gear",
+        "nextPort": {
+          "id": null,
+          "flag": null,
+          "name": null,
+          "portVisitEventId": null
+        }
+      },
+      "loitering": {
+        "totalTimeHours": 102.30055555555555,
+        "totalDistanceKm": 65.97677519931395,
+        "averageSpeedKnots": 0.34823475244562124,
+        "averageDistanceFromShoreKm": 64.43058347444402
+      }
+    },
+    {
+      "start": "2026-11-15T13:15:48.000Z",
+      "end": "2026-11-23T00:54:10.000Z",
+      "id": "fbe816b59307217e79d183477ade552c",
+      "type": "loitering",
+      "position": {
+        "lat": -1.2668,
+        "lon": 117.6524
+      },
+      "regions": {
+        "mpa": [],
+        "eez": [
+          "8492"
+        ],
+        "rfmo": [
+          "APFIC",
+          "ACAP",
+          "IWC",
+          "SEAFDEC",
+          "WCPFC"
+        ],
+        "fao": [
+          "71"
+        ],
+        "majorFao": [
+          "71"
+        ],
+        "eez12Nm": [],
+        "highSeas": [],
+        "mpaNoTakePartial": [],
+        "mpaNoTake": [],
+        "ebsa": [],
+        "imma": [],
+        "dukePaa": [],
+        "protectedseas": [
+          "AIIDN100",
+          "AIHSTREATY29",
+          "AIHSTREATY36",
+          "AIHSTREATY28",
+          "AIHSTREATY7",
+          "AIHSTREATY9"
+        ],
+        "hsp": [],
+        "fraGfcmFao": []
+      },
+      "boundingBox": [
+        117.64666666666666,
+        -1.2733333333333334,
+        117.65811166666667,
+        -1.260205
+      ],
+      "distances": {
+        "startDistanceFromShoreKm": 48,
+        "endDistanceFromShoreKm": 47,
+        "startDistanceFromPortKm": 34.32544921875,
+        "endDistanceFromPortKm": 33.81721484375
+      },
+      "vessel": {
+        "id": "9e968b81a-a3e2-8e0d-cfc8-1942026cdd67",
+        "name": "S PANGLIMA",
+        "ssvid": "525119174",
+        "flag": "IDN",
+        "type": "other_non_fishing",
+        "nextPort": {
+          "id": "idn-balikpapan",
+          "flag": "IDN",
+          "name": null,
+          "portVisitEventId": "80c48c337664c8306527b9c64c50da08"
+        }
+      },
+      "loitering": {
+        "totalTimeHours": 179.63944444444445,
+        "totalDistanceKm": 29.16005151583983,
+        "averageSpeedKnots": 0.08764872466506916,
+        "averageDistanceFromShoreKm": 47.858500061781086
+      }
+    },
+    {
+      "start": "2026-11-15T13:17:48.000Z",
+      "end": "2026-11-19T01:07:30.000Z",
+      "id": "c486799456be962125d09693721de8da",
+      "type": "loitering",
+      "position": {
+        "lat": -4.7017,
+        "lon": 106.6008
+      },
+      "regions": {
+        "mpa": [],
+        "eez": [
+          "8492"
+        ],
+        "rfmo": [
+          "WCPFC",
+          "ACAP",
+          "APFIC",
+          "SEAFDEC",
+          "IWC"
+        ],
+        "fao": [
+          "71"
+        ],
+        "majorFao": [
+          "71"
+        ],
+        "eez12Nm": [],
+        "highSeas": [],
+        "mpaNoTakePartial": [],
+        "mpaNoTake": [],
+        "ebsa": [],
+        "imma": [],
+        "dukePaa": [],
+        "protectedseas": [
+          "AIHSTREATY29",
+          "AIHSTREATY28",
+          "AIHSTREATY7",
+          "AIHSTREATY9",
+          "AIHSTREATY36",
+          "AIIDN100"
+        ],
+        "hsp": [],
+        "fraGfcmFao": []
+      },
+      "boundingBox": [
+        106.59833333333333,
+        -4.71,
+        106.60333333333334,
+        -4.693333333333333
+      ],
+      "distances": {
+        "startDistanceFromShoreKm": 76,
+        "endDistanceFromShoreKm": 77,
+        "startDistanceFromPortKm": 58.7020078125,
+        "endDistanceFromPortKm": 60.21605078125
+      },
+      "vessel": {
+        "id": "7bbf91686-6966-8f93-2f71-159b0a146aad",
+        "name": "TRITON RANGER",
+        "ssvid": "525121113",
+        "flag": "IDN",
+        "type": "other_non_fishing",
+        "nextPort": {
+          "id": "idn-pabelokan",
+          "flag": "IDN",
+          "name": null,
+          "portVisitEventId": "748cf2c474b5d43d51ad5a6daed9b1c6"
+        }
+      },
+      "loitering": {
+        "totalTimeHours": 83.82833333333333,
+        "totalDistanceKm": 9.268223051902822,
+        "averageSpeedKnots": 0.05969867100805334,
+        "averageDistanceFromShoreKm": 77.94750157923119
+      }
+    },
+    {
+      "start": "2026-11-15T13:59:32.000Z",
+      "end": "2026-11-20T12:25:10.000Z",
+      "id": "d634f21229aaec594be58d00cf987937",
+      "type": "loitering",
+      "position": {
+        "lat": -8.5185,
+        "lon": 136.9425
+      },
+      "regions": {
+        "mpa": [],
+        "eez": [
+          "8492"
+        ],
+        "rfmo": [
+          "APFIC",
+          "ACAP",
+          "WCPFC",
+          "IWC",
+          "SEAFDEC"
+        ],
+        "fao": [
+          "71"
+        ],
+        "majorFao": [
+          "71"
+        ],
+        "eez12Nm": [],
+        "highSeas": [],
+        "mpaNoTakePartial": [],
+        "mpaNoTake": [],
+        "ebsa": [],
+        "imma": [],
+        "dukePaa": [],
+        "protectedseas": [
+          "AIIDN100",
+          "AIHSTREATY9",
+          "AIHSTREATY7",
+          "AIHSTREATY28",
+          "AIHSTREATY29",
+          "AIHSTREATY36"
+        ],
+        "hsp": [],
+        "fraGfcmFao": []
+      },
+      "boundingBox": [
+        136.9634,
+        -8.5196,
+        136.9215,
+        -8.5173
+      ],
+      "distances": {
+        "startDistanceFromShoreKm": 73,
+        "endDistanceFromShoreKm": 77,
+        "startDistanceFromPortKm": 141.69528125,
+        "endDistanceFromPortKm": 145.175859375
+      },
+      "vessel": {
+        "id": "aaf760f49-91ec-0b2c-18b0-7e85be951de5",
+        "name": "KOREA-83%",
+        "ssvid": "260201185",
+        "flag": null,
+        "type": "gear",
+        "nextPort": {
+          "id": null,
+          "flag": null,
+          "name": null,
+          "portVisitEventId": null
+        }
+      },
+      "loitering": {
+        "totalTimeHours": 118.42722222222221,
+        "totalDistanceKm": 58.66308960761432,
+        "averageSpeedKnots": 0.26746835525641804,
+        "averageDistanceFromShoreKm": 77.04754360168334
+      }
+    },
+    {
+      "start": "2026-11-15T14:02:05.000Z",
+      "end": "2026-11-18T19:59:35.000Z",
+      "id": "2c52d19188b115ee91435a69a9bc14f4",
+      "type": "loitering",
+      "position": {
+        "lat": -6.8242,
+        "lon": 137.6017
+      },
+      "regions": {
+        "mpa": [],
+        "eez": [
+          "8492"
+        ],
+        "rfmo": [
+          "WCPFC",
+          "APFIC",
+          "SEAFDEC",
+          "IWC",
+          "ACAP"
+        ],
+        "fao": [
+          "71"
+        ],
+        "majorFao": [
+          "71"
+        ],
+        "eez12Nm": [],
+        "highSeas": [],
+        "mpaNoTakePartial": [],
+        "mpaNoTake": [],
+        "ebsa": [],
+        "imma": [],
+        "dukePaa": [],
+        "protectedseas": [
+          "AIHSTREATY9",
+          "AIHSTREATY7",
+          "AIIDN100",
+          "AIHSTREATY28",
+          "AIHSTREATY36",
+          "AIHSTREATY29"
+        ],
+        "hsp": [],
+        "fraGfcmFao": []
+      },
+      "boundingBox": [
+        137.432333,
+        -6.784417,
+        137.771097,
+        -6.86394
+      ],
+      "distances": {
+        "startDistanceFromShoreKm": 115,
+        "endDistanceFromShoreKm": 85,
+        "startDistanceFromPortKm": 120.30359375,
+        "endDistanceFromPortKm": 98.13884375
+      },
+      "vessel": {
+        "id": "d892252e8-8b48-4bd7-125f-81c42d7d8913",
+        "name": "994165392         9V",
+        "ssvid": "994165392",
+        "flag": null,
+        "type": "gear",
+        "nextPort": {
+          "id": null,
+          "flag": null,
+          "name": null,
+          "portVisitEventId": null
+        }
+      },
+      "loitering": {
+        "totalTimeHours": 77.95833333333334,
+        "totalDistanceKm": 117.71966944077437,
+        "averageSpeedKnots": 0.81535268517505,
+        "averageDistanceFromShoreKm": 80.80187928272723
+      }
+    },
+    {
+      "start": "2026-11-15T14:10:50.000Z",
+      "end": "2026-11-19T03:57:53.000Z",
+      "id": "7575a984de403b02bc1efc6f3593fac9",
+      "type": "loitering",
+      "position": {
+        "lat": -9.2433,
+        "lon": 136.2044
+      },
+      "regions": {
+        "mpa": [],
+        "eez": [
+          "8492"
+        ],
+        "rfmo": [
+          "WCPFC",
+          "IWC",
+          "APFIC",
+          "ACAP",
+          "SEAFDEC"
+        ],
+        "fao": [
+          "71"
+        ],
+        "majorFao": [
+          "71"
+        ],
+        "eez12Nm": [],
+        "highSeas": [],
+        "mpaNoTakePartial": [],
+        "mpaNoTake": [],
+        "ebsa": [],
+        "imma": [],
+        "dukePaa": [],
+        "protectedseas": [
+          "AIHSTREATY29",
+          "AIHSTREATY7",
+          "AIHSTREATY36",
+          "AIIDN100",
+          "AIHSTREATY28",
+          "AIHSTREATY9"
+        ],
+        "hsp": [],
+        "fraGfcmFao": []
+      },
+      "boundingBox": [
+        136.273142,
+        -9.263567,
+        136.135752,
+        -9.222945
+      ],
+      "distances": {
+        "startDistanceFromShoreKm": 176,
+        "endDistanceFromShoreKm": 187,
+        "startDistanceFromPortKm": 253.52315625,
+        "endDistanceFromPortKm": 262.23753125
+      },
+      "vessel": {
+        "id": "d46d63f0c-c4e4-5ff0-bac2-3008b475f98a",
+        "name": "994167030         7V",
+        "ssvid": "994167030",
+        "flag": null,
+        "type": "gear",
+        "nextPort": {
+          "id": null,
+          "flag": null,
+          "name": null,
+          "portVisitEventId": null
+        }
+      },
+      "loitering": {
+        "totalTimeHours": 85.78416666666666,
+        "totalDistanceKm": 28.12801875754023,
+        "averageSpeedKnots": 0.1770479994855001,
+        "averageDistanceFromShoreKm": 179.62298383344253
+      }
+    },
+    {
+      "start": "2026-11-15T18:30:00.000Z",
+      "end": "2026-11-18T05:16:10.000Z",
+      "id": "d11c2316c0d59c69678d790554e8fa87",
+      "type": "loitering",
+      "position": {
+        "lat": -9.9303,
+        "lon": 128.8758
+      },
+      "regions": {
+        "mpa": [],
+        "eez": [
+          "8492"
+        ],
+        "rfmo": [
+          "IOTC",
+          "ACAP",
+          "IWC",
+          "APFIC"
+        ],
+        "fao": [
+          "57",
+          "57.5",
+          "57.5.1"
+        ],
+        "majorFao": [
+          "57"
+        ],
+        "eez12Nm": [],
+        "highSeas": [],
+        "mpaNoTakePartial": [],
+        "mpaNoTake": [],
+        "ebsa": [],
+        "imma": [],
+        "dukePaa": [],
+        "protectedseas": [
+          "AIHSMA105",
+          "AIIDN100",
+          "AIHSTREATY28",
+          "AIHSTREATY36",
+          "AIHSTREATY12",
+          "AIHSTREATY29"
+        ],
+        "hsp": [],
+        "fraGfcmFao": []
+      },
+      "boundingBox": [
+        128.95701333333332,
+        -9.994023333333333,
+        128.794613,
+        -9.86652
+      ],
+      "distances": {
+        "startDistanceFromShoreKm": 188,
+        "endDistanceFromShoreKm": 171,
+        "startDistanceFromPortKm": 281.20190625,
+        "endDistanceFromPortKm": 272.100875
+      },
+      "vessel": {
+        "id": "049648b76-637a-905c-8b10-551f313b068e",
+        "name": "KM BERKAT MELIMPA 19",
+        "ssvid": "525524680",
+        "flag": "IDN",
+        "type": "insufficient_data",
+        "nextPort": {
+          "id": null,
+          "flag": null,
+          "name": null,
+          "portVisitEventId": null
+        }
+      },
+      "loitering": {
+        "totalTimeHours": 58.769444444444446,
+        "totalDistanceKm": 35.524016488828075,
+        "averageSpeedKnots": 0.32638447701081286,
+        "averageDistanceFromShoreKm": 182.34684339334694
       }
     }
   ]

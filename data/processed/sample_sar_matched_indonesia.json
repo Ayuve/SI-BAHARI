@@ -15,20 +15,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -8.01,
-          "lon": 117.96,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -5.46,
-          "lon": 118.21,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": 1.05,
@@ -50,24 +36,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 5.65,
-          "lon": 96.89,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": -7.03,
           "lon": 105.83,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 4.43,
-          "lon": 95.67,
           "vesselIDs": 1
         },
         {
@@ -92,13 +64,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -1.88,
-          "lon": 121.37,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": 1.2,
@@ -113,13 +78,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -6.24,
-          "lon": 119.32,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-18",
           "detections": 1,
           "lat": 3.93,
@@ -131,13 +89,6 @@
           "detections": 1,
           "lat": 0.82,
           "lon": 103.59,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -1.26,
-          "lon": 122.71,
           "vesselIDs": 1
         },
         {
@@ -166,13 +117,6 @@
           "detections": 1,
           "lat": 0.97,
           "lon": 103.41,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -2.84,
-          "lon": 122.31,
           "vesselIDs": 1
         },
         {
@@ -232,13 +176,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 5.69,
-          "lon": 96.93,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": 1.02,
@@ -253,13 +190,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -3.62,
-          "lon": 123.34,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": -6.84,
@@ -271,20 +201,6 @@
           "detections": 1,
           "lat": -4.24,
           "lon": 113.05,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -5.62,
-          "lon": 119.19,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -4.84,
-          "lon": 118.7,
           "vesselIDs": 1
         },
         {
@@ -309,13 +225,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -1.2,
-          "lon": 122.73,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": 1.24,
@@ -330,31 +239,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -8.31,
-          "lon": 111.35,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -7.8,
-          "lon": 117.72,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": 1.28,
           "lon": 104.09,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -2.76,
-          "lon": 122.08,
           "vesselIDs": 1
         },
         {
@@ -365,45 +253,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -3.79,
-          "lon": 119.07,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -4.04,
-          "lon": 119.26,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -5.32,
-          "lon": 118.44,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -6.16,
-          "lon": 117.65,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": -4.73,
           "lon": 112.31,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -3.79,
-          "lon": 122.51,
           "vesselIDs": 1
         },
         {
@@ -428,10 +281,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
+          "date": "2026-12-20",
           "detections": 1,
-          "lat": 5.92,
-          "lon": 96.73,
+          "lat": -4.52,
+          "lon": 113.86,
           "vesselIDs": 1
         },
         {
@@ -439,13 +292,6 @@
           "detections": 1,
           "lat": -3.78,
           "lon": 109.84,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-20",
-          "detections": 1,
-          "lat": -4.52,
-          "lon": 113.86,
           "vesselIDs": 1
         },
         {
@@ -470,27 +316,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 2.1,
-          "lon": 119.5,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 3.98,
-          "lon": 96.12,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 6.13,
-          "lon": 95.77,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-18",
           "detections": 1,
           "lat": -2.18,
@@ -509,13 +334,6 @@
           "detections": 1,
           "lat": 1.21,
           "lon": 103,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -5.89,
-          "lon": 135.85,
           "vesselIDs": 1
         },
         {
@@ -544,13 +362,6 @@
           "detections": 1,
           "lat": -2.16,
           "lon": 105.02,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -3.49,
-          "lon": 122.82,
           "vesselIDs": 1
         },
         {
@@ -603,13 +414,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -2.77,
-          "lon": 122.1,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": 1.15,
@@ -638,31 +442,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -4.63,
-          "lon": 122.23,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": -1.52,
           "lon": 104.9,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -3.15,
-          "lon": 118.61,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -5.53,
-          "lon": 122.04,
           "vesselIDs": 1
         },
         {
@@ -680,24 +463,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -5.24,
-          "lon": 123.31,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": -1.89,
           "lon": 139.15,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 5.71,
-          "lon": 96.69,
           "vesselIDs": 1
         },
         {
@@ -736,13 +505,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -2.08,
-          "lon": 121.91,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-18",
           "detections": 1,
           "lat": 4.56,
@@ -757,31 +519,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 2.95,
-          "lon": 119.59,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-18",
           "detections": 1,
           "lat": 0.05,
           "lon": 109,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -3.28,
-          "lon": 122.32,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-18",
-          "detections": 1,
-          "lat": 3.69,
-          "lon": 99.35,
           "vesselIDs": 1
         },
         {
@@ -799,10 +540,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
+          "date": "2026-12-18",
           "detections": 1,
-          "lat": -1.9,
-          "lon": 118.65,
+          "lat": 3.69,
+          "lon": 99.35,
           "vesselIDs": 1
         },
         {
@@ -841,20 +582,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -2.26,
-          "lon": 121.8,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -8.06,
-          "lon": 118.13,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": -4.67,
@@ -862,17 +589,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
+          "date": "2026-12-20",
           "detections": 1,
-          "lat": -2.84,
-          "lon": 118.61,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -2.63,
-          "lon": 122.16,
+          "lat": -6.38,
+          "lon": 111.71,
           "vesselIDs": 1
         },
         {
@@ -880,13 +600,6 @@
           "detections": 1,
           "lat": -5.47,
           "lon": 105.3,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-20",
-          "detections": 1,
-          "lat": -6.38,
-          "lon": 111.71,
           "vesselIDs": 1
         },
         {
@@ -911,20 +624,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -2.25,
-          "lon": 121.81,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -5.73,
-          "lon": 119.46,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": 1.21,
@@ -932,38 +631,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -5.2,
-          "lon": 122.68,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": 1.67,
           "lon": 102.52,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -1.84,
-          "lon": 121.31,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -5.79,
-          "lon": 119.94,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 6.1,
-          "lon": 95.82,
           "vesselIDs": 1
         },
         {
@@ -978,20 +649,6 @@
           "detections": 1,
           "lat": -6.85,
           "lon": 112.76,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -8.31,
-          "lon": 119.33,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -1.92,
-          "lon": 121.34,
           "vesselIDs": 1
         },
         {
@@ -1037,31 +694,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -4.59,
-          "lon": 122.67,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -3.97,
-          "lon": 118.79,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": -4.31,
           "lon": 113.39,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -3.05,
-          "lon": 122.44,
           "vesselIDs": 1
         },
         {
@@ -1086,20 +722,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 6.14,
-          "lon": 96.96,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -2.76,
-          "lon": 122.26,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": 1.21,
@@ -1111,13 +733,6 @@
           "detections": 1,
           "lat": -6.74,
           "lon": 111.86,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 5.99,
-          "lon": 97.17,
           "vesselIDs": 1
         },
         {
@@ -1146,13 +761,6 @@
           "detections": 1,
           "lat": -7.72,
           "lon": 109.11,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -1.46,
-          "lon": 119.03,
           "vesselIDs": 1
         },
         {
@@ -1205,13 +813,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -4.31,
-          "lon": 119.13,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-18",
           "detections": 1,
           "lat": -4.53,
@@ -1233,31 +834,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -1.89,
-          "lon": 121.38,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": -4.96,
           "lon": 113.47,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -0.3,
-          "lon": 119.29,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -3.25,
-          "lon": 122.33,
           "vesselIDs": 1
         },
         {
@@ -1279,13 +859,6 @@
           "detections": 1,
           "lat": 4.98,
           "lon": 98.45,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -2.08,
-          "lon": 118.66,
           "vesselIDs": 1
         },
         {
@@ -1324,13 +897,6 @@
           "vesselIDs": 2
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -0.33,
-          "lon": 119.04,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": -5.77,
@@ -1359,13 +925,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -8.31,
-          "lon": 111.36,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-18",
           "detections": 1,
           "lat": 0.07,
@@ -1384,20 +943,6 @@
           "detections": 1,
           "lat": 1.85,
           "lon": 102.27,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 1.21,
-          "lon": 122.25,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 5.88,
-          "lon": 96.32,
           "vesselIDs": 1
         },
         {
@@ -1457,31 +1002,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 2.16,
-          "lon": 119.62,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": -6.81,
           "lon": 104.93,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -3.65,
-          "lon": 118.31,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 2.06,
-          "lon": 119.55,
           "vesselIDs": 1
         },
         {
@@ -1499,10 +1023,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
+          "date": "2026-12-20",
           "detections": 1,
-          "lat": -4.07,
-          "lon": 123.36,
+          "lat": 1.19,
+          "lon": 103.95,
           "vesselIDs": 1
         },
         {
@@ -1517,20 +1041,6 @@
           "detections": 1,
           "lat": -2.59,
           "lon": 109.55,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-20",
-          "detections": 1,
-          "lat": 1.19,
-          "lon": 103.95,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 1.11,
-          "lon": 120.31,
           "vesselIDs": 1
         },
         {
@@ -1625,31 +1135,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 2,
-          "lat": -2.23,
-          "lon": 121.79,
-          "vesselIDs": 2
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": -2.06,
           "lon": 104.96,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -4.83,
-          "lon": 119.48,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 6.27,
-          "lon": 95.79,
           "vesselIDs": 1
         },
         {
@@ -1681,24 +1170,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -5.15,
-          "lon": 119.38,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": -5.07,
           "lon": 103.62,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -5.1,
-          "lon": 119.36,
           "vesselIDs": 1
         },
         {
@@ -1716,38 +1191,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 5.91,
-          "lon": 95.61,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 5.91,
-          "lon": 97.53,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -1.91,
-          "lon": 121.42,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": -6.19,
           "lon": 105.53,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -4.11,
-          "lon": 118.65,
           "vesselIDs": 1
         },
         {
@@ -1758,38 +1205,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 1.24,
-          "lon": 119.35,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 1.09,
-          "lon": 120.27,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": 1.21,
           "lon": 104.03,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -0.81,
-          "lon": 119.48,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 1.6,
-          "lon": 119.52,
           "vesselIDs": 1
         },
         {
@@ -1804,20 +1223,6 @@
           "detections": 1,
           "lat": 1.01,
           "lon": 103.65,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -3.79,
-          "lon": 122.48,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -0.85,
-          "lon": 118.95,
           "vesselIDs": 1
         },
         {
@@ -1863,59 +1268,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -1.73,
-          "lon": 118.86,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -3.64,
-          "lon": 122.59,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -2.46,
-          "lon": 134.62,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 2,
-          "lat": -1.83,
-          "lon": 121.33,
-          "vesselIDs": 2
-        },
-        {
           "date": "2026-12-18",
           "detections": 1,
           "lat": -2.12,
           "lon": 108.79,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 1.49,
-          "lon": 121.29,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 5.62,
-          "lon": 95.94,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 6.03,
-          "lon": 95.86,
           "vesselIDs": 1
         },
         {
@@ -1933,27 +1289,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -4.29,
-          "lon": 122.92,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -5.57,
-          "lon": 122.03,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 6.16,
-          "lon": 95.63,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": 1.11,
@@ -1965,20 +1300,6 @@
           "detections": 1,
           "lat": -1.08,
           "lon": 109.05,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -3.5,
-          "lon": 123.22,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -2.77,
-          "lon": 122.13,
           "vesselIDs": 1
         },
         {
@@ -1996,24 +1317,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -4.44,
-          "lon": 118.82,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": 1.63,
           "lon": 102.51,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -2.81,
-          "lon": 122.28,
           "vesselIDs": 1
         },
         {
@@ -2031,31 +1338,10 @@
           "vesselIDs": 2
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 2.6,
-          "lon": 119.59,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": -5.83,
           "lon": 105.54,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 6.04,
-          "lon": 96.87,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 4.01,
-          "lon": 96.12,
           "vesselIDs": 1
         },
         {
@@ -2084,20 +1370,6 @@
           "detections": 1,
           "lat": 1.12,
           "lon": 104.18,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -2.84,
-          "lon": 122.23,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 5.55,
-          "lon": 96.32,
           "vesselIDs": 1
         },
         {
@@ -2150,10 +1422,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
+          "date": "2026-12-20",
           "detections": 1,
-          "lat": -1.12,
-          "lon": 119.24,
+          "lat": -6.81,
+          "lon": 112.78,
           "vesselIDs": 1
         },
         {
@@ -2164,45 +1436,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -3.98,
-          "lon": 122.63,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-20",
-          "detections": 1,
-          "lat": -6.81,
-          "lon": 112.78,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-18",
           "detections": 1,
           "lat": 3.91,
           "lon": 98.79,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 1.02,
-          "lon": 119.6,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 6.01,
-          "lon": 96.04,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -1.83,
-          "lon": 121.32,
           "vesselIDs": 1
         },
         {
@@ -2227,24 +1464,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 6.34,
-          "lon": 96.67,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": 1.23,
           "lon": 103,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -2.95,
-          "lon": 122.4,
           "vesselIDs": 1
         },
         {
@@ -2259,13 +1482,6 @@
           "detections": 1,
           "lat": -2.28,
           "lon": 104.92,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 6.15,
-          "lon": 96.69,
           "vesselIDs": 1
         },
         {
@@ -2304,13 +1520,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -1.02,
-          "lon": 118.72,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": -2.15,
@@ -2332,24 +1541,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -4.62,
-          "lon": 122.24,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": -7.5,
           "lon": 138.06,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -3.74,
-          "lon": 122.84,
           "vesselIDs": 1
         },
         {
@@ -2360,25 +1555,11 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -5.38,
-          "lon": 135.39,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": -4.33,
           "lon": 113.31,
           "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 2,
-          "lat": -3.8,
-          "lon": 122.49,
-          "vesselIDs": 2
         },
         {
           "date": "2026-12-20",
@@ -2420,13 +1601,6 @@
           "detections": 1,
           "lat": -4.85,
           "lon": 133.31,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -0.91,
-          "lon": 118.82,
           "vesselIDs": 1
         },
         {
@@ -2486,34 +1660,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -8.26,
-          "lon": 119.4,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 2.2,
-          "lon": 119.57,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -3.03,
-          "lon": 118.6,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -5.4,
-          "lon": 119.32,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-18",
           "detections": 1,
           "lat": 4.15,
@@ -2528,59 +1674,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 0.37,
-          "lon": 119.22,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -3.3,
-          "lon": 122.31,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -3.27,
-          "lon": 122.33,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -0.81,
-          "lon": 118.96,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -8.05,
-          "lon": 117.45,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-18",
           "detections": 1,
           "lat": -2.84,
           "lon": 109.16,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 5.78,
-          "lon": 97.1,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 5.4,
-          "lon": 97.56,
           "vesselIDs": 1
         },
         {
@@ -2591,13 +1688,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 6.61,
-          "lon": 96.59,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-18",
           "detections": 1,
           "lat": 3.86,
@@ -2605,45 +1695,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -1.89,
-          "lon": 121.36,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -1.39,
-          "lon": 119.03,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 1.21,
-          "lon": 119.4,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 5.8,
-          "lon": 96.14,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": -3.83,
           "lon": 112.92,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 5.81,
-          "lon": 96.7,
           "vesselIDs": 1
         },
         {
@@ -2658,13 +1713,6 @@
           "detections": 1,
           "lat": 0.03,
           "lon": 108.72,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 0.2,
-          "lon": 119.23,
           "vesselIDs": 1
         },
         {
@@ -2703,20 +1751,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -5.29,
-          "lon": 123.39,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 6.33,
-          "lon": 97.1,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": -6.88,
@@ -2724,24 +1758,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -0.57,
-          "lon": 133.62,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": -6.01,
           "lon": 112.89,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -2.74,
-          "lon": 122.08,
           "vesselIDs": 1
         },
         {
@@ -2756,20 +1776,6 @@
           "detections": 1,
           "lat": 1.1,
           "lon": 104.17,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -2.24,
-          "lon": 121.78,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -3.15,
-          "lon": 135.48,
           "vesselIDs": 1
         },
         {
@@ -2798,20 +1804,6 @@
           "detections": 1,
           "lat": -6.81,
           "lon": 112.8,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 5.45,
-          "lon": 96.52,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 2.83,
-          "lon": 120.07,
           "vesselIDs": 1
         },
         {
@@ -2847,20 +1839,6 @@
           "detections": 1,
           "lat": -5.82,
           "lon": 105.8,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -2.8,
-          "lon": 118.56,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -2.83,
-          "lon": 122.23,
           "vesselIDs": 1
         },
         {
@@ -2920,20 +1898,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -3.8,
-          "lon": 122.51,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -5.32,
-          "lon": 123.43,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": 1.86,
@@ -2962,20 +1926,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -2.79,
-          "lon": 122.29,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -4.29,
-          "lon": 122.93,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": 0.29,
@@ -2983,24 +1933,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -1.21,
-          "lon": 118.98,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-18",
           "detections": 1,
           "lat": -3.73,
           "lon": 109.67,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -6.24,
-          "lon": 118.51,
           "vesselIDs": 1
         },
         {
@@ -3018,13 +1954,6 @@
           "vesselIDs": 2
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -2.95,
-          "lon": 122.52,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": 1.09,
@@ -3032,31 +1961,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -3.87,
-          "lon": 122.85,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 5.21,
-          "lon": 97.18,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": -5.86,
           "lon": 105.81,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -3.14,
-          "lon": 122.99,
           "vesselIDs": 1
         },
         {
@@ -3081,13 +1989,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -6.63,
-          "lon": 119.35,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": -5.79,
@@ -3099,13 +2000,6 @@
           "detections": 1,
           "lat": -6.88,
           "lon": 112.84,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -5.12,
-          "lon": 119.37,
           "vesselIDs": 1
         },
         {
@@ -3123,13 +2017,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -2.86,
-          "lon": 122.33,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": -5.84,
@@ -3141,13 +2028,6 @@
           "detections": 1,
           "lat": -2.41,
           "lon": 133.02,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -3.85,
-          "lon": 122.52,
           "vesselIDs": 1
         },
         {
@@ -3186,13 +2066,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 2.02,
-          "lon": 119.58,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-18",
           "detections": 1,
           "lat": 0.05,
@@ -3207,31 +2080,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 4.03,
-          "lon": 96.19,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": -6.89,
           "lon": 112.82,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 6.2,
-          "lon": 95.67,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 2.74,
-          "lon": 119.63,
           "vesselIDs": 1
         },
         {
@@ -3270,13 +2122,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 5.79,
-          "lon": 96.17,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-18",
           "detections": 1,
           "lat": 3.95,
@@ -3298,13 +2143,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -3.17,
-          "lon": 118.63,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-18",
           "detections": 1,
           "lat": -2.98,
@@ -3317,13 +2155,6 @@
           "lat": -2.15,
           "lon": 105.01,
           "vesselIDs": 2
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -1.89,
-          "lon": 121.41,
-          "vesselIDs": 1
         },
         {
           "date": "2026-12-20",
@@ -3340,31 +2171,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -7.37,
-          "lon": 119.61,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": -5.91,
           "lon": 105.67,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -4.6,
-          "lon": 122.78,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -3.57,
-          "lon": 118.75,
           "vesselIDs": 1
         },
         {
@@ -3382,20 +2192,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -3.8,
-          "lon": 122.48,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 4.04,
-          "lon": 96.19,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-18",
           "detections": 1,
           "lat": -2.38,
@@ -3407,13 +2203,6 @@
           "detections": 1,
           "lat": 3.92,
           "lon": 98.74,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -5.32,
-          "lon": 118.61,
           "vesselIDs": 1
         },
         {
@@ -3445,20 +2234,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 6.16,
-          "lon": 95.7,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -2.81,
-          "lon": 122.22,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": -1.39,
@@ -3473,25 +2248,11 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 5.97,
-          "lon": 95.81,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 2,
           "lat": -6.84,
           "lon": 112.41,
           "vesselIDs": 2
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -2.71,
-          "lon": 122.24,
-          "vesselIDs": 1
         },
         {
           "date": "2026-12-18",
@@ -3501,17 +2262,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
+          "date": "2026-12-18",
           "detections": 1,
-          "lat": 0.89,
-          "lon": 122.83,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -1.78,
-          "lon": 119.03,
+          "lat": -1.74,
+          "lon": 109.89,
           "vesselIDs": 1
         },
         {
@@ -3519,13 +2273,6 @@
           "detections": 1,
           "lat": -5.77,
           "lon": 134.25,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-18",
-          "detections": 1,
-          "lat": -1.74,
-          "lon": 109.89,
           "vesselIDs": 1
         },
         {
@@ -3599,13 +2346,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 2.8,
-          "lon": 119.56,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": 1.27,
@@ -3655,24 +2395,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -5.39,
-          "lon": 123.32,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-18",
           "detections": 1,
           "lat": -4.73,
           "lon": 134.46,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -1.85,
-          "lon": 121.33,
           "vesselIDs": 1
         },
         {
@@ -3683,38 +2409,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -2.81,
-          "lon": 122.34,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 5.84,
-          "lon": 96.95,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -4.72,
-          "lon": 124.06,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-18",
           "detections": 1,
           "lat": 3.89,
           "lon": 98.8,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -3.18,
-          "lon": 122.51,
           "vesselIDs": 1
         },
         {
@@ -3725,24 +2423,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -2.27,
-          "lon": 121.79,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": -6.23,
           "lon": 105.46,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -2.8,
-          "lon": 122.26,
           "vesselIDs": 1
         },
         {
@@ -3764,13 +2448,6 @@
           "detections": 1,
           "lat": -1.95,
           "lon": 108.4,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 0.28,
-          "lon": 119.61,
           "vesselIDs": 1
         },
         {
@@ -3809,13 +2486,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -4.45,
-          "lon": 122.89,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-18",
           "detections": 1,
           "lat": -4.72,
@@ -3830,24 +2500,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 0.21,
-          "lon": 119.44,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": 1.2,
           "lon": 103.32,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 1.29,
-          "lon": 121.78,
           "vesselIDs": 1
         },
         {
@@ -3879,13 +2535,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 2.36,
-          "lon": 119.78,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-18",
           "detections": 1,
           "lat": -5.19,
@@ -3914,13 +2563,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -5.8,
-          "lon": 119.86,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": 1.13,
@@ -3932,13 +2574,6 @@
           "detections": 1,
           "lat": -7.71,
           "lon": 136.11,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -6.26,
-          "lon": 117.81,
           "vesselIDs": 1
         },
         {
@@ -3956,13 +2591,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -3.48,
-          "lon": 122.35,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": -1.81,
@@ -3977,34 +2605,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -5.26,
-          "lon": 123.39,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -2.79,
-          "lon": 118.49,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 6.15,
-          "lon": 96.07,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-18",
-          "detections": 1,
-          "lat": -7.06,
-          "lon": 133.91,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": -6.4,
@@ -4012,17 +2612,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -5.79,
-          "lon": 119.52,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-18",
           "detections": 1,
-          "lat": -2.05,
-          "lon": 108.83,
+          "lat": -7.06,
+          "lon": 133.91,
           "vesselIDs": 1
         },
         {
@@ -4035,15 +2628,15 @@
         {
           "date": "2026-12-18",
           "detections": 1,
-          "lat": -4.82,
-          "lon": 134.03,
+          "lat": -2.05,
+          "lon": 108.83,
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
+          "date": "2026-12-18",
           "detections": 1,
-          "lat": 5.81,
-          "lon": 96.39,
+          "lat": -4.82,
+          "lon": 134.03,
           "vesselIDs": 1
         },
         {
@@ -4103,31 +2696,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -5.22,
-          "lon": 134.63,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -3.76,
-          "lon": 118.24,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-18",
           "detections": 1,
           "lat": 3.87,
           "lon": 98.76,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -3.43,
-          "lon": 118.39,
           "vesselIDs": 1
         },
         {
@@ -4142,13 +2714,6 @@
           "detections": 1,
           "lat": 3.92,
           "lon": 98.75,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -5.74,
-          "lon": 122.13,
           "vesselIDs": 1
         },
         {
@@ -4194,13 +2759,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -2.94,
-          "lon": 118.55,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-18",
           "detections": 1,
           "lat": -5.1,
@@ -4236,13 +2794,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -3.34,
-          "lon": 122.8,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-18",
           "detections": 1,
           "lat": -2.37,
@@ -4264,31 +2815,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -0.85,
-          "lon": 118.9,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 1.19,
-          "lon": 122.77,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-18",
           "detections": 1,
           "lat": -4.93,
           "lon": 108.05,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -2.62,
-          "lon": 122.17,
           "vesselIDs": 1
         },
         {
@@ -4313,38 +2843,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 0.99,
-          "lon": 119.25,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -5.53,
-          "lon": 119.39,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -4.09,
-          "lon": 118.58,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-18",
           "detections": 1,
           "lat": -0.78,
           "lon": 134.16,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -5.07,
-          "lon": 123.62,
           "vesselIDs": 1
         },
         {
@@ -4353,13 +2855,6 @@
           "lat": 1.16,
           "lon": 103.95,
           "vesselIDs": 2
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -6.63,
-          "lon": 119.37,
-          "vesselIDs": 1
         },
         {
           "date": "2026-12-18",
@@ -4390,13 +2885,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -0.64,
-          "lon": 134.03,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-18",
           "detections": 1,
           "lat": 0.08,
@@ -4408,20 +2896,6 @@
           "detections": 1,
           "lat": -7.62,
           "lon": 113.03,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -2.24,
-          "lon": 121.79,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -6.19,
-          "lon": 117.58,
           "vesselIDs": 1
         },
         {
@@ -4446,24 +2920,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 6.37,
-          "lon": 96.02,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-18",
           "detections": 1,
           "lat": -0.56,
           "lon": 133.64,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -1.97,
-          "lon": 121.45,
           "vesselIDs": 1
         },
         {
@@ -4481,24 +2941,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -4.05,
-          "lon": 122.87,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-18",
           "detections": 1,
           "lat": -0.71,
           "lon": 134.37,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -2.15,
-          "lon": 121.58,
           "vesselIDs": 1
         },
         {
@@ -4516,10 +2962,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
+          "date": "2026-12-20",
           "detections": 1,
-          "lat": -6.65,
-          "lon": 135.13,
+          "lat": 1.08,
+          "lon": 103.4,
           "vesselIDs": 1
         },
         {
@@ -4530,38 +2976,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-20",
-          "detections": 1,
-          "lat": 1.08,
-          "lon": 103.4,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -2.37,
-          "lon": 122.28,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-18",
           "detections": 1,
           "lat": -2.22,
           "lon": 110.07,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -2.52,
-          "lon": 118.65,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -1.07,
-          "lon": 119.26,
           "vesselIDs": 1
         },
         {
@@ -4593,24 +3011,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -3.85,
-          "lon": 118.22,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-18",
           "detections": 1,
           "lat": -2.4,
           "lon": 109.97,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -5.11,
-          "lon": 119.38,
           "vesselIDs": 1
         },
         {
@@ -4712,13 +3116,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -4.05,
-          "lon": 123.32,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": -8.66,
@@ -4730,27 +3127,6 @@
           "detections": 1,
           "lat": 1.24,
           "lon": 104.07,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -2.78,
-          "lon": 122.15,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 6.01,
-          "lon": 96.45,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -3.21,
-          "lon": 122.78,
           "vesselIDs": 1
         },
         {
@@ -4817,13 +3193,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -3.98,
-          "lon": 122.64,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": -6.84,
@@ -4838,13 +3207,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 5.53,
-          "lon": 97.52,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": -0.8,
@@ -4856,13 +3218,6 @@
           "detections": 1,
           "lat": 1.36,
           "lon": 102.87,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -1.98,
-          "lon": 121.46,
           "vesselIDs": 1
         },
         {
@@ -4887,13 +3242,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -1.47,
-          "lon": 135.57,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-18",
           "detections": 1,
           "lat": 4.17,
@@ -4908,20 +3256,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -5.63,
-          "lon": 119.51,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -4.91,
-          "lon": 122.2,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 2,
           "lat": 1.18,
@@ -4933,20 +3267,6 @@
           "detections": 1,
           "lat": -4.13,
           "lon": 109.13,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 6.05,
-          "lon": 95.86,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -2.87,
-          "lon": 122.21,
           "vesselIDs": 1
         },
         {
@@ -5006,31 +3326,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -5.94,
-          "lon": 135.23,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 1.36,
-          "lon": 121.36,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": -6.88,
           "lon": 112.81,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -0.25,
-          "lon": 119.27,
           "vesselIDs": 1
         },
         {
@@ -5062,13 +3361,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -3.61,
-          "lon": 122.53,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-18",
           "detections": 1,
           "lat": -6.13,
@@ -5090,13 +3382,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -3.77,
-          "lon": 122.48,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 2,
           "lat": 1.19,
@@ -5104,31 +3389,10 @@
           "vesselIDs": 2
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 0.13,
-          "lon": 119.04,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -2.91,
-          "lon": 122.65,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-18",
           "detections": 1,
           "lat": -2.24,
           "lon": 110.04,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 4.02,
-          "lon": 96.14,
           "vesselIDs": 1
         },
         {
@@ -5143,13 +3407,6 @@
           "detections": 1,
           "lat": -6.37,
           "lon": 105.79,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -1.81,
-          "lon": 122.08,
           "vesselIDs": 1
         },
         {
@@ -5174,41 +3431,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 5.71,
-          "lon": 97.46,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -5.74,
-          "lon": 122.09,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -1.43,
-          "lon": 118.98,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -2.8,
-          "lon": 122.18,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -0.9,
-          "lon": 118.92,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-18",
           "detections": 1,
           "lat": -4.47,
@@ -5227,13 +3449,6 @@
           "detections": 1,
           "lat": -5.63,
           "lon": 107.76,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 6.1,
-          "lon": 95.57,
           "vesselIDs": 1
         },
         {
@@ -5286,27 +3501,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -2.82,
-          "lon": 122.21,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -4.48,
-          "lon": 122.38,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 6.13,
-          "lon": 96.09,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 2,
           "lat": 1.36,
@@ -5356,27 +3550,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -2.38,
-          "lon": 121.93,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 1.36,
-          "lon": 121.42,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 1.57,
-          "lon": 121.95,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": -4.18,
@@ -5388,27 +3561,6 @@
           "detections": 1,
           "lat": 1.22,
           "lon": 104.05,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 6.08,
-          "lon": 95.86,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -3.58,
-          "lon": 122.22,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -1.12,
-          "lon": 123.05,
           "vesselIDs": 1
         },
         {
@@ -5461,13 +3613,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 0.86,
-          "lon": 119.47,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-18",
           "detections": 1,
           "lat": -2.24,
@@ -5475,31 +3620,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 5.63,
-          "lon": 95.53,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 0.01,
-          "lon": 119.17,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": -2.21,
           "lon": 104.91,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 6.01,
-          "lon": 96.97,
           "vesselIDs": 1
         },
         {
@@ -5608,59 +3732,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 3.11,
-          "lon": 119.64,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -4.21,
-          "lon": 122.92,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 6.32,
-          "lon": 95.8,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 6,
-          "lon": 96.81,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -3.22,
-          "lon": 118.56,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-18",
           "detections": 1,
           "lat": 0.18,
           "lon": 108.83,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -0.71,
-          "lon": 119.81,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -0.69,
-          "lon": 119.42,
           "vesselIDs": 1
         },
         {
@@ -5675,34 +3750,6 @@
           "detections": 1,
           "lat": 0.09,
           "lon": 109.07,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -0.79,
-          "lon": 118.85,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -0.48,
-          "lon": 119.36,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -1.2,
-          "lon": 122.84,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -0.79,
-          "lon": 119.09,
           "vesselIDs": 1
         },
         {
@@ -5724,13 +3771,6 @@
           "detections": 1,
           "lat": 0.98,
           "lon": 103.36,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -1.08,
-          "lon": 123.27,
           "vesselIDs": 1
         },
         {
@@ -5776,31 +3816,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 5.66,
-          "lon": 97.07,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -0.44,
-          "lon": 122.37,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": 1.23,
           "lon": 104.06,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 3.98,
-          "lon": 96.13,
           "vesselIDs": 1
         },
         {
@@ -5829,13 +3848,6 @@
           "detections": 1,
           "lat": 1.2,
           "lon": 103.91,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -3.27,
-          "lon": 118.51,
           "vesselIDs": 1
         },
         {
@@ -5923,13 +3935,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 5.76,
-          "lon": 96.38,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": -6.76,
@@ -5937,24 +3942,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -1.82,
-          "lon": 121.32,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": 1.21,
           "lon": 103.55,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -2.27,
-          "lon": 121.8,
           "vesselIDs": 1
         },
         {
@@ -6007,13 +3998,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -2,
-          "lon": 121.85,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": -6.83,
@@ -6049,13 +4033,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 2.54,
-          "lon": 95.03,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": 1.19,
@@ -6067,13 +4044,6 @@
           "detections": 1,
           "lat": 1.03,
           "lon": 103.54,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -1.18,
-          "lon": 118.69,
           "vesselIDs": 1
         },
         {
@@ -6091,13 +4061,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -3.78,
-          "lon": 122.49,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 2,
           "lat": 0.72,
@@ -6105,31 +4068,10 @@
           "vesselIDs": 2
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -1.11,
-          "lon": 134.69,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -5.46,
-          "lon": 119.34,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": -0.77,
           "lon": 103.54,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -2.71,
-          "lon": 122.2,
           "vesselIDs": 1
         },
         {
@@ -6140,41 +4082,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -5.58,
-          "lon": 119.38,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -1.12,
-          "lon": 134.62,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -6.26,
-          "lon": 134.85,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 1.06,
-          "lon": 119.37,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 0.61,
-          "lon": 119.18,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": -7.52,
@@ -6182,31 +4089,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -5.42,
-          "lon": 135.26,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": 1.23,
           "lon": 103.97,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -3.2,
-          "lon": 122.5,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -3.86,
-          "lon": 122.52,
           "vesselIDs": 1
         },
         {
@@ -6336,20 +4222,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 5.97,
-          "lon": 96.31,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -6.53,
-          "lon": 119.72,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": -3.1,
@@ -6364,20 +4236,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -3.26,
-          "lon": 122.34,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-20",
-          "detections": 1,
-          "lat": 0.86,
-          "lon": 103.58,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": 1.87,
@@ -6385,10 +4243,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
+          "date": "2026-12-20",
           "detections": 1,
-          "lat": 5.55,
-          "lon": 97.29,
+          "lat": 0.86,
+          "lon": 103.58,
           "vesselIDs": 1
         },
         {
@@ -6413,27 +4271,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -6.43,
-          "lon": 118.88,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -8.57,
-          "lon": 118.21,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 5.77,
-          "lon": 96.83,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": -6.98,
@@ -6455,24 +4292,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -2.03,
-          "lon": 118.6,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": -5.4,
           "lon": 111.71,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -5.34,
-          "lon": 123.28,
           "vesselIDs": 1
         },
         {
@@ -6490,13 +4313,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 6,
-          "lon": 96.25,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": -4.17,
@@ -6508,13 +4324,6 @@
           "detections": 1,
           "lat": -6.86,
           "lon": 112.76,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -5.25,
-          "lon": 119.02,
           "vesselIDs": 1
         },
         {
@@ -6539,24 +4348,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 6.14,
-          "lon": 95.7,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": -6.92,
           "lon": 105.71,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -5.55,
-          "lon": 135.22,
           "vesselIDs": 1
         },
         {
@@ -6567,24 +4362,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -5.47,
-          "lon": 119.02,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": -2.1,
           "lon": 104.99,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -4.38,
-          "lon": 119.58,
           "vesselIDs": 1
         },
         {
@@ -6609,24 +4390,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -2.19,
-          "lon": 121.82,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-18",
           "detections": 1,
           "lat": -5.73,
           "lon": 134.19,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -2.26,
-          "lon": 121.81,
           "vesselIDs": 1
         },
         {
@@ -6658,38 +4425,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -9,
-          "lon": 111.76,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": 0.46,
           "lon": 104.21,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -2.36,
-          "lon": 121.9,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -3.69,
-          "lon": 122.44,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -6.2,
-          "lon": 118.28,
           "vesselIDs": 1
         },
         {
@@ -6714,10 +4453,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
+          "date": "2026-12-20",
           "detections": 1,
-          "lat": -1.84,
-          "lon": 121.33,
+          "lat": -3.17,
+          "lon": 113.09,
           "vesselIDs": 1
         },
         {
@@ -6725,13 +4464,6 @@
           "detections": 1,
           "lat": -6.93,
           "lon": 138.11,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-20",
-          "detections": 1,
-          "lat": -3.17,
-          "lon": 113.09,
           "vesselIDs": 1
         },
         {
@@ -6784,31 +4516,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -1.12,
-          "lon": 119.39,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 5.9,
-          "lon": 95.75,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": -1.82,
           "lon": 104.82,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -2.92,
-          "lon": 118.46,
           "vesselIDs": 1
         },
         {
@@ -6910,13 +4621,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -2.26,
-          "lon": 121.79,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": -2.17,
@@ -6973,13 +4677,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 2.37,
-          "lon": 119.47,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-18",
           "detections": 1,
           "lat": -3.83,
@@ -7015,27 +4712,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -3.87,
-          "lon": 122.7,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 5.97,
-          "lon": 96.21,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -0.52,
-          "lon": 119.74,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": -6.64,
@@ -7064,13 +4740,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -6.56,
-          "lon": 119.78,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": -6.83,
@@ -7092,52 +4761,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 3.99,
-          "lon": 96.14,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -4.56,
-          "lon": 119.47,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -2.82,
-          "lon": 122.24,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -6.64,
-          "lon": 135.3,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": 1.23,
           "lon": 104.3,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 6,
-          "lon": 95.7,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -4.92,
-          "lon": 122.04,
           "vesselIDs": 1
         },
         {
@@ -7152,13 +4779,6 @@
           "detections": 1,
           "lat": -4.15,
           "lon": 113.64,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -4.78,
-          "lon": 135.5,
           "vesselIDs": 1
         },
         {
@@ -7183,31 +4803,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -2.22,
-          "lon": 121.78,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -0.14,
-          "lon": 118.93,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-18",
           "detections": 1,
           "lat": -4.43,
           "lon": 109.8,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -5.44,
-          "lon": 122.57,
           "vesselIDs": 1
         },
         {
@@ -7232,13 +4831,6 @@
           "vesselIDs": 2
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -3.89,
-          "lon": 122.75,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-18",
           "detections": 1,
           "lat": -2.52,
@@ -7260,31 +4852,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -1.39,
-          "lon": 118.89,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -1.67,
-          "lon": 118.86,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": -2.09,
           "lon": 105,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -5.76,
-          "lon": 119.47,
           "vesselIDs": 1
         },
         {
@@ -7309,20 +4880,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -4.03,
-          "lon": 122.86,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -3.82,
-          "lon": 122.5,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": 1,
@@ -7337,24 +4894,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 2,
-          "lat": -5.11,
-          "lon": 119.36,
-          "vesselIDs": 2
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": -5.49,
           "lon": 105.31,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -3.36,
-          "lon": 118.52,
           "vesselIDs": 1
         },
         {
@@ -7365,13 +4908,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -8.46,
-          "lon": 117.4,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-18",
           "detections": 1,
           "lat": 3.89,
@@ -7379,24 +4915,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -1.01,
-          "lon": 134.14,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": -7.07,
           "lon": 136.05,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -2.54,
-          "lon": 122.08,
           "vesselIDs": 1
         },
         {
@@ -7418,20 +4940,6 @@
           "detections": 1,
           "lat": 0.07,
           "lon": 109.04,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -1.62,
-          "lon": 118.75,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -6.02,
-          "lon": 119.56,
           "vesselIDs": 1
         },
         {
@@ -7526,13 +5034,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -4.66,
-          "lon": 118.32,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": 1.05,
@@ -7547,31 +5048,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -2.85,
-          "lon": 122.22,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -5.12,
-          "lon": 118.88,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": -5.18,
           "lon": 112.98,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -2.94,
-          "lon": 122.39,
           "vesselIDs": 1
         },
         {
@@ -7586,13 +5066,6 @@
           "detections": 1,
           "lat": -5.8,
           "lon": 134.26,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 1.85,
-          "lon": 119.34,
           "vesselIDs": 1
         },
         {
@@ -7645,13 +5118,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 6.12,
-          "lon": 95.99,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 2,
           "lat": 1.01,
@@ -7663,13 +5129,6 @@
           "detections": 1,
           "lat": -2.4,
           "lon": 133.07,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 6.04,
-          "lon": 96.19,
           "vesselIDs": 1
         },
         {
@@ -7687,20 +5146,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -2.71,
-          "lon": 122.22,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -2.86,
-          "lon": 122.23,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": -0.05,
@@ -7715,38 +5160,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -0.63,
-          "lon": 119.64,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": -7.02,
           "lon": 104.04,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -1.5,
-          "lon": 135.49,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -2.72,
-          "lon": 118.54,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -4.08,
-          "lon": 122.67,
           "vesselIDs": 1
         },
         {
@@ -7757,25 +5174,11 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -2.74,
-          "lon": 122.16,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 2,
           "lat": -2.15,
           "lon": 104.95,
           "vesselIDs": 2
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -5.46,
-          "lon": 118.84,
-          "vesselIDs": 1
         },
         {
           "date": "2026-12-20",
@@ -7792,59 +5195,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -3.09,
-          "lon": 122.95,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 1.24,
-          "lon": 122.15,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 5.45,
-          "lon": 97.53,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": 1.17,
           "lon": 103.82,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -1.22,
-          "lon": 118.99,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -0.99,
-          "lon": 119.07,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -5.08,
-          "lon": 118.22,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -1.29,
-          "lon": 134.42,
           "vesselIDs": 1
         },
         {
@@ -7890,13 +5244,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -1.83,
-          "lon": 121.31,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": 1.25,
@@ -7915,20 +5262,6 @@
           "detections": 1,
           "lat": -5.51,
           "lon": 113.39,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -3.81,
-          "lon": 122.48,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 1.16,
-          "lon": 119.23,
           "vesselIDs": 1
         },
         {
@@ -7974,13 +5307,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 0.26,
-          "lon": 119.44,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": 1.25,
@@ -7992,13 +5318,6 @@
           "detections": 1,
           "lat": 1.26,
           "lon": 104.22,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -0.82,
-          "lon": 118.83,
           "vesselIDs": 1
         },
         {
@@ -8037,20 +5356,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -2.83,
-          "lon": 122.22,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -3.48,
-          "lon": 122.39,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": 1.09,
@@ -8065,13 +5370,6 @@
           "vesselIDs": 2
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -0.81,
-          "lon": 118.93,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": -5.49,
@@ -8079,31 +5377,10 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -1.1,
-          "lon": 123.27,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": -6.88,
           "lon": 112.74,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -1.98,
-          "lon": 121.66,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -2.77,
-          "lon": 122.19,
           "vesselIDs": 1
         },
         {
@@ -8125,13 +5402,6 @@
           "detections": 1,
           "lat": -0.67,
           "lon": 133.98,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 6.29,
-          "lon": 95.58,
           "vesselIDs": 1
         },
         {
@@ -8163,13 +5433,6 @@
           "vesselIDs": 1
         },
         {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -5.73,
-          "lon": 119.23,
-          "vesselIDs": 1
-        },
-        {
           "date": "2026-12-20",
           "detections": 1,
           "lat": -7.14,
@@ -8188,13 +5451,6 @@
           "detections": 1,
           "lat": 1.09,
           "lon": 104.17,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 5.69,
-          "lon": 96.89,
           "vesselIDs": 1
         },
         {
@@ -8223,20 +5479,6 @@
           "detections": 1,
           "lat": -5.21,
           "lon": 112.64,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -2.73,
-          "lon": 134.99,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 1.89,
-          "lon": 119.36,
           "vesselIDs": 1
         },
         {
@@ -8286,20 +5528,6 @@
           "detections": 1,
           "lat": -8.86,
           "lon": 111.64,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": 2.64,
-          "lon": 119.49,
-          "vesselIDs": 1
-        },
-        {
-          "date": "2026-12-17",
-          "detections": 1,
-          "lat": -5.1,
-          "lon": 119.37,
           "vesselIDs": 1
         }
       ]
